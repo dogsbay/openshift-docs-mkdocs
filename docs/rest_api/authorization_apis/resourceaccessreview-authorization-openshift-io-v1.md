@@ -49,7 +49,7 @@ The following API endpoints are available:
 
     - `POST`: create a ResourceAccessReview
 
-### /apis/authorization.openshift.io/v1/resourceaccessreviews { #_apisauthorizationopenshiftiov1resourceaccessreviews }
+### /apis/authorization.openshift.io/v1/resourceaccessreviews { #_apisauthorization_openshift_iov1resourceaccessreviews }
 
 **Global query parameters**
 

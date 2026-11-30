@@ -1748,7 +1748,7 @@ service DevicePlugin {
 - Nvidia official GPU device plugin
 - Solarflare device plugin
 - KubeVirt device plugins: vfio and kvm
-- Kubernetes device plugin for IBM(R) Crypto Express (CEX) cards
+- Kubernetes device plugin for IBM® Crypto Express (CEX) cards
 
 !!! note
 
@@ -1767,7 +1767,7 @@ service DevicePlugin {
 - [Nvidia official GPU device plugin](https://github.com/NVIDIA/k8s-device-plugin)
 - [Solarflare device plugin](https://github.com/vikaschoudhary16/sfc-device-plugin)
 - [KubeVirt device plugins: vfio and kvm](https://github.com/kubevirt/kubernetes-device-plugins)
-- [Kubernetes device plugin for IBM(R) Crypto Express (CEX) cards](https://github.com/ibm-s390-cloud/k8s-cex-dev-plugin)
+- [Kubernetes device plugin for IBM® Crypto Express (CEX) cards](https://github.com/ibm-s390-cloud/k8s-cex-dev-plugin)
 
 ### Understand the Device Manager { #nodes-pods-plugins-device-mgr_post-install-node-tasks }
 
@@ -3349,7 +3349,7 @@ Container garbage collection removes terminated containers. Image garbage collec
     `spec.kubeletConfig.imageGCHighThresholdPercent`
     :   Specifies the percent of disk usage, expressed as an integer, that triggers image garbage collection. This value must be greater than the `imageGCLowThresholdPercent` value.
 
-    `spec.kubeletConfig.imageGCHighThresholdPercent`
+    `spec.kubeletConfig.imageGCLowThresholdPercent`
     :   Specifies the percent of disk usage, expressed as an integer, to which image garbage collection attempts to free. This value must be less than the `imageGCHighThresholdPercent` value.
 
 2. Run the following command to create the CR:

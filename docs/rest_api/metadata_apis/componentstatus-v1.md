@@ -32,7 +32,7 @@ Type
     `array`
     ```
 
-### .conditions\[\] { #_conditions }
+### .conditions\[\] { #_conditions_2 }
 
 Description
 :   Information about the condition of a component.
@@ -84,7 +84,7 @@ Description
 | 200 - OK           | [`ComponentStatusList`](../objects.md#io-k8s-api-core-v1-ComponentStatusList) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /api/v1/componentstatuses/{name} { #_apiv1componentstatuses_name }
+### /api/v1/componentstatuses/{name} { #_apiv1componentstatusesname }
 
 **Global path parameters**
 

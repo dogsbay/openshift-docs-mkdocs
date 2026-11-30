@@ -14,7 +14,7 @@ You complete most of the cluster configuration and customization after you deplo
 
 !!! note
 
-    If you install your cluster on IBM Z(R), not all features and functions are available.
+    If you install your cluster on IBM Z®, not all features and functions are available.
 
 You modify the configuration resources to configure the major features of the cluster, such as the image registry, networking configuration, image build behavior, and the identity provider.
 

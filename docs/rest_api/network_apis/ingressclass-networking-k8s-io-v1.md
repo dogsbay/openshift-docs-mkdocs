@@ -36,7 +36,7 @@ Type
 | `controller` | `string` | controller refers to the name of the controller that should handle this class. This allows for different "flavors" that are controlled by the same controller. For example, you may have different parameters for the same implementing controller. This should be specified as a domain-prefixed path no more than 250 characters in length, e.g. "acme.io/ingress-controller". This field is immutable. |
 | `parameters` | `object` | IngressClassParametersReference identifies an API object. This can be used to specify a cluster or namespace-scoped resource.                                                                                                                                                                                                                                                                             |
 
-### .spec.parameters { #_specparameters }
+### .spec.parameters { #_spec_parameters }
 
 Description
 :   IngressClassParametersReference identifies an API object. This can be used to specify a cluster or namespace-scoped resource.
@@ -83,7 +83,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind IngressClass. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/networking.k8s.io/v1/ingressclasses { #_apisnetworkingk8siov1ingressclasses }
+### /apis/networking.k8s.io/v1/ingressclasses { #_apisnetworking_k8s_iov1ingressclasses }
 
 HTTP method
 :   ```
@@ -157,7 +157,7 @@ Description
 | 202 - Accepted     | [`IngressClass`](ingressclass-networking-k8s-io-v1.md#ingressclass-networking-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                           |
 
-### /apis/networking.k8s.io/v1/watch/ingressclasses { #_apisnetworkingk8siov1watchingressclasses }
+### /apis/networking.k8s.io/v1/watch/ingressclasses { #_apisnetworking_k8s_iov1watchingressclasses }
 
 HTTP method
 :   ```
@@ -176,7 +176,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/networking.k8s.io/v1/ingressclasses/{name} { #_apisnetworkingk8siov1ingressclasses_name }
+### /apis/networking.k8s.io/v1/ingressclasses/{name} { #_apisnetworking_k8s_iov1ingressclassesname }
 
 **Global path parameters**
 
@@ -281,7 +281,7 @@ Description
 | 201 - Created      | [`IngressClass`](ingressclass-networking-k8s-io-v1.md#ingressclass-networking-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                           |
 
-### /apis/networking.k8s.io/v1/watch/ingressclasses/{name} { #_apisnetworkingk8siov1watchingressclasses_name }
+### /apis/networking.k8s.io/v1/watch/ingressclasses/{name} { #_apisnetworking_k8s_iov1watchingressclassesname }
 
 **Global path parameters**
 

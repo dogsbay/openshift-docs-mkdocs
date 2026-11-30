@@ -39,7 +39,7 @@ Required
 | ---------- | -------- | ---------------------------------------------------------------------------------------------------------- |
 | `template` | `object` | Metal3RemediationTemplateResource describes the data needed to create a Metal3Remediation from a template. |
 
-### .spec.template { #_spectemplate }
+### .spec.template { #_spec_template }
 
 Description
 :   Metal3RemediationTemplateResource describes the data needed to create a Metal3Remediation from a template.
@@ -56,7 +56,7 @@ Required
 | -------- | -------- | --------------------------------------------------------------------------- |
 | `spec`   | `object` | Spec is the specification of the desired behavior of the Metal3Remediation. |
 
-### .spec.template.spec { #_spectemplatespec }
+### .spec.template.spec { #_spec_template_spec }
 
 Description
 :   Spec is the specification of the desired behavior of the Metal3Remediation.
@@ -70,7 +70,7 @@ Type
 | ---------- | -------- | -------------------------------------------- |
 | `strategy` | `object` | Strategy field defines remediation strategy. |
 
-### .spec.template.spec.strategy { #_spectemplatespecstrategy }
+### .spec.template.spec.strategy { #_spec_template_spec_strategy }
 
 Description
 :   Strategy field defines remediation strategy.
@@ -103,7 +103,7 @@ Required
 | -------- | -------- | ----------------------------------------------------------------------- |
 | `status` | `object` | Metal3RemediationStatus defines the observed state of Metal3Remediation |
 
-### .status.status { #_statusstatus }
+### .status.status { #_status_status }
 
 Description
 :   Metal3RemediationStatus defines the observed state of Metal3Remediation
@@ -146,7 +146,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Metal3RemediationTemplate
     - `PUT`: replace status of the specified Metal3RemediationTemplate
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/metal3remediationtemplates { #_apisinfrastructureclusterx-k8siov1beta1metal3remediationtemplates }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/metal3remediationtemplates { #_apisinfrastructure_cluster_x_k8s_iov1beta1metal3remediationtemplates }
 
 HTTP method
 :   ```
@@ -165,7 +165,7 @@ Description
 | 200 - OK           | [`Metal3RemediationTemplateList`](../objects.md#io-x-k8s-cluster-infrastructure-v1beta1-Metal3RemediationTemplateList) schema |
 | 401 - Unauthorized | Empty                                                                                                                         |
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediationtemplates { #_apisinfrastructureclusterx-k8siov1beta1namespaces_namespace_metal3remediationtemplates }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediationtemplates { #_apisinfrastructure_cluster_x_k8s_iov1beta1namespacesnamespacemetal3remediationtemplates }
 
 HTTP method
 :   ```
@@ -233,7 +233,7 @@ Description
 | 202 - Accepted     | [`Metal3RemediationTemplate`](metal3remediationtemplate-infrastructure-cluster-x-k8s-io-v1beta1.md#metal3remediationtemplate-infrastructure-cluster-x-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                                        |
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediationtemplates/{name} { #_apisinfrastructureclusterx-k8siov1beta1namespaces_namespace_metal3remediationtemplates_name }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediationtemplates/{name} { #_apisinfrastructure_cluster_x_k8s_iov1beta1namespacesnamespacemetal3remediationtemplatesname }
 
 **Global path parameters**
 
@@ -337,7 +337,7 @@ Description
 | 201 - Created      | [`Metal3RemediationTemplate`](metal3remediationtemplate-infrastructure-cluster-x-k8s-io-v1beta1.md#metal3remediationtemplate-infrastructure-cluster-x-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                                        |
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediationtemplates/{name}/status { #_apisinfrastructureclusterx-k8siov1beta1namespaces_namespace_metal3remediationtemplates_name_status }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediationtemplates/{name}/status { #_apisinfrastructure_cluster_x_k8s_iov1beta1namespacesnamespacemetal3remediationtemplatesnamestatus }
 
 **Global path parameters**
 

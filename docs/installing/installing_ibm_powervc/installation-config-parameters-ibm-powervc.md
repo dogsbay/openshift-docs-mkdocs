@@ -4,7 +4,7 @@ title: Installation configuration parameters for IBM PowerVC
 
 # Installation configuration parameters for IBM PowerVC { #installation-config-parameters-ibm-powervc }
 
-Before you deploy an OpenShift Container Platform cluster on IBM(R) Power(R) Virtualization Center, you provide parameters to customize your cluster and the platform that hosts it. When you create the `install-config.yaml` file, you provide values for the required parameters through the command line. You can then modify the `install-config.yaml` file to customize your cluster further.
+Before you deploy an OpenShift Container Platform cluster on IBM® Power® Virtualization Center, you provide parameters to customize your cluster and the platform that hosts it. When you create the `install-config.yaml` file, you provide values for the required parameters through the command line. You can then modify the `install-config.yaml` file to customize your cluster further.
 
 ## Available installation configuration parameters for IBM PowerVC { #installation-configuration-parameters_installation-config-parameters-ibm-powervc }
 

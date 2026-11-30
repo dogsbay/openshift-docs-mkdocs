@@ -44,7 +44,7 @@ Required
 | `boundObjectRef`    | `object`         | BoundObjectReference is a reference to an object that a token is bound to.                                                                                                                                                                                                                                                                                                |
 | `expirationSeconds` | `integer`        | ExpirationSeconds is the requested duration of validity of the request. The token issuer may return a token with a different validity duration so a client needs to check the 'expiration' field in a response.                                                                                                                                                           |
 
-### .spec.boundObjectRef { #_specboundobjectref }
+### .spec.boundObjectRef { #_spec_boundobjectref }
 
 Description
 :   BoundObjectReference is a reference to an object that a token is bound to.
@@ -88,7 +88,7 @@ The following API endpoints are available:
 
     - `POST`: create token of a ServiceAccount
 
-### /api/v1/namespaces/{namespace}/serviceaccounts/{name}/token { #_apiv1namespaces_namespace_serviceaccounts_name_token }
+### /api/v1/namespaces/{namespace}/serviceaccounts/{name}/token { #_apiv1namespacesnamespaceserviceaccountsnametoken }
 
 **Global path parameters**
 

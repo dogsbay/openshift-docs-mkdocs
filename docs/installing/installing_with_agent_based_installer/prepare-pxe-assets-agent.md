@@ -287,19 +287,19 @@ Create the assets and optional script to implement in your PXE infrastructure.
 
 ## Manually adding IBM Z agents { #installing-ocp-agent-ibm-z_prepare-pxe-assets-agent }
 
-After creating the PXE assets, you can add IBM Z(R) agents.
+After creating the PXE assets, you can add IBM Z® agents.
 
-Only use this procedure for IBM Z(R) clusters.
+Only use this procedure for IBM Z® clusters.
 
-Depending on your IBM Z(R) environment, you can choose from the following options:
+Depending on your IBM Z® environment, you can choose from the following options:
 
-- Adding IBM Z(R) agents with z/VM
-- Adding IBM Z(R) agents with RHEL KVM
-- Adding IBM Z(R) agents with Logical Partition (LPAR)
+- Adding IBM Z® agents with z/VM
+- Adding IBM Z® agents with RHEL KVM
+- Adding IBM Z® agents with Logical Partition (LPAR)
 
 !!! note
 
-    Currently, ISO boot support on IBM Z(R) (`s390x`) is available only for Red Hat Enterprise Linux (RHEL) KVM, which provides the flexibility to choose either PXE or ISO-based installation. For installations with z/VM and Logical Partition (LPAR), only PXE boot is supported.
+    Currently, ISO boot support on IBM Z® (`s390x`) is available only for Red Hat Enterprise Linux (RHEL) KVM, which provides the flexibility to choose either PXE or ISO-based installation. For installations with z/VM and Logical Partition (LPAR), only PXE boot is supported.
 
 ### Networking requirements for IBM Z { #networking-reqs-ibm-z_prepare-pxe-assets-agent }
 
@@ -378,7 +378,7 @@ You can specify a static IP address on IBM Z machines that use Logical Partition
 
 ### Adding IBM Z agents with z/VM { #installing-ocp-agent-ibm-z-zvm_prepare-pxe-assets-agent }
 
-You can manually add IBM Z(R) agents with z/VM. Only use this procedure for IBM Z(R) clusters with z/VM.
+You can manually add IBM Z® agents with z/VM. Only use this procedure for IBM Z® clusters with z/VM.
 
 **Prerequisites**
 
@@ -407,7 +407,7 @@ You can manually add IBM Z(R) agents with z/VM. Only use this procedure for IBM 
 
     - For the `coreos.live.rootfs_url` artifact, specify the matching `rootfs` artifact for the `kernel` and `initramfs` that you are booting. Only HTTP and HTTPS protocols are supported.
 
-    - For the `ip` parameter, assign the IP address automatically using DHCP, or manually assign the IP address, as described in "Installing a cluster with z/VM on IBM Z(R) and IBM(R) LinuxONE".
+    - For the `ip` parameter, assign the IP address automatically using DHCP, or manually assign the IP address, as described in "Installing a cluster with z/VM on IBM Z® and IBM® LinuxONE".
 
     - The default for `zfcp.allow_lun_scan` is `1`. Omit this entry when using an OSA network adapter.
 
@@ -458,7 +458,7 @@ You can manually add IBM Z(R) agents with z/VM. Only use this procedure for IBM 
 
 ### Adding IBM Z agents with RHEL KVM { #installing-ocp-agent-ibm-z-kvm_prepare-pxe-assets-agent }
 
-You can manually add IBM Z(R) agents with RHEL KVM. Only use this procedure for IBM Z(R) clusters with RHEL KVM.
+You can manually add IBM Z® agents with RHEL KVM. Only use this procedure for IBM Z® clusters with RHEL KVM.
 
 !!! note
 
@@ -497,7 +497,7 @@ You can manually add IBM Z(R) agents with RHEL KVM. Only use this procedure for 
 
 3. Optional: Enable FIPS mode.
 
-    To enable FIPS mode on IBM Z(R) clusters with RHEL KVM you must use PXE boot instead and run the `virt-install` command with the following parameters:
+    To enable FIPS mode on IBM Z® clusters with RHEL KVM you must use PXE boot instead and run the `virt-install` command with the following parameters:
 
     ```terminal title="PXE boot"
     $ virt-install \
@@ -534,7 +534,7 @@ You can manually add IBM Z(R) agents with RHEL KVM. Only use this procedure for 
     !!! note
 
         - For KVM-based installations using DASD devices on IBM Z, a partition (for example, `/dev/dasdb1`) must be created using the `fdasd` partitioning tool.
-        - Currently, only PXE boot is supported to enable FIPS mode on IBM Z(R).
+        - Currently, only PXE boot is supported to enable FIPS mode on IBM Z®.
 
 **Additional resources**
 
@@ -542,9 +542,9 @@ You can manually add IBM Z(R) agents with RHEL KVM. Only use this procedure for 
 
 ### Adding IBM Z agents in a Logical Partition (LPAR) { #adding-ibm-z-lpar-agents_prepare-pxe-assets-agent }
 
-You can manually add IBM Z(R) agents to your cluster that runs in an LPAR environment.
+You can manually add IBM Z® agents to your cluster that runs in an LPAR environment.
 
-Use this procedure only for IBM Z(R) clusters running in an LPAR.
+Use this procedure only for IBM Z® clusters running in an LPAR.
 
 **Prerequisites**
 

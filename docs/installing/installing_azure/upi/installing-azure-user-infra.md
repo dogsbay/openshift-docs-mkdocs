@@ -596,7 +596,7 @@ Record the values of the `appId` and `password` parameters from the output. You 
 
 Based on your subscription, the installation program dynamically generates the list of available Microsoft Azure public regions.
 
-#### Supported Azure public regions { #_supported_azure_short_public_regions }
+#### Supported Azure public regions { #_supported_azure_public_regions }
 
 - `australiacentral` (Australia Central)
 - `australiaeast` (Australia East)
@@ -646,7 +646,7 @@ Based on your subscription, the installation program dynamically generates the l
 - `westus2` (West US 2)
 - `westus3` (West US 3)
 
-#### Supported Azure Government regions { #_supported_azure_short_government_regions }
+#### Supported Azure Government regions { #_supported_azure_government_regions }
 
 Support for the following Microsoft Azure Government (MAG) regions was added in OpenShift Container Platform version 4.6:
 
@@ -741,8 +741,8 @@ To ensure that your OpenShift Container Platform cluster runs as expected, each 
 
     - x86-64 architecture requires x86-64-v2 ISA
     - ARM64 architecture requires ARMv8.0-A ISA
-    - ppc64le architecture requires IBM(R) Power9 ISA
-    - s390x architecture requires IBM(R) z14 ISA
+    - ppc64le architecture requires IBM® Power9 ISA
+    - s390x architecture requires IBM® z14 ISA
 
     For more information, see [Architectures](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.8_release_notes/index#architectures) in the RHEL documentation.
 

@@ -60,7 +60,7 @@ Required
 | `schema`       | `object`          | FirmwareSchema is a reference to the Schema used to describe each FirmwareSetting. By default, this will be a Schema in the same Namespace as the settings but it can be overwritten in the Spec |
 | `settings`     | `object (string)` | Settings are the firmware settings stored as name/value pairs                                                                                                                                    |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   Track whether settings stored in the spec are valid based on the schema
@@ -70,7 +70,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -96,7 +96,7 @@ Required
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.schema { #_statusschema }
+### .status.schema { #_status_schema }
 
 Description
 :   FirmwareSchema is a reference to the Schema used to describe each FirmwareSetting. By default, this will be a Schema in the same Namespace as the settings but it can be overwritten in the Spec
@@ -142,7 +142,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified HostFirmwareSettings
     - `PUT`: replace status of the specified HostFirmwareSettings
 
-### /apis/metal3.io/v1alpha1/hostfirmwaresettings { #_apismetal3iov1alpha1hostfirmwaresettings }
+### /apis/metal3.io/v1alpha1/hostfirmwaresettings { #_apismetal3_iov1alpha1hostfirmwaresettings }
 
 HTTP method
 :   ```
@@ -161,7 +161,7 @@ Description
 | 200 - OK           | [`HostFirmwareSettingsList`](../objects.md#io-metal3-v1alpha1-HostFirmwareSettingsList) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwaresettings { #_apismetal3iov1alpha1namespaces_namespace_hostfirmwaresettings }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwaresettings { #_apismetal3_iov1alpha1namespacesnamespacehostfirmwaresettings }
 
 HTTP method
 :   ```
@@ -229,7 +229,7 @@ Description
 | 202 - Accepted     | [`HostFirmwareSettings`](hostfirmwaresettings-metal3-io-v1alpha1.md#hostfirmwaresettings-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                               |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwaresettings/{name} { #_apismetal3iov1alpha1namespaces_namespace_hostfirmwaresettings_name }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwaresettings/{name} { #_apismetal3_iov1alpha1namespacesnamespacehostfirmwaresettingsname }
 
 **Global path parameters**
 
@@ -333,7 +333,7 @@ Description
 | 201 - Created      | [`HostFirmwareSettings`](hostfirmwaresettings-metal3-io-v1alpha1.md#hostfirmwaresettings-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                               |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwaresettings/{name}/status { #_apismetal3iov1alpha1namespaces_namespace_hostfirmwaresettings_name_status }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwaresettings/{name}/status { #_apismetal3_iov1alpha1namespacesnamespacehostfirmwaresettingsnamestatus }
 
 **Global path parameters**
 

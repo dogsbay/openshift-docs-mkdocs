@@ -50,7 +50,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified RoleBinding
     - `PUT`: replace the specified RoleBinding
 
-### /apis/authorization.openshift.io/v1/rolebindings { #_apisauthorizationopenshiftiov1rolebindings }
+### /apis/authorization.openshift.io/v1/rolebindings { #_apisauthorization_openshift_iov1rolebindings }
 
 HTTP method
 :   ```
@@ -69,7 +69,7 @@ Description
 | 200 - OK           | [`RoleBindingList`](../objects.md#com-github-openshift-api-authorization-v1-RoleBindingList) schema |
 | 401 - Unauthorized | Empty                                                                                               |
 
-### /apis/authorization.openshift.io/v1/namespaces/{namespace}/rolebindings { #_apisauthorizationopenshiftiov1namespaces_namespace_rolebindings }
+### /apis/authorization.openshift.io/v1/namespaces/{namespace}/rolebindings { #_apisauthorization_openshift_iov1namespacesnamespacerolebindings }
 
 HTTP method
 :   ```
@@ -120,7 +120,7 @@ Description
 | 202 - Accepted     | [`RoleBinding`](rolebinding-authorization-openshift-io-v1.md#rolebinding-authorization-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                          |
 
-### /apis/authorization.openshift.io/v1/namespaces/{namespace}/rolebindings/{name} { #_apisauthorizationopenshiftiov1namespaces_namespace_rolebindings_name }
+### /apis/authorization.openshift.io/v1/namespaces/{namespace}/rolebindings/{name} { #_apisauthorization_openshift_iov1namespacesnamespacerolebindingsname }
 
 **Global path parameters**
 

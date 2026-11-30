@@ -38,7 +38,7 @@ Type
     `array`
     ```
 
-### .rules\[\] { #_rules }
+### .rules\[\] { #_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.
@@ -77,7 +77,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified ClusterRole
     - `PUT`: replace the specified ClusterRole
 
-### /apis/authorization.openshift.io/v1/clusterroles { #_apisauthorizationopenshiftiov1clusterroles }
+### /apis/authorization.openshift.io/v1/clusterroles { #_apisauthorization_openshift_iov1clusterroles }
 
 HTTP method
 :   ```
@@ -128,7 +128,7 @@ Description
 | 202 - Accepted     | [`ClusterRole`](clusterrole-authorization-openshift-io-v1.md#clusterrole-authorization-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                          |
 
-### /apis/authorization.openshift.io/v1/clusterroles/{name} { #_apisauthorizationopenshiftiov1clusterroles_name }
+### /apis/authorization.openshift.io/v1/clusterroles/{name} { #_apisauthorization_openshift_iov1clusterrolesname }
 
 **Global path parameters**
 

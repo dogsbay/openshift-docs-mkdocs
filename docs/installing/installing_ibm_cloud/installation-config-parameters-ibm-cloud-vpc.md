@@ -4,7 +4,7 @@ title: Installation configuration parameters for IBM Cloud
 
 # Installation configuration parameters for IBM Cloud { #installation-config-parameters-ibm-cloud-vpc }
 
-Before you deploy an OpenShift Container Platform cluster on IBM Cloud(R), you give values for parameters to customize your cluster and the platform that hosts it.
+Before you deploy an OpenShift Container Platform cluster on IBM Cloud®, you give values for parameters to customize your cluster and the platform that hosts it.
 
 When you create the `install-config.yaml` file, you give values for the required parameters through the command line. You can then change the `install-config.yaml` file to customize your cluster further.
 
@@ -253,9 +253,9 @@ Optional installation configuration parameters are described in the following ta
 
 ### Additional IBM Cloud configuration parameters { #installation-configuration-parameters-additional-ibm-cloud_installation-config-parameters-ibm-cloud-vpc }
 
-Additional IBM Cloud(R) configuration parameters are described in the following table:
+Additional IBM Cloud® configuration parameters are described in the following table:
 
-**Additional IBM Cloud(R) parameters**
+**Additional IBM Cloud® parameters**
 
 <table>
 <thead>
@@ -318,4 +318,4 @@ Additional IBM Cloud(R) configuration parameters are described in the following 
 
 
 1. Whether you define an existing resource group, or if the installation program creates one, determines how the resource group is treated when the cluster is uninstalled. If you define a resource group, the installation program removes all of the installer-provisioned resources, but leaves the resource group alone; if a resource group is created as part of the installation, the installation program removes all of the installer-provisioned resources and the resource group.
-2. To determine which profile best meets your needs, see [Instance Profiles](https://cloud.ibm.com/docs/vpc?topic=vpc-profiles&interface=ui) in the IBM(R) documentation.
+2. To determine which profile best meets your needs, see [Instance Profiles](https://cloud.ibm.com/docs/vpc?topic=vpc-profiles&interface=ui) in the IBM® documentation.

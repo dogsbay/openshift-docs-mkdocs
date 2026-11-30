@@ -55,7 +55,7 @@ Type
 | `error`          | `object` | Error count and message when attaching/detaching |
 | `lastReconciled` | `string` | Time of last reconciliation                      |
 
-### .status.attachedImage { #_statusattachedimage }
+### .status.attachedImage { #_status_attachedimage }
 
 Description
 :   Currently attached DataImage
@@ -72,7 +72,7 @@ Required
 | -------- | -------- | ----------- |
 | `url`    | `string` |             |
 
-### .status.error { #_statuserror }
+### .status.error { #_status_error }
 
 Description
 :   Error count and message when attaching/detaching
@@ -118,7 +118,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified DataImage
     - `PUT`: replace status of the specified DataImage
 
-### /apis/metal3.io/v1alpha1/dataimages { #_apismetal3iov1alpha1dataimages }
+### /apis/metal3.io/v1alpha1/dataimages { #_apismetal3_iov1alpha1dataimages }
 
 HTTP method
 :   ```
@@ -137,7 +137,7 @@ Description
 | 200 - OK           | [`DataImageList`](../objects.md#io-metal3-v1alpha1-DataImageList) schema |
 | 401 - Unauthorized | Empty                                                                    |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/dataimages { #_apismetal3iov1alpha1namespaces_namespace_dataimages }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/dataimages { #_apismetal3_iov1alpha1namespacesnamespacedataimages }
 
 HTTP method
 :   ```
@@ -205,7 +205,7 @@ Description
 | 202 - Accepted     | [`DataImage`](dataimage-metal3-io-v1alpha1.md#dataimage-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                              |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/dataimages/{name} { #_apismetal3iov1alpha1namespaces_namespace_dataimages_name }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/dataimages/{name} { #_apismetal3_iov1alpha1namespacesnamespacedataimagesname }
 
 **Global path parameters**
 
@@ -309,7 +309,7 @@ Description
 | 201 - Created      | [`DataImage`](dataimage-metal3-io-v1alpha1.md#dataimage-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                              |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/dataimages/{name}/status { #_apismetal3iov1alpha1namespaces_namespace_dataimages_name_status }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/dataimages/{name}/status { #_apismetal3_iov1alpha1namespacesnamespacedataimagesnamestatus }
 
 **Global path parameters**
 

@@ -48,7 +48,7 @@ Required
 | `to`     | `array`  | To describes the resources that may be referenced by the resources described in "From". Each entry in this list MUST be considered to be an additional place that references can be valid to, or to put this another way, entries MUST be combined using OR.<br>Support: Core               |
 | `to[]`   | `object` | ReferenceGrantTo describes what Kinds are allowed as targets of the references.                                                                                                                                                                                                             |
 
-### .spec.from { #_specfrom }
+### .spec.from { #_spec_from }
 
 Description
 :   From describes the trusted namespaces and kinds that can reference the resources described in "To". Each entry in this list MUST be considered to be an additional place that references can be valid from, or to put this another way, entries MUST be combined using OR.
@@ -60,7 +60,7 @@ Type
     `array`
     ```
 
-### .spec.from\[\] { #_specfrom }
+### .spec.from\[\] { #_spec_from_2 }
 
 Description
 :   ReferenceGrantFrom describes trusted namespaces and kinds.
@@ -81,7 +81,7 @@ Required
 | `kind`      | `string` | Kind is the kind of the referent. Although implementations may support additional resources, the following types are part of the "Core" support level for this field.<br>When used to permit a SecretObjectReference:<br>\* Gateway<br>When used to permit a BackendObjectReference:<br>\* GRPCRoute \* HTTPRoute \* TCPRoute \* TLSRoute \* UDPRoute |
 | `namespace` | `string` | Namespace is the namespace of the referent.<br>Support: Core                                                                                                                                                                                                                                                                                          |
 
-### .spec.to { #_specto }
+### .spec.to { #_spec_to }
 
 Description
 :   To describes the resources that may be referenced by the resources described in "From". Each entry in this list MUST be considered to be an additional place that references can be valid to, or to put this another way, entries MUST be combined using OR.
@@ -93,7 +93,7 @@ Type
     `array`
     ```
 
-### .spec.to\[\] { #_specto }
+### .spec.to\[\] { #_spec_to_2 }
 
 Description
 :   ReferenceGrantTo describes what Kinds are allowed as targets of the references.
@@ -134,7 +134,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified ReferenceGrant
     - `PUT`: replace the specified ReferenceGrant
 
-### /apis/gateway.networking.k8s.io/v1beta1/referencegrants { #_apisgatewaynetworkingk8siov1beta1referencegrants }
+### /apis/gateway.networking.k8s.io/v1beta1/referencegrants { #_apisgateway_networking_k8s_iov1beta1referencegrants }
 
 HTTP method
 :   ```
@@ -153,7 +153,7 @@ Description
 | 200 - OK           | [`ReferenceGrantList`](../objects.md#io-k8s-networking-gateway-v1beta1-ReferenceGrantList) schema |
 | 401 - Unauthorized | Empty                                                                                             |
 
-### /apis/gateway.networking.k8s.io/v1beta1/namespaces/{namespace}/referencegrants { #_apisgatewaynetworkingk8siov1beta1namespaces_namespace_referencegrants }
+### /apis/gateway.networking.k8s.io/v1beta1/namespaces/{namespace}/referencegrants { #_apisgateway_networking_k8s_iov1beta1namespacesnamespacereferencegrants }
 
 HTTP method
 :   ```
@@ -221,7 +221,7 @@ Description
 | 202 - Accepted     | [`ReferenceGrant`](referencegrant-gateway-networking-k8s-io-v1beta1.md#referencegrant-gateway-networking-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                           |
 
-### /apis/gateway.networking.k8s.io/v1beta1/namespaces/{namespace}/referencegrants/{name} { #_apisgatewaynetworkingk8siov1beta1namespaces_namespace_referencegrants_name }
+### /apis/gateway.networking.k8s.io/v1beta1/namespaces/{namespace}/referencegrants/{name} { #_apisgateway_networking_k8s_iov1beta1namespacesnamespacereferencegrantsname }
 
 **Global path parameters**
 

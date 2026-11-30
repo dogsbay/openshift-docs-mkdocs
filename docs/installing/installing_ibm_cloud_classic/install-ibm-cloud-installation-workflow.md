@@ -2,13 +2,13 @@
 title: Setting up the environment for an OpenShift Container Platform installation on IBM Cloud(R) Bare Metal (Classic)
 ---
 
-# Setting up the environment for an OpenShift Container Platform installation on IBM Cloud(R) Bare Metal (Classic) { #install-ibm-cloud-installation-workflow }
+# Setting up the environment for an OpenShift Container Platform installation on IBM Cloud® Bare Metal (Classic) { #install-ibm-cloud-installation-workflow }
 
-After you complete the prerequisites, set up the environment for an OpenShift Container Platform installation on IBM Cloud(R) Bare Metal (Classic) by preparing the provisioner node, configuring the network, and deploying the cluster.
+After you complete the prerequisites, set up the environment for an OpenShift Container Platform installation on IBM Cloud® Bare Metal (Classic) by preparing the provisioner node, configuring the network, and deploying the cluster.
 
-## Preparing the provisioner node on IBM Cloud(R) Bare Metal (Classic) infrastructure { #preparing-the-provisioner-node-for-openshift-install-on-ibm-cloud_install-ibm-cloud-installation-workflow }
+## Preparing the provisioner node on IBM Cloud® Bare Metal (Classic) infrastructure { #preparing-the-provisioner-node-for-openshift-install-on-ibm-cloud_install-ibm-cloud-installation-workflow }
 
-Before you install OpenShift Container Platform on IBM Cloud(R) Bare Metal (Classic) infrastructure, prepare the provisioner node by creating a non-root user, configuring network bridges, registering the node, installing required packages, and downloading the pull secret.
+Before you install OpenShift Container Platform on IBM Cloud® Bare Metal (Classic) infrastructure, prepare the provisioner node by creating a non-root user, configuring network bridges, registering the node, installing required packages, and downloading the pull secret.
 
 **Procedure**
 
@@ -239,9 +239,9 @@ Before you install OpenShift Container Platform on IBM Cloud(R) Bare Metal (Clas
 
 ## Configuring the public subnet { #configuring-the-public-subnet_install-ibm-cloud-installation-workflow }
 
-To offer DHCP services for OpenShift Container Platform cluster nodes on the public subnet in IBM Cloud(R) Bare Metal (Classic), you can install and configure `dnsmasq` on the provisioner node.
+To offer DHCP services for OpenShift Container Platform cluster nodes on the public subnet in IBM Cloud® Bare Metal (Classic), you can install and configure `dnsmasq` on the provisioner node.
 
-All of the OpenShift Container Platform cluster nodes must be on the public subnet. IBM Cloud(R) Bare Metal (Classic) does not offer a DHCP server on the subnet. Set it up separately on the provisioner node.
+All of the OpenShift Container Platform cluster nodes must be on the public subnet. IBM Cloud® Bare Metal (Classic) does not offer a DHCP server on the subnet. Set it up separately on the provisioner node.
 
 You must reset the BASH variables defined when preparing the provisioner node. Rebooting the provisioner node after preparing it will delete the BASH variables set before.
 
@@ -469,9 +469,9 @@ Extract the OpenShift Container Platform installer after retrieving it to prepar
 
 ## Configuring the install-config.yaml file { #configuring-the-install-config-file_install-ibm-cloud-installation-workflow }
 
-To configure OpenShift Container Platform for IBM Cloud(R) Bare Metal (Classic) infrastructure, you can edit the `install-config.yaml` file to set the required IPMI privilege level and hardware parameters for your bare-metal nodes.
+To configure OpenShift Container Platform for IBM Cloud® Bare Metal (Classic) infrastructure, you can edit the `install-config.yaml` file to set the required IPMI privilege level and hardware parameters for your bare-metal nodes.
 
-The `install-config.yaml` file requires some additional details. Most of the information is teaching the installation program and the resulting cluster enough about the available IBM Cloud(R) Bare Metal (Classic) hardware so that it is able to fully manage it. The material difference between installing on bare metal and installing on IBM Cloud(R) Bare Metal (Classic) is that you must explicitly set the privilege level for IPMI in the BMC section of the `install-config.yaml` file.
+The `install-config.yaml` file requires some additional details. Most of the information is teaching the installation program and the resulting cluster enough about the available IBM Cloud® Bare Metal (Classic) hardware so that it is able to fully manage it. The material difference between installing on bare metal and installing on IBM Cloud® Bare Metal (Classic) is that you must explicitly set the privilege level for IPMI in the BMC section of the `install-config.yaml` file.
 
 **Procedure**
 
@@ -526,7 +526,7 @@ The `install-config.yaml` file requires some additional details. Most of the inf
     where:
 
     `bmc.address`
-    :   Specifies the IPMI address with `privilegelevel=OPERATOR`. IBM Cloud(R) Bare Metal (Classic) infrastructure requires this privilege level.
+    :   Specifies the IPMI address with `privilegelevel=OPERATOR`. IBM Cloud® Bare Metal (Classic) infrastructure requires this privilege level.
 
 `bootMACAddress`
 :   Specifies the MAC address of the private `provisioning` network NIC for the corresponding node.

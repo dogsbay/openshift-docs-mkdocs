@@ -68,7 +68,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified HostUpdatePolicy
     - `PUT`: replace the specified HostUpdatePolicy
 
-### /apis/metal3.io/v1alpha1/hostupdatepolicies { #_apismetal3iov1alpha1hostupdatepolicies }
+### /apis/metal3.io/v1alpha1/hostupdatepolicies { #_apismetal3_iov1alpha1hostupdatepolicies }
 
 HTTP method
 :   ```
@@ -87,7 +87,7 @@ Description
 | 200 - OK           | [`HostUpdatePolicyList`](../objects.md#io-metal3-v1alpha1-HostUpdatePolicyList) schema |
 | 401 - Unauthorized | Empty                                                                                  |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostupdatepolicies { #_apismetal3iov1alpha1namespaces_namespace_hostupdatepolicies }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostupdatepolicies { #_apismetal3_iov1alpha1namespacesnamespacehostupdatepolicies }
 
 HTTP method
 :   ```
@@ -155,7 +155,7 @@ Description
 | 202 - Accepted     | [`HostUpdatePolicy`](hostupdatepolicy-metal3-io-v1alpha1.md#hostupdatepolicy-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                   |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostupdatepolicies/{name} { #_apismetal3iov1alpha1namespaces_namespace_hostupdatepolicies_name }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostupdatepolicies/{name} { #_apismetal3_iov1alpha1namespacesnamespacehostupdatepoliciesname }
 
 **Global path parameters**
 

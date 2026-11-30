@@ -52,7 +52,7 @@ Required
 | `triggeredBy`               | `array`                                                                         | triggeredBy describes which triggers started the most recent update to the build configuration and contains information about those triggers.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | `triggeredBy[]`             | `object`                                                                        | BuildTriggerCause holds information about a triggered build. It is used for displaying build trigger data for each build and build configuration in oc describe. It is also used to describe which triggers led to the most recent update in the build configuration.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-### .spec.output { #_specoutput }
+### .spec.output { #_spec_output }
 
 Description
 :   BuildOutput is input to a build strategy and describes the container image that the strategy should produce.
@@ -69,7 +69,7 @@ Type
 | `pushSecret`    | [`LocalObjectReference`](../objects.md#io-k8s-api-core-v1-LocalObjectReference) | pushSecret is the name of a Secret that would be used for setting up the authentication for executing the Docker push to authentication enabled Docker Registry (or Docker Hub).                                                                                                                                                             |
 | `to`            | [`ObjectReference`](../objects.md#io-k8s-api-core-v1-ObjectReference)           | to defines an optional location to push the output of this build to. Kind must be one of 'ImageStreamTag' or 'DockerImage'. This value will be used to look up a container image repository to push to. In the case of an ImageStreamTag, the ImageStreamTag will be looked for in the namespace of the build unless Namespace is specified. |
 
-### .spec.output.imageLabels { #_specoutputimagelabels }
+### .spec.output.imageLabels { #_spec_output_imagelabels }
 
 Description
 :   imageLabels define a list of labels that are applied to the resulting image. If there are multiple labels with the same name then the last one in the list is used.
@@ -79,7 +79,7 @@ Type
     `array`
     ```
 
-### .spec.output.imageLabels\[\] { #_specoutputimagelabels }
+### .spec.output.imageLabels\[\] { #_spec_output_imagelabels_2 }
 
 Description
 :   ImageLabel represents a label applied to the resulting image.
@@ -97,7 +97,7 @@ Required
 | `name`   | `string` | name defines the name of the label. It must have non-zero length. |
 | `value`  | `string` | value defines the literal value of the label.                     |
 
-### .spec.postCommit { #_specpostcommit }
+### .spec.postCommit { #_spec_postcommit }
 
 Description
 :   A BuildPostCommitSpec holds a build post commit hook specification. The hook executes a command in a temporary container running the build output image, immediately after the last layer of the image is committed and before the image is pushed to a registry. The command is executed with the current working directory ($PWD) set to the image’s WORKDIR.
@@ -156,7 +156,7 @@ Type
 | `command` | `array (string)` | command is the command to run. It may not be specified with Script. This might be needed if the image doesn’t have `/bin/sh`, or if you do not want to use a shell. In all other cases, using Script might be more convenient.                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `script`  | `string`         | script is a shell script to be run with `/bin/sh -ic`. It may not be specified with Command. Use Script when a shell script is appropriate to execute the post build hook, for example for running unit tests with `rake test`. If you need control over the image entrypoint, or if the image does not have `/bin/sh`, use Command and/or Args. The `-i` flag is needed to support CentOS and RHEL images that use Software Collections (SCL), in order to have the appropriate collections enabled in the shell. E.g., in the Ruby image, this is necessary to make `ruby`, `bundle` and other binaries available in the PATH. |
 
-### .spec.revision { #_specrevision }
+### .spec.revision { #_spec_revision }
 
 Description
 :   SourceRevision is the revision or commit information from the source for the build
@@ -174,7 +174,7 @@ Required
 | `git`    | `object` | GitSourceRevision is the commit information from a git source for a build             |
 | `type`   | `string` | type of the build source, may be one of 'Source', 'Dockerfile', 'Binary', or 'Images' |
 
-### .spec.revision.git { #_specrevisiongit }
+### .spec.revision.git { #_spec_revision_git }
 
 Description
 :   GitSourceRevision is the commit information from a git source for a build
@@ -191,7 +191,7 @@ Type
 | `committer` | `object` | SourceControlUser defines the identity of a user of source control |
 | `message`   | `string` | message is the description of a specific commit                    |
 
-### .spec.revision.git.author { #_specrevisiongitauthor }
+### .spec.revision.git.author { #_spec_revision_git_author }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -206,7 +206,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.revision.git.committer { #_specrevisiongitcommitter }
+### .spec.revision.git.committer { #_spec_revision_git_committer }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -221,7 +221,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.source { #_specsource }
+### .spec.source { #_spec_source }
 
 Description
 :   BuildSource is the SCM used for the build.
@@ -246,7 +246,7 @@ Type
 | `sourceSecret` | [`LocalObjectReference`](../objects.md#io-k8s-api-core-v1-LocalObjectReference) | sourceSecret is the name of a Secret that would be used for setting up the authentication for cloning private repository. The secret contains valid credentials for remote repository, where the data’s key represent the authentication method to be used and value is the base64 encoded credentials. Supported auth methods are: ssh-privatekey.                                                                                                                                                                                                                                                                                                                                                    |
 | `type`         | `string`                                                                        | type of build input to accept                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.source.binary { #_specsourcebinary }
+### .spec.source.binary { #_spec_source_binary }
 
 Description
 :   BinaryBuildSource describes a binary file to be used for the Docker and Source build strategies, where the file will be extracted and used as the build source.
@@ -260,7 +260,7 @@ Type
 | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `asFile` | `string` | asFile indicates that the provided binary input should be considered a single file within the build input. For example, specifying "webapp.war" would place the provided binary as `/webapp.war` for the builder. If left empty, the Docker and Source build strategies assume this file is a zip, tar, or tar.gz file and extract it as the source. The custom strategy receives this binary as standard input. This filename may not contain slashes or be '..' or '.'. |
 
-### .spec.source.configMaps { #_specsourceconfigmaps }
+### .spec.source.configMaps { #_spec_source_configmaps }
 
 Description
 :   configMaps represents a list of configMaps and their destinations that will be used for the build.
@@ -270,7 +270,7 @@ Type
     `array`
     ```
 
-### .spec.source.configMaps\[\] { #_specsourceconfigmaps }
+### .spec.source.configMaps\[\] { #_spec_source_configmaps_2 }
 
 Description
 :   ConfigMapBuildSource describes a configmap and its destination directory that will be used only at the build time. The content of the configmap referenced here will be copied into the destination directory instead of mounting.
@@ -288,7 +288,7 @@ Required
 | `configMap`      | [`LocalObjectReference`](../objects.md#io-k8s-api-core-v1-LocalObjectReference) | configMap is a reference to an existing configmap that you want to use in your build.                                                                                                                                                                                                                                                                                                                 |
 | `destinationDir` | `string`                                                                        | destinationDir is the directory where the files from the configmap should be available for the build time. For the Source build strategy, these will be injected into a container where the assemble script runs. For the container image build strategy, these will be copied into the build directory, where the Dockerfile is located, so users can ADD or COPY them during container image build. |
 
-### .spec.source.git { #_specsourcegit }
+### .spec.source.git { #_spec_source_git }
 
 Description
 :   GitBuildSource defines the parameters of a Git SCM
@@ -309,7 +309,7 @@ Required
 | `ref`        | `string` | ref is the branch/tag/ref to build.                                                                              |
 | `uri`        | `string` | uri points to the source that will be built. The structure of the source will depend on the type of build to run |
 
-### .spec.source.images { #_specsourceimages }
+### .spec.source.images { #_spec_source_images }
 
 Description
 :   images describes a set of images to be used to provide source for the build
@@ -319,7 +319,7 @@ Type
     `array`
     ```
 
-### .spec.source.images\[\] { #_specsourceimages }
+### .spec.source.images\[\] { #_spec_source_images_2 }
 
 Description
 :   ImageSource is used to describe build source that will be extracted from an image or used during a multi stage build. A reference of type ImageStreamTag, ImageStreamImage or DockerImage may be used. A pull secret can be specified to pull the image from an external registry or override the default service account secret if pulling from the internal registry. Image sources can either be used to extract content from an image and place it into the build context along with the repository source, or used directly during a multi-stage container image build to allow content to be copied without overwriting the contents of the repository source (see the 'paths' and 'as' fields).
@@ -340,7 +340,7 @@ Required
 | `paths[]`    | `object`                                                                        | ImageSourcePath describes a path to be copied from a source image and its destination within the build directory.                                                                                                                                                                                                                                                                                                                                   |
 | `pullSecret` | [`LocalObjectReference`](../objects.md#io-k8s-api-core-v1-LocalObjectReference) | pullSecret is a reference to a secret to be used to pull the image from a registry If the image is pulled from the OpenShift registry, this field does not need to be set.                                                                                                                                                                                                                                                                          |
 
-### .spec.source.images\[\].paths { #_specsourceimagespaths }
+### .spec.source.images\[\].paths { #_spec_source_images_paths }
 
 Description
 :   paths is a list of source and destination paths to copy from the image. This content will be copied into the build context prior to starting the build. If no paths are set, the build context will not be altered.
@@ -350,7 +350,7 @@ Type
     `array`
     ```
 
-### .spec.source.images\[\].paths\[\] { #_specsourceimagespaths }
+### .spec.source.images\[\].paths\[\] { #_spec_source_images_paths_2 }
 
 Description
 :   ImageSourcePath describes a path to be copied from a source image and its destination within the build directory.
@@ -369,7 +369,7 @@ Required
 | `destinationDir` | `string` | destinationDir is the relative directory within the build directory where files copied from the image are placed.                                                                                                                                           |
 | `sourcePath`     | `string` | sourcePath is the absolute path of the file or directory inside the image to copy to the build directory.  If the source path ends in /. then the content of the directory will be copied, but the directory itself will not be created at the destination. |
 
-### .spec.source.secrets { #_specsourcesecrets }
+### .spec.source.secrets { #_spec_source_secrets }
 
 Description
 :   secrets represents a list of secrets and their destinations that will be used only for the build.
@@ -379,7 +379,7 @@ Type
     `array`
     ```
 
-### .spec.source.secrets\[\] { #_specsourcesecrets }
+### .spec.source.secrets\[\] { #_spec_source_secrets_2 }
 
 Description
 :   SecretBuildSource describes a secret and its destination directory that will be used only at the build time. The content of the secret referenced here will be copied into the destination directory instead of mounting.
@@ -397,7 +397,7 @@ Required
 | `destinationDir` | `string`                                                                        | destinationDir is the directory where the files from the secret should be available for the build time. For the Source build strategy, these will be injected into a container where the assemble script runs. Later, when the script finishes, all files injected will be truncated to zero length. For the container image build strategy, these will be copied into the build directory, where the Dockerfile is located, so users can ADD or COPY them during container image build. |
 | `secret`         | [`LocalObjectReference`](../objects.md#io-k8s-api-core-v1-LocalObjectReference) | secret is a reference to an existing secret that you want to use in your build.                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.strategy { #_specstrategy }
+### .spec.strategy { #_spec_strategy }
 
 Description
 :   BuildStrategy contains the details of how to perform a build.
@@ -415,7 +415,7 @@ Type
 | `sourceStrategy`          | `object` | SourceBuildStrategy defines input parameters specific to an Source build.                                               |
 | `type`                    | `string` | type is the kind of build strategy.                                                                                     |
 
-### .spec.strategy.customStrategy { #_specstrategycustomstrategy }
+### .spec.strategy.customStrategy { #_spec_strategy_customstrategy }
 
 Description
 :   CustomBuildStrategy defines input parameters specific to Custom build.
@@ -439,7 +439,7 @@ Required
 | `secrets`            | `array`                                                                         | secrets is a list of additional secrets that will be included in the build pod                                                                              |
 | `secrets[]`          | `object`                                                                        | SecretSpec specifies a secret to be included in a build pod and its corresponding mount point                                                               |
 
-### .spec.strategy.customStrategy.secrets { #_specstrategycustomstrategysecrets }
+### .spec.strategy.customStrategy.secrets { #_spec_strategy_customstrategy_secrets }
 
 Description
 :   secrets is a list of additional secrets that will be included in the build pod
@@ -449,7 +449,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.customStrategy.secrets\[\] { #_specstrategycustomstrategysecrets }
+### .spec.strategy.customStrategy.secrets\[\] { #_spec_strategy_customstrategy_secrets_2 }
 
 Description
 :   SecretSpec specifies a secret to be included in a build pod and its corresponding mount point
@@ -468,7 +468,7 @@ Required
 | `mountPath`    | `string`                                                                        | mountPath is the path at which to mount the secret |
 | `secretSource` | [`LocalObjectReference`](../objects.md#io-k8s-api-core-v1-LocalObjectReference) | secretSource is a reference to the secret          |
 
-### .spec.strategy.dockerStrategy { #_specstrategydockerstrategy }
+### .spec.strategy.dockerStrategy { #_spec_strategy_dockerstrategy }
 
 Description
 :   DockerBuildStrategy defines input parameters specific to container image build.
@@ -491,7 +491,7 @@ Type
 | `volumes`                 | `array`                                                                         | volumes is a list of input volumes that can be mounted into the builds runtime environment. Only a subset of Kubernetes Volume sources are supported by builds. More info: https://kubernetes.io/docs/concepts/storage/volumes                                                                                                                                                                                                                                                                                                                                                                                                 |
 | `volumes[]`               | `object`                                                                        | BuildVolume describes a volume that is made available to build pods, such that it can be mounted into buildah’s runtime environment. Only a subset of Kubernetes Volume sources are supported.                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### .spec.strategy.dockerStrategy.volumes { #_specstrategydockerstrategyvolumes }
+### .spec.strategy.dockerStrategy.volumes { #_spec_strategy_dockerstrategy_volumes }
 
 Description
 :   volumes is a list of input volumes that can be mounted into the builds runtime environment. Only a subset of Kubernetes Volume sources are supported by builds. More info: https://kubernetes.io/docs/concepts/storage/volumes
@@ -501,7 +501,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.dockerStrategy.volumes\[\] { #_specstrategydockerstrategyvolumes }
+### .spec.strategy.dockerStrategy.volumes\[\] { #_spec_strategy_dockerstrategy_volumes_2 }
 
 Description
 :   BuildVolume describes a volume that is made available to build pods, such that it can be mounted into buildah’s runtime environment. Only a subset of Kubernetes Volume sources are supported.
@@ -523,7 +523,7 @@ Required
 | `name`     | `string` | name is a unique identifier for this BuildVolume. It must conform to the Kubernetes DNS label standard and be unique within the pod. Names that collide with those added by the build controller will result in a failed build with an error message detailing which name caused the error. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `source`   | `object` | BuildVolumeSource represents the source of a volume to mount Only one of its supported types may be specified at any given time.                                                                                                                                                                                                                                                      |
 
-### .spec.strategy.dockerStrategy.volumes\[\].mounts { #_specstrategydockerstrategyvolumesmounts }
+### .spec.strategy.dockerStrategy.volumes\[\].mounts { #_spec_strategy_dockerstrategy_volumes_mounts }
 
 Description
 :   mounts represents the location of the volume in the image build container
@@ -533,7 +533,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.dockerStrategy.volumes\[\].mounts\[\] { #_specstrategydockerstrategyvolumesmounts }
+### .spec.strategy.dockerStrategy.volumes\[\].mounts\[\] { #_spec_strategy_dockerstrategy_volumes_mounts_2 }
 
 Description
 :   BuildVolumeMount describes the mounting of a Volume within buildah’s runtime environment.
@@ -550,7 +550,7 @@ Required
 | ----------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `destinationPath` | `string` | destinationPath is the path within the buildah runtime environment at which the volume should be mounted. The transient mount within the build image and the backing volume will both be mounted read only. Must be an absolute path, must not contain '..' or ':', and must not collide with a destination path generated by the builder process Paths that collide with those added by the build controller will result in a failed build with an error message detailing which path caused the error. |
 
-### .spec.strategy.dockerStrategy.volumes\[\].source { #_specstrategydockerstrategyvolumessource }
+### .spec.strategy.dockerStrategy.volumes\[\].source { #_spec_strategy_dockerstrategy_volumes_source }
 
 Description
 :   BuildVolumeSource represents the source of a volume to mount Only one of its supported types may be specified at any given time.
@@ -570,7 +570,7 @@ Required
 | `secret`    | [`SecretVolumeSource`](../objects.md#io-k8s-api-core-v1-SecretVolumeSource)       | secret represents a Secret that should populate this volume. More info: https://kubernetes.io/docs/concepts/storage/volumes#secret       |
 | `type`      | `string`                                                                          | type is the BuildVolumeSourceType for the volume source. Type must match the populated volume source. Valid types are: Secret, ConfigMap |
 
-### .spec.strategy.jenkinsPipelineStrategy { #_specstrategyjenkinspipelinestrategy }
+### .spec.strategy.jenkinsPipelineStrategy { #_spec_strategy_jenkinspipelinestrategy }
 
 Description
 :   JenkinsPipelineBuildStrategy holds parameters specific to a Jenkins Pipeline build. Deprecated: use OpenShift Pipelines
@@ -586,7 +586,7 @@ Type
 | `jenkinsfile`     | `string`                                                    | jenkinsfile defines the optional raw contents of a Jenkinsfile which defines a Jenkins pipeline build.                                                                                                                                                                                        |
 | `jenkinsfilePath` | `string`                                                    | jenkinsfilePath is the optional path of the Jenkinsfile that will be used to configure the pipeline relative to the root of the context (contextDir). If both JenkinsfilePath &amp; Jenkinsfile are both not specified, this defaults to Jenkinsfile in the root of the specified contextDir. |
 
-### .spec.strategy.sourceStrategy { #_specstrategysourcestrategy }
+### .spec.strategy.sourceStrategy { #_spec_strategy_sourcestrategy }
 
 Description
 :   SourceBuildStrategy defines input parameters specific to an Source build.
@@ -610,7 +610,7 @@ Required
 | `volumes`     | `array`                                                                         | volumes is a list of input volumes that can be mounted into the builds runtime environment. Only a subset of Kubernetes Volume sources are supported by builds. More info: https://kubernetes.io/docs/concepts/storage/volumes |
 | `volumes[]`   | `object`                                                                        | BuildVolume describes a volume that is made available to build pods, such that it can be mounted into buildah’s runtime environment. Only a subset of Kubernetes Volume sources are supported.                                 |
 
-### .spec.strategy.sourceStrategy.volumes { #_specstrategysourcestrategyvolumes }
+### .spec.strategy.sourceStrategy.volumes { #_spec_strategy_sourcestrategy_volumes }
 
 Description
 :   volumes is a list of input volumes that can be mounted into the builds runtime environment. Only a subset of Kubernetes Volume sources are supported by builds. More info: https://kubernetes.io/docs/concepts/storage/volumes
@@ -620,7 +620,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.sourceStrategy.volumes\[\] { #_specstrategysourcestrategyvolumes }
+### .spec.strategy.sourceStrategy.volumes\[\] { #_spec_strategy_sourcestrategy_volumes_2 }
 
 Description
 :   BuildVolume describes a volume that is made available to build pods, such that it can be mounted into buildah’s runtime environment. Only a subset of Kubernetes Volume sources are supported.
@@ -642,7 +642,7 @@ Required
 | `name`     | `string` | name is a unique identifier for this BuildVolume. It must conform to the Kubernetes DNS label standard and be unique within the pod. Names that collide with those added by the build controller will result in a failed build with an error message detailing which name caused the error. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `source`   | `object` | BuildVolumeSource represents the source of a volume to mount Only one of its supported types may be specified at any given time.                                                                                                                                                                                                                                                      |
 
-### .spec.strategy.sourceStrategy.volumes\[\].mounts { #_specstrategysourcestrategyvolumesmounts }
+### .spec.strategy.sourceStrategy.volumes\[\].mounts { #_spec_strategy_sourcestrategy_volumes_mounts }
 
 Description
 :   mounts represents the location of the volume in the image build container
@@ -652,7 +652,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.sourceStrategy.volumes\[\].mounts\[\] { #_specstrategysourcestrategyvolumesmounts }
+### .spec.strategy.sourceStrategy.volumes\[\].mounts\[\] { #_spec_strategy_sourcestrategy_volumes_mounts_2 }
 
 Description
 :   BuildVolumeMount describes the mounting of a Volume within buildah’s runtime environment.
@@ -669,7 +669,7 @@ Required
 | ----------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `destinationPath` | `string` | destinationPath is the path within the buildah runtime environment at which the volume should be mounted. The transient mount within the build image and the backing volume will both be mounted read only. Must be an absolute path, must not contain '..' or ':', and must not collide with a destination path generated by the builder process Paths that collide with those added by the build controller will result in a failed build with an error message detailing which path caused the error. |
 
-### .spec.strategy.sourceStrategy.volumes\[\].source { #_specstrategysourcestrategyvolumessource }
+### .spec.strategy.sourceStrategy.volumes\[\].source { #_spec_strategy_sourcestrategy_volumes_source }
 
 Description
 :   BuildVolumeSource represents the source of a volume to mount Only one of its supported types may be specified at any given time.
@@ -689,7 +689,7 @@ Required
 | `secret`    | [`SecretVolumeSource`](../objects.md#io-k8s-api-core-v1-SecretVolumeSource)       | secret represents a Secret that should populate this volume. More info: https://kubernetes.io/docs/concepts/storage/volumes#secret       |
 | `type`      | `string`                                                                          | type is the BuildVolumeSourceType for the volume source. Type must match the populated volume source. Valid types are: Secret, ConfigMap |
 
-### .spec.triggeredBy { #_spectriggeredby }
+### .spec.triggeredBy { #_spec_triggeredby }
 
 Description
 :   triggeredBy describes which triggers started the most recent update to the build configuration and contains information about those triggers.
@@ -699,7 +699,7 @@ Type
     `array`
     ```
 
-### .spec.triggeredBy\[\] { #_spectriggeredby }
+### .spec.triggeredBy\[\] { #_spec_triggeredby_2 }
 
 Description
 :   BuildTriggerCause holds information about a triggered build. It is used for displaying build trigger data for each build and build configuration in oc describe. It is also used to describe which triggers led to the most recent update in the build configuration.
@@ -718,7 +718,7 @@ Type
 | `imageChangeBuild` | `object` | ImageChangeCause contains information about the image that triggered a build                                                                       |
 | `message`          | `string` | message is used to store a human readable message for why the build was triggered. E.g.: "Manually triggered by user", "Configuration change",etc. |
 
-### .spec.triggeredBy\[\].bitbucketWebHook { #_spectriggeredbybitbucketwebhook }
+### .spec.triggeredBy\[\].bitbucketWebHook { #_spec_triggeredby_bitbucketwebhook }
 
 Description
 :   BitbucketWebHookCause has information about a Bitbucket webhook that triggered a build.
@@ -733,7 +733,7 @@ Type
 | `revision` | `object` | SourceRevision is the revision or commit information from the source for the build |
 | `secret`   | `string` | secret is the obfuscated webhook secret that triggered a build.                    |
 
-### .spec.triggeredBy\[\].bitbucketWebHook.revision { #_spectriggeredbybitbucketwebhookrevision }
+### .spec.triggeredBy\[\].bitbucketWebHook.revision { #_spec_triggeredby_bitbucketwebhook_revision }
 
 Description
 :   SourceRevision is the revision or commit information from the source for the build
@@ -751,7 +751,7 @@ Required
 | `git`    | `object` | GitSourceRevision is the commit information from a git source for a build             |
 | `type`   | `string` | type of the build source, may be one of 'Source', 'Dockerfile', 'Binary', or 'Images' |
 
-### .spec.triggeredBy\[\].bitbucketWebHook.revision.git { #_spectriggeredbybitbucketwebhookrevisiongit }
+### .spec.triggeredBy\[\].bitbucketWebHook.revision.git { #_spec_triggeredby_bitbucketwebhook_revision_git }
 
 Description
 :   GitSourceRevision is the commit information from a git source for a build
@@ -768,7 +768,7 @@ Type
 | `committer` | `object` | SourceControlUser defines the identity of a user of source control |
 | `message`   | `string` | message is the description of a specific commit                    |
 
-### .spec.triggeredBy\[\].bitbucketWebHook.revision.git.author { #_spectriggeredbybitbucketwebhookrevisiongitauthor }
+### .spec.triggeredBy\[\].bitbucketWebHook.revision.git.author { #_spec_triggeredby_bitbucketwebhook_revision_git_author }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -783,7 +783,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].bitbucketWebHook.revision.git.committer { #_spectriggeredbybitbucketwebhookrevisiongitcommitter }
+### .spec.triggeredBy\[\].bitbucketWebHook.revision.git.committer { #_spec_triggeredby_bitbucketwebhook_revision_git_committer }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -798,7 +798,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].genericWebHook { #_spectriggeredbygenericwebhook }
+### .spec.triggeredBy\[\].genericWebHook { #_spec_triggeredby_genericwebhook }
 
 Description
 :   GenericWebHookCause holds information about a generic WebHook that triggered a build.
@@ -813,7 +813,7 @@ Type
 | `revision` | `object` | SourceRevision is the revision or commit information from the source for the build |
 | `secret`   | `string` | secret is the obfuscated webhook secret that triggered a build.                    |
 
-### .spec.triggeredBy\[\].genericWebHook.revision { #_spectriggeredbygenericwebhookrevision }
+### .spec.triggeredBy\[\].genericWebHook.revision { #_spec_triggeredby_genericwebhook_revision }
 
 Description
 :   SourceRevision is the revision or commit information from the source for the build
@@ -831,7 +831,7 @@ Required
 | `git`    | `object` | GitSourceRevision is the commit information from a git source for a build             |
 | `type`   | `string` | type of the build source, may be one of 'Source', 'Dockerfile', 'Binary', or 'Images' |
 
-### .spec.triggeredBy\[\].genericWebHook.revision.git { #_spectriggeredbygenericwebhookrevisiongit }
+### .spec.triggeredBy\[\].genericWebHook.revision.git { #_spec_triggeredby_genericwebhook_revision_git }
 
 Description
 :   GitSourceRevision is the commit information from a git source for a build
@@ -848,7 +848,7 @@ Type
 | `committer` | `object` | SourceControlUser defines the identity of a user of source control |
 | `message`   | `string` | message is the description of a specific commit                    |
 
-### .spec.triggeredBy\[\].genericWebHook.revision.git.author { #_spectriggeredbygenericwebhookrevisiongitauthor }
+### .spec.triggeredBy\[\].genericWebHook.revision.git.author { #_spec_triggeredby_genericwebhook_revision_git_author }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -863,7 +863,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].genericWebHook.revision.git.committer { #_spectriggeredbygenericwebhookrevisiongitcommitter }
+### .spec.triggeredBy\[\].genericWebHook.revision.git.committer { #_spec_triggeredby_genericwebhook_revision_git_committer }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -878,7 +878,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].githubWebHook { #_spectriggeredbygithubwebhook }
+### .spec.triggeredBy\[\].githubWebHook { #_spec_triggeredby_githubwebhook }
 
 Description
 :   GitHubWebHookCause has information about a GitHub webhook that triggered a build.
@@ -893,7 +893,7 @@ Type
 | `revision` | `object` | SourceRevision is the revision or commit information from the source for the build |
 | `secret`   | `string` | secret is the obfuscated webhook secret that triggered a build.                    |
 
-### .spec.triggeredBy\[\].githubWebHook.revision { #_spectriggeredbygithubwebhookrevision }
+### .spec.triggeredBy\[\].githubWebHook.revision { #_spec_triggeredby_githubwebhook_revision }
 
 Description
 :   SourceRevision is the revision or commit information from the source for the build
@@ -911,7 +911,7 @@ Required
 | `git`    | `object` | GitSourceRevision is the commit information from a git source for a build             |
 | `type`   | `string` | type of the build source, may be one of 'Source', 'Dockerfile', 'Binary', or 'Images' |
 
-### .spec.triggeredBy\[\].githubWebHook.revision.git { #_spectriggeredbygithubwebhookrevisiongit }
+### .spec.triggeredBy\[\].githubWebHook.revision.git { #_spec_triggeredby_githubwebhook_revision_git }
 
 Description
 :   GitSourceRevision is the commit information from a git source for a build
@@ -928,7 +928,7 @@ Type
 | `committer` | `object` | SourceControlUser defines the identity of a user of source control |
 | `message`   | `string` | message is the description of a specific commit                    |
 
-### .spec.triggeredBy\[\].githubWebHook.revision.git.author { #_spectriggeredbygithubwebhookrevisiongitauthor }
+### .spec.triggeredBy\[\].githubWebHook.revision.git.author { #_spec_triggeredby_githubwebhook_revision_git_author }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -943,7 +943,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].githubWebHook.revision.git.committer { #_spectriggeredbygithubwebhookrevisiongitcommitter }
+### .spec.triggeredBy\[\].githubWebHook.revision.git.committer { #_spec_triggeredby_githubwebhook_revision_git_committer }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -958,7 +958,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].gitlabWebHook { #_spectriggeredbygitlabwebhook }
+### .spec.triggeredBy\[\].gitlabWebHook { #_spec_triggeredby_gitlabwebhook }
 
 Description
 :   GitLabWebHookCause has information about a GitLab webhook that triggered a build.
@@ -973,7 +973,7 @@ Type
 | `revision` | `object` | SourceRevision is the revision or commit information from the source for the build |
 | `secret`   | `string` | secret is the obfuscated webhook secret that triggered a build.                    |
 
-### .spec.triggeredBy\[\].gitlabWebHook.revision { #_spectriggeredbygitlabwebhookrevision }
+### .spec.triggeredBy\[\].gitlabWebHook.revision { #_spec_triggeredby_gitlabwebhook_revision }
 
 Description
 :   SourceRevision is the revision or commit information from the source for the build
@@ -991,7 +991,7 @@ Required
 | `git`    | `object` | GitSourceRevision is the commit information from a git source for a build             |
 | `type`   | `string` | type of the build source, may be one of 'Source', 'Dockerfile', 'Binary', or 'Images' |
 
-### .spec.triggeredBy\[\].gitlabWebHook.revision.git { #_spectriggeredbygitlabwebhookrevisiongit }
+### .spec.triggeredBy\[\].gitlabWebHook.revision.git { #_spec_triggeredby_gitlabwebhook_revision_git }
 
 Description
 :   GitSourceRevision is the commit information from a git source for a build
@@ -1008,7 +1008,7 @@ Type
 | `committer` | `object` | SourceControlUser defines the identity of a user of source control |
 | `message`   | `string` | message is the description of a specific commit                    |
 
-### .spec.triggeredBy\[\].gitlabWebHook.revision.git.author { #_spectriggeredbygitlabwebhookrevisiongitauthor }
+### .spec.triggeredBy\[\].gitlabWebHook.revision.git.author { #_spec_triggeredby_gitlabwebhook_revision_git_author }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -1023,7 +1023,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].gitlabWebHook.revision.git.committer { #_spectriggeredbygitlabwebhookrevisiongitcommitter }
+### .spec.triggeredBy\[\].gitlabWebHook.revision.git.committer { #_spec_triggeredby_gitlabwebhook_revision_git_committer }
 
 Description
 :   SourceControlUser defines the identity of a user of source control
@@ -1038,7 +1038,7 @@ Type
 | `email`  | `string` | email of the source control user |
 | `name`   | `string` | name of the source control user  |
 
-### .spec.triggeredBy\[\].imageChangeBuild { #_spectriggeredbyimagechangebuild }
+### .spec.triggeredBy\[\].imageChangeBuild { #_spec_triggeredby_imagechangebuild }
 
 Description
 :   ImageChangeCause contains information about the image that triggered a build
@@ -1081,7 +1081,7 @@ Type
 | `stages[]`                   | `object`                                                              | StageInfo contains details about a build stage.                                                                                                                                                                                                             |
 | `startTimestamp`             | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time)     | startTimestamp is a timestamp representing the server time when this Build started running in a Pod. It is represented in RFC3339 form and is in UTC.                                                                                                       |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions represents the latest available observations of a build’s current state.
@@ -1091,7 +1091,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   BuildCondition describes the state of a build at a certain point.
@@ -1114,7 +1114,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.                |
 | `type`               | `string`                                                          | type of build condition.                                             |
 
-### .status.output { #_statusoutput }
+### .status.output { #_status_output }
 
 Description
 :   BuildStatusOutput contains the status of the built image.
@@ -1128,7 +1128,7 @@ Type
 | -------- | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | `to`     | `object` | BuildStatusOutputTo describes the status of the built image with regards to image registry to which it was supposed to be pushed. |
 
-### .status.output.to { #_statusoutputto }
+### .status.output.to { #_status_output_to }
 
 Description
 :   BuildStatusOutputTo describes the status of the built image with regards to image registry to which it was supposed to be pushed.
@@ -1142,7 +1142,7 @@ Type
 | ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `imageDigest` | `string` | imageDigest is the digest of the built container image. The digest uniquely identifies the image in the registry to which it was pushed.<br>Please note that this field may not always be set even if the push completes successfully - e.g. when the registry returns no digest or returns it in a format that the builder doesn’t understand. |
 
-### .status.stages { #_statusstages }
+### .status.stages { #_status_stages }
 
 Description
 :   stages contains details about each stage that occurs during the build including start time, duration (in milliseconds), and the steps that occured within each stage.
@@ -1152,7 +1152,7 @@ Type
     `array`
     ```
 
-### .status.stages\[\] { #_statusstages }
+### .status.stages\[\] { #_status_stages_2 }
 
 Description
 :   StageInfo contains details about a build stage.
@@ -1170,7 +1170,7 @@ Type
 | `steps`                | `array`                                                           | steps contains details about each step that occurs during a build stage including start time and duration in milliseconds.                                                                                                                        |
 | `steps[]`              | `object`                                                          | StepInfo contains details about a build step.                                                                                                                                                                                                     |
 
-### .status.stages\[\].steps { #_statusstagessteps }
+### .status.stages\[\].steps { #_status_stages_steps }
 
 Description
 :   steps contains details about each step that occurs during a build stage including start time and duration in milliseconds.
@@ -1180,7 +1180,7 @@ Type
     `array`
     ```
 
-### .status.stages\[\].steps\[\] { #_statusstagessteps }
+### .status.stages\[\].steps\[\] { #_status_stages_steps_2 }
 
 Description
 :   StepInfo contains details about a build step.
@@ -1241,7 +1241,7 @@ The following API endpoints are available:
 
     - `POST`: connect POST requests to webhooks of BuildConfig
 
-### /apis/build.openshift.io/v1/builds { #_apisbuildopenshiftiov1builds }
+### /apis/build.openshift.io/v1/builds { #_apisbuild_openshift_iov1builds }
 
 HTTP method
 :   ```
@@ -1260,7 +1260,7 @@ Description
 | 200 - OK           | [`BuildList`](../objects.md#com-github-openshift-api-build-v1-BuildList) schema |
 | 401 - Unauthorized | Empty                                                                           |
 
-### /apis/build.openshift.io/v1/watch/builds { #_apisbuildopenshiftiov1watchbuilds }
+### /apis/build.openshift.io/v1/watch/builds { #_apisbuild_openshift_iov1watchbuilds }
 
 HTTP method
 :   ```
@@ -1279,7 +1279,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/build.openshift.io/v1/namespaces/{namespace}/builds { #_apisbuildopenshiftiov1namespaces_namespace_builds }
+### /apis/build.openshift.io/v1/namespaces/{namespace}/builds { #_apisbuild_openshift_iov1namespacesnamespacebuilds }
 
 HTTP method
 :   ```
@@ -1353,7 +1353,7 @@ Description
 | 202 - Accepted     | [`Build`](build-build-openshift-io-v1.md#build-build-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/build.openshift.io/v1/watch/namespaces/{namespace}/builds { #_apisbuildopenshiftiov1watchnamespaces_namespace_builds }
+### /apis/build.openshift.io/v1/watch/namespaces/{namespace}/builds { #_apisbuild_openshift_iov1watchnamespacesnamespacebuilds }
 
 HTTP method
 :   ```
@@ -1372,7 +1372,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/build.openshift.io/v1/namespaces/{namespace}/builds/{name} { #_apisbuildopenshiftiov1namespaces_namespace_builds_name }
+### /apis/build.openshift.io/v1/namespaces/{namespace}/builds/{name} { #_apisbuild_openshift_iov1namespacesnamespacebuildsname }
 
 **Global path parameters**
 
@@ -1477,7 +1477,7 @@ Description
 | 201 - Created      | [`Build`](build-build-openshift-io-v1.md#build-build-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/build.openshift.io/v1/watch/namespaces/{namespace}/builds/{name} { #_apisbuildopenshiftiov1watchnamespaces_namespace_builds_name }
+### /apis/build.openshift.io/v1/watch/namespaces/{namespace}/builds/{name} { #_apisbuild_openshift_iov1watchnamespacesnamespacebuildsname }
 
 **Global path parameters**
 
@@ -1502,7 +1502,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/build.openshift.io/v1/namespaces/{namespace}/builds/{name}/details { #_apisbuildopenshiftiov1namespaces_namespace_builds_name_details }
+### /apis/build.openshift.io/v1/namespaces/{namespace}/builds/{name}/details { #_apisbuild_openshift_iov1namespacesnamespacebuildsnamedetails }
 
 **Global path parameters**
 
@@ -1541,7 +1541,7 @@ Description
 | 201 - Created      | [`Build`](build-build-openshift-io-v1.md#build-build-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/build.openshift.io/v1/namespaces/{namespace}/buildconfigs/{name}/webhooks { #_apisbuildopenshiftiov1namespaces_namespace_buildconfigs_name_webhooks }
+### /apis/build.openshift.io/v1/namespaces/{namespace}/buildconfigs/{name}/webhooks { #_apisbuild_openshift_iov1namespacesnamespacebuildconfigsnamewebhooks }
 
 **Global path parameters**
 
@@ -1566,7 +1566,7 @@ Description
 | 200 - OK           | `string`     |
 | 401 - Unauthorized | Empty        |
 
-### /apis/build.openshift.io/v1/namespaces/{namespace}/buildconfigs/{name}/webhooks/{path} { #_apisbuildopenshiftiov1namespaces_namespace_buildconfigs_name_webhooks_path }
+### /apis/build.openshift.io/v1/namespaces/{namespace}/buildconfigs/{name}/webhooks/{path} { #_apisbuild_openshift_iov1namespacesnamespacebuildconfigsnamewebhookspath }
 
 **Global path parameters**
 

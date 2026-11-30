@@ -41,7 +41,7 @@ Type
     `array`
     ```
 
-### .scopeRestrictions\[\] { #_scoperestrictions }
+### .scopeRestrictions\[\] { #_scoperestrictions_2 }
 
 Description
 :   ScopeRestriction describe one restriction on scopes.  Exactly one option must be non-nil.
@@ -56,7 +56,7 @@ Type
 | `clusterRole` | `object`         | ClusterRoleScopeRestriction describes restrictions on cluster role scopes    |
 | `literals`    | `array (string)` | ExactValues means the scope has to match a particular set of strings exactly |
 
-### .scopeRestrictions\[\].clusterRole { #_scoperestrictionsclusterrole }
+### .scopeRestrictions\[\].clusterRole { #_scoperestrictions_clusterrole }
 
 Description
 :   ClusterRoleScopeRestriction describes restrictions on cluster role scopes
@@ -102,7 +102,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind OAuthClient. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/oauth.openshift.io/v1/oauthclients { #_apisoauthopenshiftiov1oauthclients }
+### /apis/oauth.openshift.io/v1/oauthclients { #_apisoauth_openshift_iov1oauthclients }
 
 HTTP method
 :   ```
@@ -176,7 +176,7 @@ Description
 | 202 - Accepted     | [`OAuthClient`](oauthclient-oauth-openshift-io-v1.md#oauthclient-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/oauth.openshift.io/v1/watch/oauthclients { #_apisoauthopenshiftiov1watchoauthclients }
+### /apis/oauth.openshift.io/v1/watch/oauthclients { #_apisoauth_openshift_iov1watchoauthclients }
 
 HTTP method
 :   ```
@@ -195,7 +195,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/oauth.openshift.io/v1/oauthclients/{name} { #_apisoauthopenshiftiov1oauthclients_name }
+### /apis/oauth.openshift.io/v1/oauthclients/{name} { #_apisoauth_openshift_iov1oauthclientsname }
 
 **Global path parameters**
 
@@ -300,7 +300,7 @@ Description
 | 201 - Created      | [`OAuthClient`](oauthclient-oauth-openshift-io-v1.md#oauthclient-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/oauth.openshift.io/v1/watch/oauthclients/{name} { #_apisoauthopenshiftiov1watchoauthclients_name }
+### /apis/oauth.openshift.io/v1/watch/oauthclients/{name} { #_apisoauth_openshift_iov1watchoauthclientsname }
 
 **Global path parameters**
 

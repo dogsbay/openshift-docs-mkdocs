@@ -47,7 +47,7 @@ Required
 | `targetEndpoint` | `string` | EndpointAddress to check. A TCP address of the form host:port. Note that if host is a DNS name, then the check would fail if the DNS name cannot be resolved. Specify an IP address for host to bypass DNS name lookup.                                                                                                                                                                                  |
 | `tlsClientCert`  | `object` | TLSClientCert, if specified, references a kubernetes.io/tls type secret with 'tls.crt' and 'tls.key' entries containing an optional TLS client certificate and key to be used when checking endpoints that require a client certificate in order to gracefully preform the scan without causing excessive logging in the endpoint process. The secret must exist in the same namespace as this resource. |
 
-### .spec.tlsClientCert { #_spectlsclientcert }
+### .spec.tlsClientCert { #_spec_tlsclientcert }
 
 Description
 :   TLSClientCert, if specified, references a kubernetes.io/tls type secret with 'tls.crt' and 'tls.key' entries containing an optional TLS client certificate and key to be used when checking endpoints that require a client certificate in order to gracefully preform the scan without causing excessive logging in the endpoint process. The secret must exist in the same namespace as this resource.
@@ -85,7 +85,7 @@ Type
 | `successes`    | `array`  | successes contains logs successful check actions                                                    |
 | `successes[]`  | `object` | LogEntry records events                                                                             |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions summarize the status of the check
@@ -95,7 +95,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   PodNetworkConnectivityCheckCondition represents the overall status of the pod network connectivity.
@@ -117,7 +117,7 @@ Required
 | `status`             | `string` | status of the condition                                                         |
 | `type`               | `string` | type of the condition                                                           |
 
-### .status.failures { #_statusfailures }
+### .status.failures { #_status_failures }
 
 Description
 :   failures contains logs of unsuccessful check actions
@@ -127,7 +127,7 @@ Type
     `array`
     ```
 
-### .status.failures\[\] { #_statusfailures }
+### .status.failures\[\] { #_status_failures_2 }
 
 Description
 :   LogEntry records events
@@ -148,7 +148,7 @@ Required
 | `success` | `boolean` | success indicates if the log entry indicates a success or failure. |
 | `time`    | \`\`      | Start time of check action.                                        |
 
-### .status.outages { #_statusoutages }
+### .status.outages { #_status_outages }
 
 Description
 :   outages contains logs of time periods of outages
@@ -158,7 +158,7 @@ Type
     `array`
     ```
 
-### .status.outages\[\] { #_statusoutages }
+### .status.outages\[\] { #_status_outages_2 }
 
 Description
 :   OutageEntry records time period of an outage
@@ -178,7 +178,7 @@ Type
 | `startLogs`   | `array`  | startLogs contains log entries related to the start of this outage. Should contain the original failure, any entries where the failure mode changed.                                      |
 | `startLogs[]` | `object` | LogEntry records events                                                                                                                                                                   |
 
-### .status.outages\[\].endLogs { #_statusoutagesendlogs }
+### .status.outages\[\].endLogs { #_status_outages_endlogs }
 
 Description
 :   endLogs contains log entries related to the end of this outage. Should contain the success entry that resolved the outage and possibly a few of the failure log entries that preceded it.
@@ -188,7 +188,7 @@ Type
     `array`
     ```
 
-### .status.outages\[\].endLogs\[\] { #_statusoutagesendlogs }
+### .status.outages\[\].endLogs\[\] { #_status_outages_endlogs_2 }
 
 Description
 :   LogEntry records events
@@ -209,7 +209,7 @@ Required
 | `success` | `boolean` | success indicates if the log entry indicates a success or failure. |
 | `time`    | \`\`      | Start time of check action.                                        |
 
-### .status.outages\[\].startLogs { #_statusoutagesstartlogs }
+### .status.outages\[\].startLogs { #_status_outages_startlogs }
 
 Description
 :   startLogs contains log entries related to the start of this outage. Should contain the original failure, any entries where the failure mode changed.
@@ -219,7 +219,7 @@ Type
     `array`
     ```
 
-### .status.outages\[\].startLogs\[\] { #_statusoutagesstartlogs }
+### .status.outages\[\].startLogs\[\] { #_status_outages_startlogs_2 }
 
 Description
 :   LogEntry records events
@@ -240,7 +240,7 @@ Required
 | `success` | `boolean` | success indicates if the log entry indicates a success or failure. |
 | `time`    | \`\`      | Start time of check action.                                        |
 
-### .status.successes { #_statussuccesses }
+### .status.successes { #_status_successes }
 
 Description
 :   successes contains logs successful check actions
@@ -250,7 +250,7 @@ Type
     `array`
     ```
 
-### .status.successes\[\] { #_statussuccesses }
+### .status.successes\[\] { #_status_successes_2 }
 
 Description
 :   LogEntry records events
@@ -298,7 +298,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified PodNetworkConnectivityCheck
     - `PUT`: replace status of the specified PodNetworkConnectivityCheck
 
-### /apis/controlplane.operator.openshift.io/v1alpha1/podnetworkconnectivitychecks { #_apiscontrolplaneoperatoropenshiftiov1alpha1podnetworkconnectivitychecks }
+### /apis/controlplane.operator.openshift.io/v1alpha1/podnetworkconnectivitychecks { #_apiscontrolplane_operator_openshift_iov1alpha1podnetworkconnectivitychecks }
 
 HTTP method
 :   ```
@@ -317,7 +317,7 @@ Description
 | 200 - OK           | [`PodNetworkConnectivityCheckList`](../objects.md#io-openshift-operator-controlplane-v1alpha1-PodNetworkConnectivityCheckList) schema |
 | 401 - Unauthorized | Empty                                                                                                                                 |
 
-### /apis/controlplane.operator.openshift.io/v1alpha1/namespaces/{namespace}/podnetworkconnectivitychecks { #_apiscontrolplaneoperatoropenshiftiov1alpha1namespaces_namespace_podnetworkconnectivitychecks }
+### /apis/controlplane.operator.openshift.io/v1alpha1/namespaces/{namespace}/podnetworkconnectivitychecks { #_apiscontrolplane_operator_openshift_iov1alpha1namespacesnamespacepodnetworkconnectivitychecks }
 
 HTTP method
 :   ```
@@ -385,7 +385,7 @@ Description
 | 202 - Accepted     | [`PodNetworkConnectivityCheck`](podnetworkconnectivitycheck-controlplane-operator-openshift-io-v1alpha1.md#podnetworkconnectivitycheck-controlplane-operator-openshift-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                                                      |
 
-### /apis/controlplane.operator.openshift.io/v1alpha1/namespaces/{namespace}/podnetworkconnectivitychecks/{name} { #_apiscontrolplaneoperatoropenshiftiov1alpha1namespaces_namespace_podnetworkconnectivitychecks_name }
+### /apis/controlplane.operator.openshift.io/v1alpha1/namespaces/{namespace}/podnetworkconnectivitychecks/{name} { #_apiscontrolplane_operator_openshift_iov1alpha1namespacesnamespacepodnetworkconnectivitychecksname }
 
 **Global path parameters**
 
@@ -489,7 +489,7 @@ Description
 | 201 - Created      | [`PodNetworkConnectivityCheck`](podnetworkconnectivitycheck-controlplane-operator-openshift-io-v1alpha1.md#podnetworkconnectivitycheck-controlplane-operator-openshift-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                                                      |
 
-### /apis/controlplane.operator.openshift.io/v1alpha1/namespaces/{namespace}/podnetworkconnectivitychecks/{name}/status { #_apiscontrolplaneoperatoropenshiftiov1alpha1namespaces_namespace_podnetworkconnectivitychecks_name_status }
+### /apis/controlplane.operator.openshift.io/v1alpha1/namespaces/{namespace}/podnetworkconnectivitychecks/{name}/status { #_apiscontrolplane_operator_openshift_iov1alpha1namespacesnamespacepodnetworkconnectivitychecksnamestatus }
 
 **Global path parameters**
 

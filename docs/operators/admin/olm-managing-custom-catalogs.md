@@ -560,7 +560,7 @@ An index image, based on the Operator bundle format, is a containerized snapshot
     :   Specifies a comma-separated list of packages to keep.
 
     `-i`
-    :   Required only for IBM Power(R) and IBM Z(R) images: Specifies the Operator Registry base image with the tag that matches the target OpenShift Container Platform cluster major and minor version.
+    :   Required only for IBM Power® and IBM Z® images: Specifies the Operator Registry base image with the tag that matches the target OpenShift Container Platform cluster major and minor version.
 
     `-t`
     :   Specifies the custom tag for the new index image being built.

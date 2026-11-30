@@ -50,7 +50,7 @@ Required
 | `import`     | `boolean` | import indicates whether to perform an import - if so, the specified tags are set on the spec and status of the image stream defined by the type meta. |
 | `repository` | `object`  | RepositoryImportSpec describes a request to import images from a container image repository.                                                           |
 
-### .spec.images { #_specimages }
+### .spec.images { #_spec_images }
 
 Description
 :   images are a list of individual images to import.
@@ -60,7 +60,7 @@ Type
     `array`
     ```
 
-### .spec.images\[\] { #_specimages }
+### .spec.images\[\] { #_spec_images_2 }
 
 Description
 :   ImageImportSpec describes a request to import a specific image.
@@ -81,7 +81,7 @@ Required
 | `referencePolicy` | `object`                                                              | TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed. |
 | `to`              | `LocalObjectReference`                                                | To is a tag in the current image stream to assign the imported image to, if name is not specified the default tag from from.name will be used                                                                                                  |
 
-### .spec.images\[\].importPolicy { #_specimagesimportpolicy }
+### .spec.images\[\].importPolicy { #_spec_images_importpolicy }
 
 Description
 :   TagImportPolicy controls how images related to this tag will be imported.
@@ -97,7 +97,7 @@ Type
 | `insecure`   | `boolean` | insecure is true if the server may bypass certificate verification or connect directly over HTTP during image import.   |
 | `scheduled`  | `boolean` | scheduled indicates to the server that this tag should be periodically checked to ensure it is up to date, and imported |
 
-### .spec.images\[\].referencePolicy { #_specimagesreferencepolicy }
+### .spec.images\[\].referencePolicy { #_spec_images_referencepolicy }
 
 Description
 :   TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.
@@ -114,7 +114,7 @@ Required
 | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `type`   | `string` | type determines how the image pull spec should be transformed when the image stream tag is used in deployment config triggers or new builds. The default value is `Source`, indicating the original location of the image should be used (if imported). The user may also specify `Local`, indicating that the pull spec should point to the integrated container image registry and leverage the registry’s ability to proxy the pull to an upstream registry. `Local` allows the credentials used to pull this image to be managed from the image stream’s namespace, so others on the platform can access a remote image but have no access to the remote secret. It also allows the image layers to be mirrored into the local registry which the images can still be pulled even if the upstream registry is unavailable. |
 
-### .spec.repository { #_specrepository }
+### .spec.repository { #_spec_repository }
 
 Description
 :   RepositoryImportSpec describes a request to import images from a container image repository.
@@ -134,7 +134,7 @@ Required
 | `includeManifest` | `boolean`                                                             | includeManifest determines if the manifest for each image is returned in the response                                                                                                                                                          |
 | `referencePolicy` | `object`                                                              | TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed. |
 
-### .spec.repository.importPolicy { #_specrepositoryimportpolicy }
+### .spec.repository.importPolicy { #_spec_repository_importpolicy }
 
 Description
 :   TagImportPolicy controls how images related to this tag will be imported.
@@ -150,7 +150,7 @@ Type
 | `insecure`   | `boolean` | insecure is true if the server may bypass certificate verification or connect directly over HTTP during image import.   |
 | `scheduled`  | `boolean` | scheduled indicates to the server that this tag should be periodically checked to ensure it is up to date, and imported |
 
-### .spec.repository.referencePolicy { #_specrepositoryreferencepolicy }
+### .spec.repository.referencePolicy { #_spec_repository_referencepolicy }
 
 Description
 :   TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.
@@ -184,7 +184,7 @@ Type
 | `import`     | `object` | An ImageStream stores a mapping of tags to images, metadata overrides that are applied when images are tagged in a stream, and an optional reference to a container image repository on a registry. Users typically update the spec.tags field to point to external images which are imported from container registries using credentials in your namespace with the pull secret type, or to existing image stream tags and images which are immediately accessible for tagging or pulling. The history of images applied to a tag is visible in the status.tags field and any user who can view an image stream is allowed to tag that image into their own image streams. Access to pull images from the integrated registry is granted by having the "get imagestreams/layers" permission on a given image stream. Users may remove a tag by deleting the imagestreamtag resource, which causes both spec and status for that tag to be removed. Image stream history is retained until an administrator runs the prune operation, which removes references that are no longer in use. To preserve a historical image, ensure there is a tag in spec pointing to that image by its digest.<br>Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer). |
 | `repository` | `object` | RepositoryImportStatus describes the result of an image repository import                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .status.images { #_statusimages }
+### .status.images { #_status_images }
 
 Description
 :   images is set with the result of importing spec.images
@@ -194,7 +194,7 @@ Type
     `array`
     ```
 
-### .status.images\[\] { #_statusimages }
+### .status.images\[\] { #_status_images_2 }
 
 Description
 :   ImageImportStatus describes the result of an image import.
@@ -215,7 +215,7 @@ Required
 | `status`      | [`Status_v2`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Status_v2) | status is the status of the image import, including errors encountered while retrieving the image                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `tag`         | `string`                                                                    | tag is the tag this image was located under, if any                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### .status.images\[\].image { #_statusimagesimage }
+### .status.images\[\].image { #_status_images_image }
 
 Description
 :   Image is an immutable representation of a container image and its metadata at a point in time. Images are named by taking a hash of their contents (metadata and content) and any change in format, content, or metadata results in a new name. The images resource is primarily for use by cluster administrators and integrations like the cluster image registry - end users, instead, access images via the imagestreamtags or imagestreamimages resources. While image metadata is stored in the API, any integration that implements the container image registry API must provide its own storage for the raw manifest data, image config, and layer contents.
@@ -246,7 +246,7 @@ Type
 | `signatures`                   | `array`                                                                       | signatures holds all signatures of the image.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `signatures[]`                 | `object`                                                                      | ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.<br>Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer). |
 
-### .status.images\[\].image.dockerImageLayers { #_statusimagesimagedockerimagelayers }
+### .status.images\[\].image.dockerImageLayers { #_status_images_image_dockerimagelayers }
 
 Description
 :   dockerImageLayers represents the layers in the image. May not be set if the image does not define that data or if the image represents a manifest list.
@@ -256,7 +256,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].image.dockerImageLayers\[\] { #_statusimagesimagedockerimagelayers }
+### .status.images\[\].image.dockerImageLayers\[\] { #_status_images_image_dockerimagelayers_2 }
 
 Description
 :   ImageLayer represents a single layer of the image. Some images may have multiple layers. Some may have none.
@@ -277,7 +277,7 @@ Required
 | `name`      | `string`  | name of the layer as defined by the underlying store.          |
 | `size`      | `integer` | size of the layer in bytes as defined by the underlying store. |
 
-### .status.images\[\].image.dockerImageManifests { #_statusimagesimagedockerimagemanifests }
+### .status.images\[\].image.dockerImageManifests { #_status_images_image_dockerimagemanifests }
 
 Description
 :   dockerImageManifests holds information about sub-manifests when the image represents a manifest list. When this field is present, no DockerImageLayers should be specified.
@@ -287,7 +287,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].image.dockerImageManifests\[\] { #_statusimagesimagedockerimagemanifests }
+### .status.images\[\].image.dockerImageManifests\[\] { #_status_images_image_dockerimagemanifests_2 }
 
 Description
 :   ImageManifest represents sub-manifests of a manifest list. The Digest field points to a regular Image object.
@@ -313,7 +313,7 @@ Required
 | `os`           | `string`  | os specifies the operating system, for example `linux`.                                                                                                                                                                   |
 | `variant`      | `string`  | variant is an optional field repreenting a variant of the CPU, for example v6 to specify a particular CPU variant of the ARM CPU.                                                                                         |
 
-### .status.images\[\].image.signatures { #_statusimagesimagesignatures }
+### .status.images\[\].image.signatures { #_status_images_image_signatures }
 
 Description
 :   signatures holds all signatures of the image.
@@ -323,7 +323,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].image.signatures\[\] { #_statusimagesimagesignatures }
+### .status.images\[\].image.signatures\[\] { #_status_images_image_signatures_2 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -354,7 +354,7 @@ Required
 | `signedClaims`  | `object (string)`                                                             | Contains claims from the signature.                                                                                                                                                                                                                                                                |
 | `type`          | `string`                                                                      | Required: Describes a type of stored blob.                                                                                                                                                                                                                                                         |
 
-### .status.images\[\].image.signatures\[\].conditions { #_statusimagesimagesignaturesconditions }
+### .status.images\[\].image.signatures\[\].conditions { #_status_images_image_signatures_conditions }
 
 Description
 :   conditions represent the latest available observations of a signature’s current state.
@@ -364,7 +364,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].image.signatures\[\].conditions\[\] { #_statusimagesimagesignaturesconditions }
+### .status.images\[\].image.signatures\[\].conditions\[\] { #_status_images_image_signatures_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.
@@ -387,7 +387,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.            |
 | `type`               | `string`                                                          | type of signature condition, Complete or Failed.                 |
 
-### .status.images\[\].image.signatures\[\].issuedBy { #_statusimagesimagesignaturesissuedby }
+### .status.images\[\].image.signatures\[\].issuedBy { #_status_images_image_signatures_issuedby }
 
 Description
 :   SignatureIssuer holds information about an issuer of signing certificate or key.
@@ -402,7 +402,7 @@ Type
 | `commonName`   | `string` | Common name (e.g. openshift-signing-service). |
 | `organization` | `string` | organization name.                            |
 
-### .status.images\[\].image.signatures\[\].issuedTo { #_statusimagesimagesignaturesissuedto }
+### .status.images\[\].image.signatures\[\].issuedTo { #_status_images_image_signatures_issuedto }
 
 Description
 :   SignatureSubject holds information about a person or entity who created the signature.
@@ -421,7 +421,7 @@ Required
 | `organization` | `string` | organization name.                                                                                                                                                                                                |
 | `publicKeyID`  | `string` | If present, it is a human readable key id of public key belonging to the subject used to verify image signature. It should contain at least 64 lowest bits of public key’s fingerprint (e.g. 0x685ebe62bf278440). |
 
-### .status.images\[\].manifests { #_statusimagesmanifests }
+### .status.images\[\].manifests { #_status_images_manifests }
 
 Description
 :   manifests holds sub-manifests metadata when importing a manifest list
@@ -431,7 +431,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].manifests\[\] { #_statusimagesmanifests }
+### .status.images\[\].manifests\[\] { #_status_images_manifests_2 }
 
 Description
 :   Image is an immutable representation of a container image and its metadata at a point in time. Images are named by taking a hash of their contents (metadata and content) and any change in format, content, or metadata results in a new name. The images resource is primarily for use by cluster administrators and integrations like the cluster image registry - end users, instead, access images via the imagestreamtags or imagestreamimages resources. While image metadata is stored in the API, any integration that implements the container image registry API must provide its own storage for the raw manifest data, image config, and layer contents.
@@ -462,7 +462,7 @@ Type
 | `signatures`                   | `array`                                                                       | signatures holds all signatures of the image.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `signatures[]`                 | `object`                                                                      | ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.<br>Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer). |
 
-### .status.images\[\].manifests\[\].dockerImageLayers { #_statusimagesmanifestsdockerimagelayers }
+### .status.images\[\].manifests\[\].dockerImageLayers { #_status_images_manifests_dockerimagelayers }
 
 Description
 :   dockerImageLayers represents the layers in the image. May not be set if the image does not define that data or if the image represents a manifest list.
@@ -472,7 +472,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].manifests\[\].dockerImageLayers\[\] { #_statusimagesmanifestsdockerimagelayers }
+### .status.images\[\].manifests\[\].dockerImageLayers\[\] { #_status_images_manifests_dockerimagelayers_2 }
 
 Description
 :   ImageLayer represents a single layer of the image. Some images may have multiple layers. Some may have none.
@@ -493,7 +493,7 @@ Required
 | `name`      | `string`  | name of the layer as defined by the underlying store.          |
 | `size`      | `integer` | size of the layer in bytes as defined by the underlying store. |
 
-### .status.images\[\].manifests\[\].dockerImageManifests { #_statusimagesmanifestsdockerimagemanifests }
+### .status.images\[\].manifests\[\].dockerImageManifests { #_status_images_manifests_dockerimagemanifests }
 
 Description
 :   dockerImageManifests holds information about sub-manifests when the image represents a manifest list. When this field is present, no DockerImageLayers should be specified.
@@ -503,7 +503,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].manifests\[\].dockerImageManifests\[\] { #_statusimagesmanifestsdockerimagemanifests }
+### .status.images\[\].manifests\[\].dockerImageManifests\[\] { #_status_images_manifests_dockerimagemanifests_2 }
 
 Description
 :   ImageManifest represents sub-manifests of a manifest list. The Digest field points to a regular Image object.
@@ -529,7 +529,7 @@ Required
 | `os`           | `string`  | os specifies the operating system, for example `linux`.                                                                                                                                                                   |
 | `variant`      | `string`  | variant is an optional field repreenting a variant of the CPU, for example v6 to specify a particular CPU variant of the ARM CPU.                                                                                         |
 
-### .status.images\[\].manifests\[\].signatures { #_statusimagesmanifestssignatures }
+### .status.images\[\].manifests\[\].signatures { #_status_images_manifests_signatures }
 
 Description
 :   signatures holds all signatures of the image.
@@ -539,7 +539,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].manifests\[\].signatures\[\] { #_statusimagesmanifestssignatures }
+### .status.images\[\].manifests\[\].signatures\[\] { #_status_images_manifests_signatures_2 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -570,7 +570,7 @@ Required
 | `signedClaims`  | `object (string)`                                                             | Contains claims from the signature.                                                                                                                                                                                                                                                                |
 | `type`          | `string`                                                                      | Required: Describes a type of stored blob.                                                                                                                                                                                                                                                         |
 
-### .status.images\[\].manifests\[\].signatures\[\].conditions { #_statusimagesmanifestssignaturesconditions }
+### .status.images\[\].manifests\[\].signatures\[\].conditions { #_status_images_manifests_signatures_conditions }
 
 Description
 :   conditions represent the latest available observations of a signature’s current state.
@@ -580,7 +580,7 @@ Type
     `array`
     ```
 
-### .status.images\[\].manifests\[\].signatures\[\].conditions\[\] { #_statusimagesmanifestssignaturesconditions }
+### .status.images\[\].manifests\[\].signatures\[\].conditions\[\] { #_status_images_manifests_signatures_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.
@@ -603,7 +603,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.            |
 | `type`               | `string`                                                          | type of signature condition, Complete or Failed.                 |
 
-### .status.images\[\].manifests\[\].signatures\[\].issuedBy { #_statusimagesmanifestssignaturesissuedby }
+### .status.images\[\].manifests\[\].signatures\[\].issuedBy { #_status_images_manifests_signatures_issuedby }
 
 Description
 :   SignatureIssuer holds information about an issuer of signing certificate or key.
@@ -618,7 +618,7 @@ Type
 | `commonName`   | `string` | Common name (e.g. openshift-signing-service). |
 | `organization` | `string` | organization name.                            |
 
-### .status.images\[\].manifests\[\].signatures\[\].issuedTo { #_statusimagesmanifestssignaturesissuedto }
+### .status.images\[\].manifests\[\].signatures\[\].issuedTo { #_status_images_manifests_signatures_issuedto }
 
 Description
 :   SignatureSubject holds information about a person or entity who created the signature.
@@ -637,7 +637,7 @@ Required
 | `organization` | `string` | organization name.                                                                                                                                                                                                |
 | `publicKeyID`  | `string` | If present, it is a human readable key id of public key belonging to the subject used to verify image signature. It should contain at least 64 lowest bits of public key’s fingerprint (e.g. 0x685ebe62bf278440). |
 
-### .status.import { #_statusimport }
+### .status.import { #_status_import }
 
 Description
 :   An ImageStream stores a mapping of tags to images, metadata overrides that are applied when images are tagged in a stream, and an optional reference to a container image repository on a registry. Users typically update the spec.tags field to point to external images which are imported from container registries using credentials in your namespace with the pull secret type, or to existing image stream tags and images which are immediately accessible for tagging or pulling. The history of images applied to a tag is visible in the status.tags field and any user who can view an image stream is allowed to tag that image into their own image streams. Access to pull images from the integrated registry is granted by having the "get imagestreams/layers" permission on a given image stream. Users may remove a tag by deleting the imagestreamtag resource, which causes both spec and status for that tag to be removed. Image stream history is retained until an administrator runs the prune operation, which removes references that are no longer in use. To preserve a historical image, ensure there is a tag in spec pointing to that image by its digest.
@@ -657,7 +657,7 @@ Type
 | `spec`       | `object`                                                                      | ImageStreamSpec represents options for ImageStreams.                                                                                                                                                                                                                                               |
 | `status`     | `object`                                                                      | ImageStreamStatus contains information about the state of this image stream.                                                                                                                                                                                                                       |
 
-### .status.import.spec { #_statusimportspec }
+### .status.import.spec { #_status_import_spec }
 
 Description
 :   ImageStreamSpec represents options for ImageStreams.
@@ -674,7 +674,7 @@ Type
 | `tags`                  | `array`  | tags map arbitrary string values to specific image locators                                                                                                                                                                                                                                                  |
 | `tags[]`                | `object` | TagReference specifies optional annotations for images using this tag and an optional reference to an ImageStreamTag, ImageStreamImage, or DockerImage this tag should track.                                                                                                                                |
 
-### .status.import.spec.lookupPolicy { #_statusimportspeclookuppolicy }
+### .status.import.spec.lookupPolicy { #_status_import_spec_lookuppolicy }
 
 Description
 :   ImageLookupPolicy describes how an image stream can be used to override the image references used by pods, builds, and other resources in a namespace.
@@ -691,7 +691,7 @@ Required
 | -------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `local`  | `boolean` | local will change the docker short image references (like "mysql" or "php:latest") on objects in this namespace to the image ID whenever they match this image stream, instead of reaching out to a remote registry. The name will be fully qualified to an image ID if found. The tag’s referencePolicy is taken into account on the replaced value. Only works within the current namespace. |
 
-### .status.import.spec.tags { #_statusimportspectags }
+### .status.import.spec.tags { #_status_import_spec_tags }
 
 Description
 :   tags map arbitrary string values to specific image locators
@@ -701,7 +701,7 @@ Type
     `array`
     ```
 
-### .status.import.spec.tags\[\] { #_statusimportspectags }
+### .status.import.spec.tags\[\] { #_status_import_spec_tags_2 }
 
 Description
 :   TagReference specifies optional annotations for images using this tag and an optional reference to an ImageStreamTag, ImageStreamImage, or DockerImage this tag should track.
@@ -724,7 +724,7 @@ Required
 | `reference`       | `boolean`                                                             | reference states if the tag will be imported. Default value is false, which means the tag will be imported.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `referencePolicy` | `object`                                                              | TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .status.import.spec.tags\[\].importPolicy { #_statusimportspectagsimportpolicy }
+### .status.import.spec.tags\[\].importPolicy { #_status_import_spec_tags_importpolicy }
 
 Description
 :   TagImportPolicy controls how images related to this tag will be imported.
@@ -740,7 +740,7 @@ Type
 | `insecure`   | `boolean` | insecure is true if the server may bypass certificate verification or connect directly over HTTP during image import.   |
 | `scheduled`  | `boolean` | scheduled indicates to the server that this tag should be periodically checked to ensure it is up to date, and imported |
 
-### .status.import.spec.tags\[\].referencePolicy { #_statusimportspectagsreferencepolicy }
+### .status.import.spec.tags\[\].referencePolicy { #_status_import_spec_tags_referencepolicy }
 
 Description
 :   TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.
@@ -757,7 +757,7 @@ Required
 | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `type`   | `string` | type determines how the image pull spec should be transformed when the image stream tag is used in deployment config triggers or new builds. The default value is `Source`, indicating the original location of the image should be used (if imported). The user may also specify `Local`, indicating that the pull spec should point to the integrated container image registry and leverage the registry’s ability to proxy the pull to an upstream registry. `Local` allows the credentials used to pull this image to be managed from the image stream’s namespace, so others on the platform can access a remote image but have no access to the remote secret. It also allows the image layers to be mirrored into the local registry which the images can still be pulled even if the upstream registry is unavailable. |
 
-### .status.import.status { #_statusimportstatus }
+### .status.import.status { #_status_import_status }
 
 Description
 :   ImageStreamStatus contains information about the state of this image stream.
@@ -774,7 +774,7 @@ Type
 | `tags`                        | `array`  | tags are a historical record of images associated with each tag. The first entry in the TagEvent array is the currently tagged image.                                                                               |
 | `tags[]`                      | `object` | NamedTagEventList relates a tag to its image history.                                                                                                                                                               |
 
-### .status.import.status.tags { #_statusimportstatustags }
+### .status.import.status.tags { #_status_import_status_tags }
 
 Description
 :   tags are a historical record of images associated with each tag. The first entry in the TagEvent array is the currently tagged image.
@@ -784,7 +784,7 @@ Type
     `array`
     ```
 
-### .status.import.status.tags\[\] { #_statusimportstatustags }
+### .status.import.status.tags\[\] { #_status_import_status_tags_2 }
 
 Description
 :   NamedTagEventList relates a tag to its image history.
@@ -806,7 +806,7 @@ Required
 | `items[]`      | `object` | TagEvent is used by ImageStreamStatus to keep a historical record of images associated with a tag. |
 | `tag`          | `string` | tag is the tag for which the history is recorded                                                   |
 
-### .status.import.status.tags\[\].conditions { #_statusimportstatustagsconditions }
+### .status.import.status.tags\[\].conditions { #_status_import_status_tags_conditions }
 
 Description
 :   conditions is an array of conditions that apply to the tag event list.
@@ -816,7 +816,7 @@ Type
     `array`
     ```
 
-### .status.import.status.tags\[\].conditions\[\] { #_statusimportstatustagsconditions }
+### .status.import.status.tags\[\].conditions\[\] { #_status_import_status_tags_conditions_2 }
 
 Description
 :   TagEventCondition contains condition information for a tag event.
@@ -840,7 +840,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.                                               |
 | `type`               | `string`                                                          | type of tag event condition, currently only ImportSuccess                                           |
 
-### .status.import.status.tags\[\].items { #_statusimportstatustagsitems }
+### .status.import.status.tags\[\].items { #_status_import_status_tags_items }
 
 Description
 :   Standard object’s metadata.
@@ -850,7 +850,7 @@ Type
     `array`
     ```
 
-### .status.import.status.tags\[\].items\[\] { #_statusimportstatustagsitems }
+### .status.import.status.tags\[\].items\[\] { #_status_import_status_tags_items_2 }
 
 Description
 :   TagEvent is used by ImageStreamStatus to keep a historical record of images associated with a tag.
@@ -873,7 +873,7 @@ Required
 | `generation`           | `integer`                                                         | generation is the spec tag generation that resulted in this tag being updated |
 | `image`                | `string`                                                          | image is the image                                                            |
 
-### .status.repository { #_statusrepository }
+### .status.repository { #_status_repository }
 
 Description
 :   RepositoryImportStatus describes the result of an image repository import
@@ -890,7 +890,7 @@ Type
 | `images[]`       | `object`                                                                    | ImageImportStatus describes the result of an image import.                                                                           |
 | `status`         | [`Status_v2`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Status_v2) | status reflects whether any failure occurred during import                                                                           |
 
-### .status.repository.images { #_statusrepositoryimages }
+### .status.repository.images { #_status_repository_images }
 
 Description
 :   images is a list of images successfully retrieved by the import of the repository.
@@ -900,7 +900,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\] { #_statusrepositoryimages }
+### .status.repository.images\[\] { #_status_repository_images_2 }
 
 Description
 :   ImageImportStatus describes the result of an image import.
@@ -921,7 +921,7 @@ Required
 | `status`      | [`Status_v2`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Status_v2) | status is the status of the image import, including errors encountered while retrieving the image                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `tag`         | `string`                                                                    | tag is the tag this image was located under, if any                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### .status.repository.images\[\].image { #_statusrepositoryimagesimage }
+### .status.repository.images\[\].image { #_status_repository_images_image }
 
 Description
 :   Image is an immutable representation of a container image and its metadata at a point in time. Images are named by taking a hash of their contents (metadata and content) and any change in format, content, or metadata results in a new name. The images resource is primarily for use by cluster administrators and integrations like the cluster image registry - end users, instead, access images via the imagestreamtags or imagestreamimages resources. While image metadata is stored in the API, any integration that implements the container image registry API must provide its own storage for the raw manifest data, image config, and layer contents.
@@ -952,7 +952,7 @@ Type
 | `signatures`                   | `array`                                                                       | signatures holds all signatures of the image.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `signatures[]`                 | `object`                                                                      | ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.<br>Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer). |
 
-### .status.repository.images\[\].image.dockerImageLayers { #_statusrepositoryimagesimagedockerimagelayers }
+### .status.repository.images\[\].image.dockerImageLayers { #_status_repository_images_image_dockerimagelayers }
 
 Description
 :   dockerImageLayers represents the layers in the image. May not be set if the image does not define that data or if the image represents a manifest list.
@@ -962,7 +962,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].image.dockerImageLayers\[\] { #_statusrepositoryimagesimagedockerimagelayers }
+### .status.repository.images\[\].image.dockerImageLayers\[\] { #_status_repository_images_image_dockerimagelayers_2 }
 
 Description
 :   ImageLayer represents a single layer of the image. Some images may have multiple layers. Some may have none.
@@ -983,7 +983,7 @@ Required
 | `name`      | `string`  | name of the layer as defined by the underlying store.          |
 | `size`      | `integer` | size of the layer in bytes as defined by the underlying store. |
 
-### .status.repository.images\[\].image.dockerImageManifests { #_statusrepositoryimagesimagedockerimagemanifests }
+### .status.repository.images\[\].image.dockerImageManifests { #_status_repository_images_image_dockerimagemanifests }
 
 Description
 :   dockerImageManifests holds information about sub-manifests when the image represents a manifest list. When this field is present, no DockerImageLayers should be specified.
@@ -993,7 +993,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].image.dockerImageManifests\[\] { #_statusrepositoryimagesimagedockerimagemanifests }
+### .status.repository.images\[\].image.dockerImageManifests\[\] { #_status_repository_images_image_dockerimagemanifests_2 }
 
 Description
 :   ImageManifest represents sub-manifests of a manifest list. The Digest field points to a regular Image object.
@@ -1019,7 +1019,7 @@ Required
 | `os`           | `string`  | os specifies the operating system, for example `linux`.                                                                                                                                                                   |
 | `variant`      | `string`  | variant is an optional field repreenting a variant of the CPU, for example v6 to specify a particular CPU variant of the ARM CPU.                                                                                         |
 
-### .status.repository.images\[\].image.signatures { #_statusrepositoryimagesimagesignatures }
+### .status.repository.images\[\].image.signatures { #_status_repository_images_image_signatures }
 
 Description
 :   signatures holds all signatures of the image.
@@ -1029,7 +1029,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].image.signatures\[\] { #_statusrepositoryimagesimagesignatures }
+### .status.repository.images\[\].image.signatures\[\] { #_status_repository_images_image_signatures_2 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -1060,7 +1060,7 @@ Required
 | `signedClaims`  | `object (string)`                                                             | Contains claims from the signature.                                                                                                                                                                                                                                                                |
 | `type`          | `string`                                                                      | Required: Describes a type of stored blob.                                                                                                                                                                                                                                                         |
 
-### .status.repository.images\[\].image.signatures\[\].conditions { #_statusrepositoryimagesimagesignaturesconditions }
+### .status.repository.images\[\].image.signatures\[\].conditions { #_status_repository_images_image_signatures_conditions }
 
 Description
 :   conditions represent the latest available observations of a signature’s current state.
@@ -1070,7 +1070,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].image.signatures\[\].conditions\[\] { #_statusrepositoryimagesimagesignaturesconditions }
+### .status.repository.images\[\].image.signatures\[\].conditions\[\] { #_status_repository_images_image_signatures_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.
@@ -1093,7 +1093,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.            |
 | `type`               | `string`                                                          | type of signature condition, Complete or Failed.                 |
 
-### .status.repository.images\[\].image.signatures\[\].issuedBy { #_statusrepositoryimagesimagesignaturesissuedby }
+### .status.repository.images\[\].image.signatures\[\].issuedBy { #_status_repository_images_image_signatures_issuedby }
 
 Description
 :   SignatureIssuer holds information about an issuer of signing certificate or key.
@@ -1108,7 +1108,7 @@ Type
 | `commonName`   | `string` | Common name (e.g. openshift-signing-service). |
 | `organization` | `string` | organization name.                            |
 
-### .status.repository.images\[\].image.signatures\[\].issuedTo { #_statusrepositoryimagesimagesignaturesissuedto }
+### .status.repository.images\[\].image.signatures\[\].issuedTo { #_status_repository_images_image_signatures_issuedto }
 
 Description
 :   SignatureSubject holds information about a person or entity who created the signature.
@@ -1127,7 +1127,7 @@ Required
 | `organization` | `string` | organization name.                                                                                                                                                                                                |
 | `publicKeyID`  | `string` | If present, it is a human readable key id of public key belonging to the subject used to verify image signature. It should contain at least 64 lowest bits of public key’s fingerprint (e.g. 0x685ebe62bf278440). |
 
-### .status.repository.images\[\].manifests { #_statusrepositoryimagesmanifests }
+### .status.repository.images\[\].manifests { #_status_repository_images_manifests }
 
 Description
 :   manifests holds sub-manifests metadata when importing a manifest list
@@ -1137,7 +1137,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].manifests\[\] { #_statusrepositoryimagesmanifests }
+### .status.repository.images\[\].manifests\[\] { #_status_repository_images_manifests_2 }
 
 Description
 :   Image is an immutable representation of a container image and its metadata at a point in time. Images are named by taking a hash of their contents (metadata and content) and any change in format, content, or metadata results in a new name. The images resource is primarily for use by cluster administrators and integrations like the cluster image registry - end users, instead, access images via the imagestreamtags or imagestreamimages resources. While image metadata is stored in the API, any integration that implements the container image registry API must provide its own storage for the raw manifest data, image config, and layer contents.
@@ -1168,7 +1168,7 @@ Type
 | `signatures`                   | `array`                                                                       | signatures holds all signatures of the image.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `signatures[]`                 | `object`                                                                      | ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.<br>Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer). |
 
-### .status.repository.images\[\].manifests\[\].dockerImageLayers { #_statusrepositoryimagesmanifestsdockerimagelayers }
+### .status.repository.images\[\].manifests\[\].dockerImageLayers { #_status_repository_images_manifests_dockerimagelayers }
 
 Description
 :   dockerImageLayers represents the layers in the image. May not be set if the image does not define that data or if the image represents a manifest list.
@@ -1178,7 +1178,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].manifests\[\].dockerImageLayers\[\] { #_statusrepositoryimagesmanifestsdockerimagelayers }
+### .status.repository.images\[\].manifests\[\].dockerImageLayers\[\] { #_status_repository_images_manifests_dockerimagelayers_2 }
 
 Description
 :   ImageLayer represents a single layer of the image. Some images may have multiple layers. Some may have none.
@@ -1199,7 +1199,7 @@ Required
 | `name`      | `string`  | name of the layer as defined by the underlying store.          |
 | `size`      | `integer` | size of the layer in bytes as defined by the underlying store. |
 
-### .status.repository.images\[\].manifests\[\].dockerImageManifests { #_statusrepositoryimagesmanifestsdockerimagemanifests }
+### .status.repository.images\[\].manifests\[\].dockerImageManifests { #_status_repository_images_manifests_dockerimagemanifests }
 
 Description
 :   dockerImageManifests holds information about sub-manifests when the image represents a manifest list. When this field is present, no DockerImageLayers should be specified.
@@ -1209,7 +1209,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].manifests\[\].dockerImageManifests\[\] { #_statusrepositoryimagesmanifestsdockerimagemanifests }
+### .status.repository.images\[\].manifests\[\].dockerImageManifests\[\] { #_status_repository_images_manifests_dockerimagemanifests_2 }
 
 Description
 :   ImageManifest represents sub-manifests of a manifest list. The Digest field points to a regular Image object.
@@ -1235,7 +1235,7 @@ Required
 | `os`           | `string`  | os specifies the operating system, for example `linux`.                                                                                                                                                                   |
 | `variant`      | `string`  | variant is an optional field repreenting a variant of the CPU, for example v6 to specify a particular CPU variant of the ARM CPU.                                                                                         |
 
-### .status.repository.images\[\].manifests\[\].signatures { #_statusrepositoryimagesmanifestssignatures }
+### .status.repository.images\[\].manifests\[\].signatures { #_status_repository_images_manifests_signatures }
 
 Description
 :   signatures holds all signatures of the image.
@@ -1245,7 +1245,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].manifests\[\].signatures\[\] { #_statusrepositoryimagesmanifestssignatures }
+### .status.repository.images\[\].manifests\[\].signatures\[\] { #_status_repository_images_manifests_signatures_2 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -1276,7 +1276,7 @@ Required
 | `signedClaims`  | `object (string)`                                                             | Contains claims from the signature.                                                                                                                                                                                                                                                                |
 | `type`          | `string`                                                                      | Required: Describes a type of stored blob.                                                                                                                                                                                                                                                         |
 
-### .status.repository.images\[\].manifests\[\].signatures\[\].conditions { #_statusrepositoryimagesmanifestssignaturesconditions }
+### .status.repository.images\[\].manifests\[\].signatures\[\].conditions { #_status_repository_images_manifests_signatures_conditions }
 
 Description
 :   conditions represent the latest available observations of a signature’s current state.
@@ -1286,7 +1286,7 @@ Type
     `array`
     ```
 
-### .status.repository.images\[\].manifests\[\].signatures\[\].conditions\[\] { #_statusrepositoryimagesmanifestssignaturesconditions }
+### .status.repository.images\[\].manifests\[\].signatures\[\].conditions\[\] { #_status_repository_images_manifests_signatures_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.
@@ -1309,7 +1309,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.            |
 | `type`               | `string`                                                          | type of signature condition, Complete or Failed.                 |
 
-### .status.repository.images\[\].manifests\[\].signatures\[\].issuedBy { #_statusrepositoryimagesmanifestssignaturesissuedby }
+### .status.repository.images\[\].manifests\[\].signatures\[\].issuedBy { #_status_repository_images_manifests_signatures_issuedby }
 
 Description
 :   SignatureIssuer holds information about an issuer of signing certificate or key.
@@ -1324,7 +1324,7 @@ Type
 | `commonName`   | `string` | Common name (e.g. openshift-signing-service). |
 | `organization` | `string` | organization name.                            |
 
-### .status.repository.images\[\].manifests\[\].signatures\[\].issuedTo { #_statusrepositoryimagesmanifestssignaturesissuedto }
+### .status.repository.images\[\].manifests\[\].signatures\[\].issuedTo { #_status_repository_images_manifests_signatures_issuedto }
 
 Description
 :   SignatureSubject holds information about a person or entity who created the signature.
@@ -1351,7 +1351,7 @@ The following API endpoints are available:
 
     - `POST`: create an ImageStreamImport
 
-### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreamimports { #_apisimageopenshiftiov1namespaces_namespace_imagestreamimports }
+### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreamimports { #_apisimage_openshift_iov1namespacesnamespaceimagestreamimports }
 
 **Global query parameters**
 

@@ -884,7 +884,7 @@ To create and manage cloud credentials from outside of the cluster when the Clou
     Use "ccoctl [command] --help" for more information about a command.
     ```
 
-#### Creating Google Cloud resources with the Cloud Credential Operator utility { #_creating_gcp_short_resources_with_the_cloud_credential_operator_utility }
+#### Creating Google Cloud resources with the Cloud Credential Operator utility { #_creating_google_cloud_resources_with_the_cloud_credential_operator_utility }
 
 You can use the `ccoctl gcp create-all` command to automate the creation of Google Cloud resources.
 

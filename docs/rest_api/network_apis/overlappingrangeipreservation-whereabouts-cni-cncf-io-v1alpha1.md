@@ -64,7 +64,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified OverlappingRangeIPReservation
     - `PUT`: replace the specified OverlappingRangeIPReservation
 
-### /apis/whereabouts.cni.cncf.io/v1alpha1/overlappingrangeipreservations { #_apiswhereaboutscnicncfiov1alpha1overlappingrangeipreservations }
+### /apis/whereabouts.cni.cncf.io/v1alpha1/overlappingrangeipreservations { #_apiswhereabouts_cni_cncf_iov1alpha1overlappingrangeipreservations }
 
 HTTP method
 :   ```
@@ -83,7 +83,7 @@ Description
 | 200 - OK           | [`OverlappingRangeIPReservationList`](../objects.md#io-cncf-cni-whereabouts-v1alpha1-OverlappingRangeIPReservationList) schema |
 | 401 - Unauthorized | Empty                                                                                                                          |
 
-### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/overlappingrangeipreservations { #_apiswhereaboutscnicncfiov1alpha1namespaces_namespace_overlappingrangeipreservations }
+### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/overlappingrangeipreservations { #_apiswhereabouts_cni_cncf_iov1alpha1namespacesnamespaceoverlappingrangeipreservations }
 
 HTTP method
 :   ```
@@ -151,7 +151,7 @@ Description
 | 202 - Accepted     | [`OverlappingRangeIPReservation`](overlappingrangeipreservation-whereabouts-cni-cncf-io-v1alpha1.md#overlappingrangeipreservation-whereabouts-cni-cncf-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                                      |
 
-### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/overlappingrangeipreservations/{name} { #_apiswhereaboutscnicncfiov1alpha1namespaces_namespace_overlappingrangeipreservations_name }
+### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/overlappingrangeipreservations/{name} { #_apiswhereabouts_cni_cncf_iov1alpha1namespacesnamespaceoverlappingrangeipreservationsname }
 
 **Global path parameters**
 

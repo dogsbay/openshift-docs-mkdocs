@@ -47,7 +47,7 @@ Required
 | `quota`    | `object` | quota defines the desired quota                                                                                                                                                                                                             |
 | `selector` | `object` | selector is the selector used to match projects. It should only select active projects on the scale of dozens (though it can select many more less active projects).  These projects will contend on object creation through this resource. |
 
-### .spec.quota { #_specquota }
+### .spec.quota { #_spec_quota }
 
 Description
 :   quota defines the desired quota
@@ -63,7 +63,7 @@ Type
 | `scopeSelector` | `object`            | scopeSelector is also a collection of filters like scopes that must match each object tracked by a quota but expressed using ScopeSelectorOperator in combination with possible values. For a resource to match, both scopes AND scopeSelector (if specified in spec), must be matched. |
 | `scopes`        | `array (string)`    | A collection of filters that must match each object tracked by a quota. If not specified, the quota matches all objects.                                                                                                                                                                |
 
-### .spec.quota.scopeSelector { #_specquotascopeselector }
+### .spec.quota.scopeSelector { #_spec_quota_scopeselector }
 
 Description
 :   scopeSelector is also a collection of filters like scopes that must match each object tracked by a quota but expressed using ScopeSelectorOperator in combination with possible values. For a resource to match, both scopes AND scopeSelector (if specified in spec), must be matched.
@@ -78,7 +78,7 @@ Type
 | `matchExpressions`   | `array`  | A list of scope selector requirements by scope of the resources.                                                                                 |
 | `matchExpressions[]` | `object` | A scoped-resource selector requirement is a selector that contains values, a scope name, and an operator that relates the scope name and values. |
 
-### .spec.quota.scopeSelector.matchExpressions { #_specquotascopeselectormatchexpressions }
+### .spec.quota.scopeSelector.matchExpressions { #_spec_quota_scopeselector_matchexpressions }
 
 Description
 :   A list of scope selector requirements by scope of the resources.
@@ -88,7 +88,7 @@ Type
     `array`
     ```
 
-### .spec.quota.scopeSelector.matchExpressions\[\] { #_specquotascopeselectormatchexpressions }
+### .spec.quota.scopeSelector.matchExpressions\[\] { #_spec_quota_scopeselector_matchexpressions_2 }
 
 Description
 :   A scoped-resource selector requirement is a selector that contains values, a scope name, and an operator that relates the scope name and values.
@@ -108,7 +108,7 @@ Required
 | `scopeName` | `string`         | The name of the scope that the selector applies to.                                                                                                                                                                              |
 | `values`    | `array (string)` | An array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.selector { #_specselector }
+### .spec.selector { #_spec_selector }
 
 Description
 :   selector is the selector used to match projects. It should only select active projects on the scale of dozens (though it can select many more less active projects).  These projects will contend on object creation through this resource.
@@ -141,7 +141,7 @@ Required
 | `namespaces` | \`\`     | namespaces slices the usage by project.  This division allows for quick resolution of deletion reconciliation inside of a single project without requiring a recalculation across all projects.  This can be used to pull the deltas for a given project. |
 | `total`      | `object` | total defines the actual enforced quota and its current usage across all projects                                                                                                                                                                         |
 
-### .status.total { #_statustotal }
+### .status.total { #_status_total }
 
 Description
 :   total defines the actual enforced quota and its current usage across all projects
@@ -187,7 +187,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ClusterResourceQuota
     - `PUT`: replace status of the specified ClusterResourceQuota
 
-### /apis/quota.openshift.io/v1/clusterresourcequotas { #_apisquotaopenshiftiov1clusterresourcequotas }
+### /apis/quota.openshift.io/v1/clusterresourcequotas { #_apisquota_openshift_iov1clusterresourcequotas }
 
 HTTP method
 :   ```
@@ -255,7 +255,7 @@ Description
 | 202 - Accepted     | [`ClusterResourceQuota`](clusterresourcequota-quota-openshift-io-v1.md#clusterresourcequota-quota-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                     |
 
-### /apis/quota.openshift.io/v1/watch/clusterresourcequotas { #_apisquotaopenshiftiov1watchclusterresourcequotas }
+### /apis/quota.openshift.io/v1/watch/clusterresourcequotas { #_apisquota_openshift_iov1watchclusterresourcequotas }
 
 HTTP method
 :   ```
@@ -274,7 +274,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/quota.openshift.io/v1/clusterresourcequotas/{name} { #_apisquotaopenshiftiov1clusterresourcequotas_name }
+### /apis/quota.openshift.io/v1/clusterresourcequotas/{name} { #_apisquota_openshift_iov1clusterresourcequotasname }
 
 **Global path parameters**
 
@@ -378,7 +378,7 @@ Description
 | 201 - Created      | [`ClusterResourceQuota`](clusterresourcequota-quota-openshift-io-v1.md#clusterresourcequota-quota-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                     |
 
-### /apis/quota.openshift.io/v1/watch/clusterresourcequotas/{name} { #_apisquotaopenshiftiov1watchclusterresourcequotas_name }
+### /apis/quota.openshift.io/v1/watch/clusterresourcequotas/{name} { #_apisquota_openshift_iov1watchclusterresourcequotasname }
 
 **Global path parameters**
 
@@ -403,7 +403,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/quota.openshift.io/v1/clusterresourcequotas/{name}/status { #_apisquotaopenshiftiov1clusterresourcequotas_name_status }
+### /apis/quota.openshift.io/v1/clusterresourcequotas/{name}/status { #_apisquota_openshift_iov1clusterresourcequotasnamestatus }
 
 **Global path parameters**
 

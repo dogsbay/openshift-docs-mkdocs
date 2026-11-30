@@ -82,7 +82,7 @@ The following API endpoints are available:
     - `PATCH`: partially update scale of the specified ReplicationController
     - `PUT`: replace scale of the specified ReplicationController
 
-### /apis/apps/v1/namespaces/{namespace}/deployments/{name}/scale { #_apisappsv1namespaces_namespace_deployments_name_scale }
+### /apis/apps/v1/namespaces/{namespace}/deployments/{name}/scale { #_apisappsv1namespacesnamespacedeploymentsnamescale }
 
 **Global path parameters**
 
@@ -163,7 +163,7 @@ Description
 | 201 - Created      | [`Scale`](scale-autoscaling-v1.md#scale-autoscaling-v1) schema |
 | 401 - Unauthorized | Empty                                                          |
 
-### /apis/apps/v1/namespaces/{namespace}/replicasets/{name}/scale { #_apisappsv1namespaces_namespace_replicasets_name_scale }
+### /apis/apps/v1/namespaces/{namespace}/replicasets/{name}/scale { #_apisappsv1namespacesnamespacereplicasetsnamescale }
 
 **Global path parameters**
 
@@ -244,7 +244,7 @@ Description
 | 201 - Created      | [`Scale`](scale-autoscaling-v1.md#scale-autoscaling-v1) schema |
 | 401 - Unauthorized | Empty                                                          |
 
-### /apis/apps/v1/namespaces/{namespace}/statefulsets/{name}/scale { #_apisappsv1namespaces_namespace_statefulsets_name_scale }
+### /apis/apps/v1/namespaces/{namespace}/statefulsets/{name}/scale { #_apisappsv1namespacesnamespacestatefulsetsnamescale }
 
 **Global path parameters**
 
@@ -325,7 +325,7 @@ Description
 | 201 - Created      | [`Scale`](scale-autoscaling-v1.md#scale-autoscaling-v1) schema |
 | 401 - Unauthorized | Empty                                                          |
 
-### /api/v1/namespaces/{namespace}/replicationcontrollers/{name}/scale { #_apiv1namespaces_namespace_replicationcontrollers_name_scale }
+### /api/v1/namespaces/{namespace}/replicationcontrollers/{name}/scale { #_apiv1namespacesnamespacereplicationcontrollersnamescale }
 
 **Global path parameters**
 

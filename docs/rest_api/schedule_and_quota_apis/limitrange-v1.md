@@ -39,7 +39,7 @@ Required
 | `limits`   | `array`  | Limits is the list of LimitRangeItem objects that are enforced.                     |
 | `limits[]` | `object` | LimitRangeItem defines a min/max usage limit for any resource that matches on kind. |
 
-### .spec.limits { #_speclimits }
+### .spec.limits { #_spec_limits }
 
 Description
 :   Limits is the list of LimitRangeItem objects that are enforced.
@@ -49,7 +49,7 @@ Type
     `array`
     ```
 
-### .spec.limits\[\] { #_speclimits }
+### .spec.limits\[\] { #_spec_limits_2 }
 
 Description
 :   LimitRangeItem defines a min/max usage limit for any resource that matches on kind.
@@ -142,7 +142,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /api/v1/namespaces/{namespace}/limitranges { #_apiv1namespaces_namespace_limitranges }
+### /api/v1/namespaces/{namespace}/limitranges { #_apiv1namespacesnamespacelimitranges }
 
 HTTP method
 :   ```
@@ -216,7 +216,7 @@ Description
 | 202 - Accepted     | [`LimitRange`](limitrange-v1.md#limitrange-v1) schema |
 | 401 - Unauthorized | Empty                                                 |
 
-### /api/v1/watch/namespaces/{namespace}/limitranges { #_apiv1watchnamespaces_namespace_limitranges }
+### /api/v1/watch/namespaces/{namespace}/limitranges { #_apiv1watchnamespacesnamespacelimitranges }
 
 HTTP method
 :   ```
@@ -235,7 +235,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /api/v1/namespaces/{namespace}/limitranges/{name} { #_apiv1namespaces_namespace_limitranges_name }
+### /api/v1/namespaces/{namespace}/limitranges/{name} { #_apiv1namespacesnamespacelimitrangesname }
 
 **Global path parameters**
 
@@ -340,7 +340,7 @@ Description
 | 201 - Created      | [`LimitRange`](limitrange-v1.md#limitrange-v1) schema |
 | 401 - Unauthorized | Empty                                                 |
 
-### /api/v1/watch/namespaces/{namespace}/limitranges/{name} { #_apiv1watchnamespaces_namespace_limitranges_name }
+### /api/v1/watch/namespaces/{namespace}/limitranges/{name} { #_apiv1watchnamespacesnamespacelimitrangesname }
 
 **Global path parameters**
 

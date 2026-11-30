@@ -56,7 +56,7 @@ The following API endpoints are available:
 
     - `POST`: create binding of a Pod
 
-### /api/v1/namespaces/{namespace}/bindings { #_apiv1namespaces_namespace_bindings }
+### /api/v1/namespaces/{namespace}/bindings { #_apiv1namespacesnamespacebindings }
 
 **Global query parameters**
 
@@ -90,7 +90,7 @@ Description
 | 202 - Accepted     | [`Binding`](binding-v1.md#binding-v1) schema |
 | 401 - Unauthorized | Empty                                        |
 
-### /api/v1/namespaces/{namespace}/pods/{name}/binding { #_apiv1namespaces_namespace_pods_name_binding }
+### /api/v1/namespaces/{namespace}/pods/{name}/binding { #_apiv1namespacesnamespacepodsnamebinding }
 
 **Global path parameters**
 

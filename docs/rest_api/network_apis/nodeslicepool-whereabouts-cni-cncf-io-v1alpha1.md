@@ -59,7 +59,7 @@ Required
 | `allocations`   | `array`  | Allocations holds the allocations of nodes to slices |
 | `allocations[]` | `object` |                                                      |
 
-### .status.allocations { #_statusallocations }
+### .status.allocations { #_status_allocations }
 
 Description
 :   Allocations holds the allocations of nodes to slices
@@ -69,7 +69,7 @@ Type
     `array`
     ```
 
-### .status.allocations\[\] { #_statusallocations }
+### .status.allocations\[\] { #_status_allocations_2 }
 
 Description
 
@@ -108,7 +108,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified NodeSlicePool
     - `PUT`: replace the specified NodeSlicePool
 
-### /apis/whereabouts.cni.cncf.io/v1alpha1/nodeslicepools { #_apiswhereaboutscnicncfiov1alpha1nodeslicepools }
+### /apis/whereabouts.cni.cncf.io/v1alpha1/nodeslicepools { #_apiswhereabouts_cni_cncf_iov1alpha1nodeslicepools }
 
 HTTP method
 :   ```
@@ -127,7 +127,7 @@ Description
 | 200 - OK           | [`NodeSlicePoolList`](../objects.md#io-cncf-cni-whereabouts-v1alpha1-NodeSlicePoolList) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/nodeslicepools { #_apiswhereaboutscnicncfiov1alpha1namespaces_namespace_nodeslicepools }
+### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/nodeslicepools { #_apiswhereabouts_cni_cncf_iov1alpha1namespacesnamespacenodeslicepools }
 
 HTTP method
 :   ```
@@ -195,7 +195,7 @@ Description
 | 202 - Accepted     | [`NodeSlicePool`](nodeslicepool-whereabouts-cni-cncf-io-v1alpha1.md#nodeslicepool-whereabouts-cni-cncf-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                      |
 
-### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/nodeslicepools/{name} { #_apiswhereaboutscnicncfiov1alpha1namespaces_namespace_nodeslicepools_name }
+### /apis/whereabouts.cni.cncf.io/v1alpha1/namespaces/{namespace}/nodeslicepools/{name} { #_apiswhereabouts_cni_cncf_iov1alpha1namespacesnamespacenodeslicepoolsname }
 
 **Global path parameters**
 

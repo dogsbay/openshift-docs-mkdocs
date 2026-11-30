@@ -41,7 +41,7 @@ Type
 | `unhealthyConditions`   | `array`             | unhealthyConditions contains a list of the conditions that determine whether a node is considered unhealthy.  The conditions are combined in a logical OR, i.e. if any of the conditions is met, the node is unhealthy.                                                                                                                                                                                                               |
 | `unhealthyConditions[]` | `object`            | UnhealthyCondition represents a Node condition type and value with a timeout specified as a duration.  When the named condition has been in the given status for at least the timeout value, a node is considered unhealthy.                                                                                                                                                                                                          |
 
-### .spec.remediationTemplate { #_specremediationtemplate }
+### .spec.remediationTemplate { #_spec_remediationtemplate }
 
 Description
 :   remediationTemplate is a reference to a remediation template provided by an infrastructure provider.
@@ -63,7 +63,7 @@ Type
 | `resourceVersion` | `string` | Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency                                                                                                                                                                                                                                                                                                                                                                                         |
 | `uid`             | `string` | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-### .spec.selector { #_specselector }
+### .spec.selector { #_spec_selector }
 
 Description
 :   Label selector to match machines whose health will be exercised. Note: An empty selector will match all machines.
@@ -79,7 +79,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.selector.matchExpressions { #_specselectormatchexpressions }
+### .spec.selector.matchExpressions { #_spec_selector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -89,7 +89,7 @@ Type
     `array`
     ```
 
-### .spec.selector.matchExpressions\[\] { #_specselectormatchexpressions }
+### .spec.selector.matchExpressions\[\] { #_spec_selector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -109,7 +109,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.unhealthyConditions { #_specunhealthyconditions }
+### .spec.unhealthyConditions { #_spec_unhealthyconditions }
 
 Description
 :   unhealthyConditions contains a list of the conditions that determine whether a node is considered unhealthy.  The conditions are combined in a logical OR, i.e. if any of the conditions is met, the node is unhealthy.
@@ -119,7 +119,7 @@ Type
     `array`
     ```
 
-### .spec.unhealthyConditions\[\] { #_specunhealthyconditions }
+### .spec.unhealthyConditions\[\] { #_spec_unhealthyconditions_2 }
 
 Description
 :   UnhealthyCondition represents a Node condition type and value with a timeout specified as a duration.  When the named condition has been in the given status for at least the timeout value, a node is considered unhealthy.
@@ -153,7 +153,7 @@ Type
 | `expectedMachines`    | `integer` | total number of machines counted by this machine health check                                                                                       |
 | `remediationsAllowed` | `integer` | remediationsAllowed is the number of further remediations allowed by this machine health check before maxUnhealthy short circuiting will be applied |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions defines the current state of the MachineHealthCheck
@@ -163,7 +163,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition defines an observation of a Machine API resource operational state.
@@ -214,7 +214,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified MachineHealthCheck
     - `PUT`: replace status of the specified MachineHealthCheck
 
-### /apis/machine.openshift.io/v1beta1/machinehealthchecks { #_apismachineopenshiftiov1beta1machinehealthchecks }
+### /apis/machine.openshift.io/v1beta1/machinehealthchecks { #_apismachine_openshift_iov1beta1machinehealthchecks }
 
 HTTP method
 :   ```
@@ -233,7 +233,7 @@ Description
 | 200 - OK           | [`MachineHealthCheckList`](../objects.md#io-openshift-machine-v1beta1-MachineHealthCheckList) schema |
 | 401 - Unauthorized | Empty                                                                                                |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinehealthchecks { #_apismachineopenshiftiov1beta1namespaces_namespace_machinehealthchecks }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinehealthchecks { #_apismachine_openshift_iov1beta1namespacesnamespacemachinehealthchecks }
 
 HTTP method
 :   ```
@@ -301,7 +301,7 @@ Description
 | 202 - Accepted     | [`MachineHealthCheck`](machinehealthcheck-machine-openshift-io-v1beta1.md#machinehealthcheck-machine-openshift-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                             |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinehealthchecks/{name} { #_apismachineopenshiftiov1beta1namespaces_namespace_machinehealthchecks_name }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinehealthchecks/{name} { #_apismachine_openshift_iov1beta1namespacesnamespacemachinehealthchecksname }
 
 **Global path parameters**
 
@@ -405,7 +405,7 @@ Description
 | 201 - Created      | [`MachineHealthCheck`](machinehealthcheck-machine-openshift-io-v1beta1.md#machinehealthcheck-machine-openshift-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                             |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinehealthchecks/{name}/status { #_apismachineopenshiftiov1beta1namespaces_namespace_machinehealthchecks_name_status }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinehealthchecks/{name}/status { #_apismachine_openshift_iov1beta1namespacesnamespacemachinehealthchecksnamestatus }
 
 **Global path parameters**
 

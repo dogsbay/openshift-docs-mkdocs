@@ -4,7 +4,7 @@ title: Postinstallation configuration for a disconnected IBM Cloud cluster
 
 # Postinstallation configuration for a disconnected IBM Cloud cluster { #installing-ibm-cloud-restricted-postinstallation-configuration }
 
-After you install a cluster on IBM Cloud(R) in a disconnected environment, you must complete the postinstallation configuration steps to prepare the cluster for use.
+After you install a cluster on IBM Cloud® in a disconnected environment, you must complete the postinstallation configuration steps to prepare the cluster for use.
 
 ## Disabling the default software catalog sources { #olm-restricted-networks-operatorhub_installing-ibm-cloud-restricted-postinstallation-configuration }
 

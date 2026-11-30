@@ -38,7 +38,7 @@ Type
 | `hostName`       | `string` | A reference to a BareMetalHost                                                                         |
 | `httpHeadersRef` | `object` | A secret containing HTTP headers which should be passed along to the Destination when making a request |
 
-### .spec.httpHeadersRef { #_spechttpheadersref }
+### .spec.httpHeadersRef { #_spec_httpheadersref }
 
 Description
 :   A secret containing HTTP headers which should be passed along to the Destination when making a request
@@ -94,7 +94,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified BMCEventSubscription
     - `PUT`: replace status of the specified BMCEventSubscription
 
-### /apis/metal3.io/v1alpha1/bmceventsubscriptions { #_apismetal3iov1alpha1bmceventsubscriptions }
+### /apis/metal3.io/v1alpha1/bmceventsubscriptions { #_apismetal3_iov1alpha1bmceventsubscriptions }
 
 HTTP method
 :   ```
@@ -113,7 +113,7 @@ Description
 | 200 - OK           | [`BMCEventSubscriptionList`](../objects.md#io-metal3-v1alpha1-BMCEventSubscriptionList) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/bmceventsubscriptions { #_apismetal3iov1alpha1namespaces_namespace_bmceventsubscriptions }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/bmceventsubscriptions { #_apismetal3_iov1alpha1namespacesnamespacebmceventsubscriptions }
 
 HTTP method
 :   ```
@@ -181,7 +181,7 @@ Description
 | 202 - Accepted     | [`BMCEventSubscription`](bmceventsubscription-metal3-io-v1alpha1.md#bmceventsubscription-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                               |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/bmceventsubscriptions/{name} { #_apismetal3iov1alpha1namespaces_namespace_bmceventsubscriptions_name }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/bmceventsubscriptions/{name} { #_apismetal3_iov1alpha1namespacesnamespacebmceventsubscriptionsname }
 
 **Global path parameters**
 
@@ -285,7 +285,7 @@ Description
 | 201 - Created      | [`BMCEventSubscription`](bmceventsubscription-metal3-io-v1alpha1.md#bmceventsubscription-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                               |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/bmceventsubscriptions/{name}/status { #_apismetal3iov1alpha1namespaces_namespace_bmceventsubscriptions_name_status }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/bmceventsubscriptions/{name}/status { #_apismetal3_iov1alpha1namespacesnamespacebmceventsubscriptionsnamestatus }
 
 **Global path parameters**
 

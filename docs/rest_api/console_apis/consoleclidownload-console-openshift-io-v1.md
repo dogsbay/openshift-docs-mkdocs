@@ -48,7 +48,7 @@ Required
 | `links`       | `array`  | links is a list of objects that provide CLI download link details.         |
 | `links[]`     | `object` |                                                                            |
 
-### .spec.links { #_speclinks }
+### .spec.links { #_spec_links }
 
 Description
 :   links is a list of objects that provide CLI download link details.
@@ -58,7 +58,7 @@ Type
     `array`
     ```
 
-### .spec.links\[\] { #_speclinks }
+### .spec.links\[\] { #_spec_links_2 }
 
 Description
 
@@ -98,7 +98,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ConsoleCLIDownload
     - `PUT`: replace status of the specified ConsoleCLIDownload
 
-### /apis/console.openshift.io/v1/consoleclidownloads { #_apisconsoleopenshiftiov1consoleclidownloads }
+### /apis/console.openshift.io/v1/consoleclidownloads { #_apisconsole_openshift_iov1consoleclidownloads }
 
 HTTP method
 :   ```
@@ -166,7 +166,7 @@ Description
 | 202 - Accepted     | [`ConsoleCLIDownload`](consoleclidownload-console-openshift-io-v1.md#consoleclidownload-console-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                   |
 
-### /apis/console.openshift.io/v1/consoleclidownloads/{name} { #_apisconsoleopenshiftiov1consoleclidownloads_name }
+### /apis/console.openshift.io/v1/consoleclidownloads/{name} { #_apisconsole_openshift_iov1consoleclidownloadsname }
 
 **Global path parameters**
 
@@ -270,7 +270,7 @@ Description
 | 201 - Created      | [`ConsoleCLIDownload`](consoleclidownload-console-openshift-io-v1.md#consoleclidownload-console-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                   |
 
-### /apis/console.openshift.io/v1/consoleclidownloads/{name}/status { #_apisconsoleopenshiftiov1consoleclidownloads_name_status }
+### /apis/console.openshift.io/v1/consoleclidownloads/{name}/status { #_apisconsole_openshift_iov1consoleclidownloadsnamestatus }
 
 **Global path parameters**
 

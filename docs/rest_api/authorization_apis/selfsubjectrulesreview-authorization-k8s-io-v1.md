@@ -63,7 +63,7 @@ Required
 | `resourceRules`      | `array`   | ResourceRules is the list of actions the subject is allowed to perform on resources. The list ordering isn’t significant, may contain duplicates, and possibly be incomplete.                                                              |
 | `resourceRules[]`    | `object`  | ResourceRule is the list of actions the subject is allowed to perform on resources. The list ordering isn’t significant, may contain duplicates, and possibly be incomplete.                                                               |
 
-### .status.nonResourceRules { #_statusnonresourcerules }
+### .status.nonResourceRules { #_status_nonresourcerules }
 
 Description
 :   NonResourceRules is the list of actions the subject is allowed to perform on non-resources. The list ordering isn’t significant, may contain duplicates, and possibly be incomplete.
@@ -73,7 +73,7 @@ Type
     `array`
     ```
 
-### .status.nonResourceRules\[\] { #_statusnonresourcerules }
+### .status.nonResourceRules\[\] { #_status_nonresourcerules_2 }
 
 Description
 :   NonResourceRule holds information that describes a rule for the non-resource
@@ -91,7 +91,7 @@ Required
 | `nonResourceURLs` | `array (string)` | NonResourceURLs is a set of partial urls that a user should have access to.  **s are allowed, but only as the full, final step in the path.  "**" means all. |
 | `verbs`           | `array (string)` | Verb is a list of kubernetes non-resource API verbs, like: get, post, put, delete, patch, head, options.  "\*" means all.                                    |
 
-### .status.resourceRules { #_statusresourcerules }
+### .status.resourceRules { #_status_resourcerules }
 
 Description
 :   ResourceRules is the list of actions the subject is allowed to perform on resources. The list ordering isn’t significant, may contain duplicates, and possibly be incomplete.
@@ -101,7 +101,7 @@ Type
     `array`
     ```
 
-### .status.resourceRules\[\] { #_statusresourcerules }
+### .status.resourceRules\[\] { #_status_resourcerules_2 }
 
 Description
 :   ResourceRule is the list of actions the subject is allowed to perform on resources. The list ordering isn’t significant, may contain duplicates, and possibly be incomplete.
@@ -129,7 +129,7 @@ The following API endpoints are available:
 
     - `POST`: create a SelfSubjectRulesReview
 
-### /apis/authorization.k8s.io/v1/selfsubjectrulesreviews { #_apisauthorizationk8siov1selfsubjectrulesreviews }
+### /apis/authorization.k8s.io/v1/selfsubjectrulesreviews { #_apisauthorization_k8s_iov1selfsubjectrulesreviews }
 
 **Global query parameters**
 

@@ -46,7 +46,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified ClusterRoleBinding
     - `PUT`: replace the specified ClusterRoleBinding
 
-### /apis/authorization.openshift.io/v1/clusterrolebindings { #_apisauthorizationopenshiftiov1clusterrolebindings }
+### /apis/authorization.openshift.io/v1/clusterrolebindings { #_apisauthorization_openshift_iov1clusterrolebindings }
 
 HTTP method
 :   ```
@@ -97,7 +97,7 @@ Description
 | 202 - Accepted     | [`ClusterRoleBinding`](clusterrolebinding-authorization-openshift-io-v1.md#clusterrolebinding-authorization-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                               |
 
-### /apis/authorization.openshift.io/v1/clusterrolebindings/{name} { #_apisauthorizationopenshiftiov1clusterrolebindings_name }
+### /apis/authorization.openshift.io/v1/clusterrolebindings/{name} { #_apisauthorization_openshift_iov1clusterrolebindingsname }
 
 **Global path parameters**
 

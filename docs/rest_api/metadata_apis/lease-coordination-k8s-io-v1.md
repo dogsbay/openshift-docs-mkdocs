@@ -74,7 +74,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind Lease. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/coordination.k8s.io/v1/leases { #_apiscoordinationk8siov1leases }
+### /apis/coordination.k8s.io/v1/leases { #_apiscoordination_k8s_iov1leases }
 
 HTTP method
 :   ```
@@ -93,7 +93,7 @@ Description
 | 200 - OK           | [`LeaseList`](../objects.md#io-k8s-api-coordination-v1-LeaseList) schema |
 | 401 - Unauthorized | Empty                                                                    |
 
-### /apis/coordination.k8s.io/v1/watch/leases { #_apiscoordinationk8siov1watchleases }
+### /apis/coordination.k8s.io/v1/watch/leases { #_apiscoordination_k8s_iov1watchleases }
 
 HTTP method
 :   ```
@@ -112,7 +112,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/coordination.k8s.io/v1/namespaces/{namespace}/leases { #_apiscoordinationk8siov1namespaces_namespace_leases }
+### /apis/coordination.k8s.io/v1/namespaces/{namespace}/leases { #_apiscoordination_k8s_iov1namespacesnamespaceleases }
 
 HTTP method
 :   ```
@@ -186,7 +186,7 @@ Description
 | 202 - Accepted     | [`Lease`](lease-coordination-k8s-io-v1.md#lease-coordination-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                          |
 
-### /apis/coordination.k8s.io/v1/watch/namespaces/{namespace}/leases { #_apiscoordinationk8siov1watchnamespaces_namespace_leases }
+### /apis/coordination.k8s.io/v1/watch/namespaces/{namespace}/leases { #_apiscoordination_k8s_iov1watchnamespacesnamespaceleases }
 
 HTTP method
 :   ```
@@ -205,7 +205,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/coordination.k8s.io/v1/namespaces/{namespace}/leases/{name} { #_apiscoordinationk8siov1namespaces_namespace_leases_name }
+### /apis/coordination.k8s.io/v1/namespaces/{namespace}/leases/{name} { #_apiscoordination_k8s_iov1namespacesnamespaceleasesname }
 
 **Global path parameters**
 
@@ -310,7 +310,7 @@ Description
 | 201 - Created      | [`Lease`](lease-coordination-k8s-io-v1.md#lease-coordination-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                          |
 
-### /apis/coordination.k8s.io/v1/watch/namespaces/{namespace}/leases/{name} { #_apiscoordinationk8siov1watchnamespaces_namespace_leases_name }
+### /apis/coordination.k8s.io/v1/watch/namespaces/{namespace}/leases/{name} { #_apiscoordination_k8s_iov1watchnamespacesnamespaceleasesname }
 
 **Global path parameters**
 

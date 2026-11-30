@@ -137,7 +137,7 @@ When you need more capacity in your hosted cluster and spare agents are availabl
 
     !!! note
 
-        For IBM Z(R) agents, if you are using an OSA network device in Processor Resource/Systems Manager (PR/SM) mode, auto scaling is not supported. You must delete the old agent manually and scale up the node pool because the new agent joins during the scale down process.
+        For IBM Z® agents, if you are using an OSA network device in Processor Resource/Systems Manager (PR/SM) mode, auto scaling is not supported. You must delete the old agent manually and scale up the node pool because the new agent joins during the scale down process.
 
 ## Storage for hosted control planes on OpenShift Virtualization { #hcp-virt-storage_hcp-manage-virt }
 

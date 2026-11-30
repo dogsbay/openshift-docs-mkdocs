@@ -40,7 +40,7 @@ Type
 | `sources`                  | `array`   | sources is the list of default hub sources and their configuration. If the list is empty, it implies that the default hub sources are enabled on the cluster unless disableAllDefaultSources is true. If disableAllDefaultSources is true and sources is not empty, the configuration present in sources will take precedence. The list of default hub sources and their current state will always be reflected in the status block. |
 | `sources[]`                | `object`  | HubSource is used to specify the hub source and its configuration                                                                                                                                                                                                                                                                                                                                                                    |
 
-### .spec.sources { #_specsources }
+### .spec.sources { #_spec_sources }
 
 Description
 :   sources is the list of default hub sources and their configuration. If the list is empty, it implies that the default hub sources are enabled on the cluster unless disableAllDefaultSources is true. If disableAllDefaultSources is true and sources is not empty, the configuration present in sources will take precedence. The list of default hub sources and their current state will always be reflected in the status block.
@@ -50,7 +50,7 @@ Type
     `array`
     ```
 
-### .spec.sources\[\] { #_specsources }
+### .spec.sources\[\] { #_spec_sources_2 }
 
 Description
 :   HubSource is used to specify the hub source and its configuration
@@ -80,7 +80,7 @@ Type
 | `sources`   | `array`  | sources encapsulates the result of applying the configuration for each hub source                      |
 | `sources[]` | `object` | HubSourceStatus is used to reflect the current state of applying the configuration to a default source |
 
-### .status.sources { #_statussources }
+### .status.sources { #_status_sources }
 
 Description
 :   sources encapsulates the result of applying the configuration for each hub source
@@ -90,7 +90,7 @@ Type
     `array`
     ```
 
-### .status.sources\[\] { #_statussources }
+### .status.sources\[\] { #_status_sources_2 }
 
 Description
 :   HubSourceStatus is used to reflect the current state of applying the configuration to a default source
@@ -130,7 +130,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified OperatorHub
     - `PUT`: replace status of the specified OperatorHub
 
-### /apis/config.openshift.io/v1/operatorhubs { #_apisconfigopenshiftiov1operatorhubs }
+### /apis/config.openshift.io/v1/operatorhubs { #_apisconfig_openshift_iov1operatorhubs }
 
 HTTP method
 :   ```
@@ -198,7 +198,7 @@ Description
 | 202 - Accepted     | [`OperatorHub`](operatorhub-config-openshift-io-v1.md#operatorhub-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                            |
 
-### /apis/config.openshift.io/v1/operatorhubs/{name} { #_apisconfigopenshiftiov1operatorhubs_name }
+### /apis/config.openshift.io/v1/operatorhubs/{name} { #_apisconfig_openshift_iov1operatorhubsname }
 
 **Global path parameters**
 
@@ -302,7 +302,7 @@ Description
 | 201 - Created      | [`OperatorHub`](operatorhub-config-openshift-io-v1.md#operatorhub-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                            |
 
-### /apis/config.openshift.io/v1/operatorhubs/{name}/status { #_apisconfigopenshiftiov1operatorhubs_name_status }
+### /apis/config.openshift.io/v1/operatorhubs/{name}/status { #_apisconfig_openshift_iov1operatorhubsnamestatus }
 
 **Global path parameters**
 

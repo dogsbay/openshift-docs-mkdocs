@@ -60,7 +60,7 @@ Type
 | `rules`           | `array`  | rules is the list of rules (no particular sort) that are allowed for the subject                                                                                     |
 | `rules[]`         | `object` | PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.    |
 
-### .status.rules { #_statusrules }
+### .status.rules { #_status_rules }
 
 Description
 :   rules is the list of rules (no particular sort) that are allowed for the subject
@@ -70,7 +70,7 @@ Type
     `array`
     ```
 
-### .status.rules\[\] { #_statusrules }
+### .status.rules\[\] { #_status_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.
@@ -101,7 +101,7 @@ The following API endpoints are available:
 
     - `POST`: create a SelfSubjectRulesReview
 
-### /apis/authorization.openshift.io/v1/namespaces/{namespace}/selfsubjectrulesreviews { #_apisauthorizationopenshiftiov1namespaces_namespace_selfsubjectrulesreviews }
+### /apis/authorization.openshift.io/v1/namespaces/{namespace}/selfsubjectrulesreviews { #_apisauthorization_openshift_iov1namespacesnamespaceselfsubjectrulesreviews }
 
 **Global query parameters**
 

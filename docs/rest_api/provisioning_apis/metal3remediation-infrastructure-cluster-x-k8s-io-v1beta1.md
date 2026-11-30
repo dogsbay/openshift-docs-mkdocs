@@ -36,7 +36,7 @@ Type
 | ---------- | -------- | -------------------------------------------- |
 | `strategy` | `object` | Strategy field defines remediation strategy. |
 
-### .spec.strategy { #_specstrategy }
+### .spec.strategy { #_spec_strategy }
 
 Description
 :   Strategy field defines remediation strategy.
@@ -95,7 +95,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Metal3Remediation
     - `PUT`: replace status of the specified Metal3Remediation
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/metal3remediations { #_apisinfrastructureclusterx-k8siov1beta1metal3remediations }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/metal3remediations { #_apisinfrastructure_cluster_x_k8s_iov1beta1metal3remediations }
 
 HTTP method
 :   ```
@@ -114,7 +114,7 @@ Description
 | 200 - OK           | [`Metal3RemediationList`](../objects.md#io-x-k8s-cluster-infrastructure-v1beta1-Metal3RemediationList) schema |
 | 401 - Unauthorized | Empty                                                                                                         |
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediations { #_apisinfrastructureclusterx-k8siov1beta1namespaces_namespace_metal3remediations }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediations { #_apisinfrastructure_cluster_x_k8s_iov1beta1namespacesnamespacemetal3remediations }
 
 HTTP method
 :   ```
@@ -182,7 +182,7 @@ Description
 | 202 - Accepted     | [`Metal3Remediation`](metal3remediation-infrastructure-cluster-x-k8s-io-v1beta1.md#metal3remediation-infrastructure-cluster-x-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                |
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediations/{name} { #_apisinfrastructureclusterx-k8siov1beta1namespaces_namespace_metal3remediations_name }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediations/{name} { #_apisinfrastructure_cluster_x_k8s_iov1beta1namespacesnamespacemetal3remediationsname }
 
 **Global path parameters**
 
@@ -286,7 +286,7 @@ Description
 | 201 - Created      | [`Metal3Remediation`](metal3remediation-infrastructure-cluster-x-k8s-io-v1beta1.md#metal3remediation-infrastructure-cluster-x-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                |
 
-### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediations/{name}/status { #_apisinfrastructureclusterx-k8siov1beta1namespaces_namespace_metal3remediations_name_status }
+### /apis/infrastructure.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/metal3remediations/{name}/status { #_apisinfrastructure_cluster_x_k8s_iov1beta1namespacesnamespacemetal3remediationsnamestatus }
 
 **Global path parameters**
 

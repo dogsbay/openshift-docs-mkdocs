@@ -47,7 +47,7 @@ Required
 | `suspend`                    | `boolean` | This flag tells the controller to suspend subsequent executions, it does not apply to already started executions.  Defaults to false.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | `timeZone`                   | `string`  | The time zone name for the given schedule, see https://en.wikipedia.org/wiki/List_of_tz_database_time_zones. If not specified, this will default to the time zone of the kube-controller-manager process. The set of valid time zone names and the time zone offset is loaded from the system-wide time zone database by the API server during CronJob validation and the controller manager during execution. If no system-wide time zone database can be found a bundled version of the database is used instead. If the time zone name becomes invalid during the lifetime of a CronJob or due to a change in host configuration, the controller will stop creating new new Jobs and will create a system event with the reason UnknownTimeZone. More information can be found in https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/#time-zones |
 
-### .spec.jobTemplate { #_specjobtemplate }
+### .spec.jobTemplate { #_spec_jobtemplate }
 
 Description
 :   JobTemplateSpec describes the data a Job should have when created from a template
@@ -62,7 +62,7 @@ Type
 | `metadata` | [`ObjectMeta`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-ObjectMeta) | Standard object’s metadata of the jobs created from this template. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata |
 | `spec`     | `object`                                                                      | JobSpec describes how the job execution will look like.                                                                                                                    |
 
-### .spec.jobTemplate.spec { #_specjobtemplatespec }
+### .spec.jobTemplate.spec { #_spec_jobtemplate_spec }
 
 Description
 :   JobSpec describes how the job execution will look like.
@@ -94,7 +94,7 @@ Required
 | `template`                | [`PodTemplateSpec`](../objects.md#io-k8s-api-core-v1-PodTemplateSpec)               | Describes the pod that will be created when executing a job. The only allowed template.spec.restartPolicy values are "Never" or "OnFailure". More info: https://kubernetes.io/docs/concepts/workloads/controllers/jobs-run-to-completion/                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `ttlSecondsAfterFinished` | `integer`                                                                           | ttlSecondsAfterFinished limits the lifetime of a Job that has finished execution (either Complete or Failed). If this field is set, ttlSecondsAfterFinished after the Job finishes, it is eligible to be automatically deleted. When the Job is being deleted, its lifecycle guarantees (e.g. finalizers) will be honored. If this field is unset, the Job won’t be automatically deleted. If this field is set to zero, the Job becomes eligible to be deleted immediately after it finishes.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-### .spec.jobTemplate.spec.podFailurePolicy { #_specjobtemplatespecpodfailurepolicy }
+### .spec.jobTemplate.spec.podFailurePolicy { #_spec_jobtemplate_spec_podfailurepolicy }
 
 Description
 :   PodFailurePolicy describes how failed pods influence the backoffLimit.
@@ -112,7 +112,7 @@ Required
 | `rules`   | `array`  | A list of pod failure policy rules. The rules are evaluated in order. Once a rule matches a Pod failure, the remaining of the rules are ignored. When no rule matches the Pod failure, the default handling applies - the counter of pod failures is incremented and it is checked against the backoffLimit. At most 20 elements are allowed. |
 | `rules[]` | `object` | PodFailurePolicyRule describes how a pod failure is handled when the requirements are met. One of onExitCodes and onPodConditions, but not both, can be used in each rule.                                                                                                                                                                    |
 
-### .spec.jobTemplate.spec.podFailurePolicy.rules { #_specjobtemplatespecpodfailurepolicyrules }
+### .spec.jobTemplate.spec.podFailurePolicy.rules { #_spec_jobtemplate_spec_podfailurepolicy_rules }
 
 Description
 :   A list of pod failure policy rules. The rules are evaluated in order. Once a rule matches a Pod failure, the remaining of the rules are ignored. When no rule matches the Pod failure, the default handling applies - the counter of pod failures is incremented and it is checked against the backoffLimit. At most 20 elements are allowed.
@@ -122,7 +122,7 @@ Type
     `array`
     ```
 
-### .spec.jobTemplate.spec.podFailurePolicy.rules\[\] { #_specjobtemplatespecpodfailurepolicyrules }
+### .spec.jobTemplate.spec.podFailurePolicy.rules\[\] { #_spec_jobtemplate_spec_podfailurepolicy_rules_2 }
 
 Description
 :   PodFailurePolicyRule describes how a pod failure is handled when the requirements are met. One of onExitCodes and onPodConditions, but not both, can be used in each rule.
@@ -142,7 +142,7 @@ Required
 | `onPodConditions`   | `array`  | Represents the requirement on the pod conditions. The requirement is represented as a list of pod condition patterns. The requirement is satisfied if at least one pattern matches an actual pod condition. At most 20 elements are allowed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `onPodConditions[]` | `object` | PodFailurePolicyOnPodConditionsPattern describes a pattern for matching an actual pod condition type.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.jobTemplate.spec.podFailurePolicy.rules\[\].onExitCodes { #_specjobtemplatespecpodfailurepolicyrulesonexitcodes }
+### .spec.jobTemplate.spec.podFailurePolicy.rules\[\].onExitCodes { #_spec_jobtemplate_spec_podfailurepolicy_rules_onexitcodes }
 
 Description
 :   PodFailurePolicyOnExitCodesRequirement describes the requirement for handling a failed pod based on its container exit codes. In particular, it lookups the .state.terminated.exitCode for each app container and init container status, represented by the .status.containerStatuses and .status.initContainerStatuses fields in the Pod status, respectively. Containers completed with success (exit code 0) are excluded from the requirement check.
@@ -162,7 +162,7 @@ Required
 | `operator`      | `string`          | Represents the relationship between the container exit code(s) and the specified values. Containers completed with success (exit code 0) are excluded from the requirement check. Possible values are:<br>- In: the requirement is satisfied if at least one container exit code   (might be multiple if there are multiple containers not restricted   by the 'containerName' field) is in the set of specified values. - NotIn: the requirement is satisfied if at least one container exit code   (might be multiple if there are multiple containers not restricted   by the 'containerName' field) is not in the set of specified values. Additional values are considered to be added in the future. Clients should react to an unknown operator by assuming the requirement is not satisfied.<br>Possible enum values:  - `"In"`  - `"NotIn"` |
 | `values`        | `array (integer)` | Specifies the set of values. Each returned container exit code (might be multiple in case of multiple containers) is checked against this set of values with respect to the operator. The list of values must be ordered and must not contain duplicates. Value '0' cannot be used for the In operator. At least one element is required. At most 255 elements are allowed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.jobTemplate.spec.podFailurePolicy.rules\[\].onPodConditions { #_specjobtemplatespecpodfailurepolicyrulesonpodconditions }
+### .spec.jobTemplate.spec.podFailurePolicy.rules\[\].onPodConditions { #_spec_jobtemplate_spec_podfailurepolicy_rules_onpodconditions }
 
 Description
 :   Represents the requirement on the pod conditions. The requirement is represented as a list of pod condition patterns. The requirement is satisfied if at least one pattern matches an actual pod condition. At most 20 elements are allowed.
@@ -172,7 +172,7 @@ Type
     `array`
     ```
 
-### .spec.jobTemplate.spec.podFailurePolicy.rules\[\].onPodConditions\[\] { #_specjobtemplatespecpodfailurepolicyrulesonpodconditions }
+### .spec.jobTemplate.spec.podFailurePolicy.rules\[\].onPodConditions\[\] { #_spec_jobtemplate_spec_podfailurepolicy_rules_onpodconditions_2 }
 
 Description
 :   PodFailurePolicyOnPodConditionsPattern describes a pattern for matching an actual pod condition type.
@@ -190,7 +190,7 @@ Required
 | `status` | `string` | Specifies the required Pod condition status. To match a pod condition it is required that the specified status equals the pod condition status. Defaults to True. |
 | `type`   | `string` | Specifies the required Pod condition type. To match a pod condition it is required that specified type equals the pod condition type.                             |
 
-### .spec.jobTemplate.spec.successPolicy { #_specjobtemplatespecsuccesspolicy }
+### .spec.jobTemplate.spec.successPolicy { #_spec_jobtemplate_spec_successpolicy }
 
 Description
 :   SuccessPolicy describes when a Job can be declared as succeeded based on the success of some indexes.
@@ -208,7 +208,7 @@ Required
 | `rules`   | `array`  | rules represents the list of alternative rules for the declaring the Jobs as successful before `.status.succeeded >= .spec.completions`. Once any of the rules are met, the "SuccessCriteriaMet" condition is added, and the lingering pods are removed. The terminal state for such a Job has the "Complete" condition. Additionally, these rules are evaluated in order; Once the Job meets one of the rules, other rules are ignored. At most 20 elements are allowed. |
 | `rules[]` | `object` | SuccessPolicyRule describes rule for declaring a Job as succeeded. Each rule must have at least one of the "succeededIndexes" or "succeededCount" specified.                                                                                                                                                                                                                                                                                                              |
 
-### .spec.jobTemplate.spec.successPolicy.rules { #_specjobtemplatespecsuccesspolicyrules }
+### .spec.jobTemplate.spec.successPolicy.rules { #_spec_jobtemplate_spec_successpolicy_rules }
 
 Description
 :   rules represents the list of alternative rules for the declaring the Jobs as successful before `.status.succeeded >= .spec.completions`. Once any of the rules are met, the "SuccessCriteriaMet" condition is added, and the lingering pods are removed. The terminal state for such a Job has the "Complete" condition. Additionally, these rules are evaluated in order; Once the Job meets one of the rules, other rules are ignored. At most 20 elements are allowed.
@@ -218,7 +218,7 @@ Type
     `array`
     ```
 
-### .spec.jobTemplate.spec.successPolicy.rules\[\] { #_specjobtemplatespecsuccesspolicyrules }
+### .spec.jobTemplate.spec.successPolicy.rules\[\] { #_spec_jobtemplate_spec_successpolicy_rules_2 }
 
 Description
 :   SuccessPolicyRule describes rule for declaring a Job as succeeded. Each rule must have at least one of the "succeededIndexes" or "succeededCount" specified.
@@ -326,7 +326,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/batch/v1/namespaces/{namespace}/cronjobs { #_apisbatchv1namespaces_namespace_cronjobs }
+### /apis/batch/v1/namespaces/{namespace}/cronjobs { #_apisbatchv1namespacesnamespacecronjobs }
 
 HTTP method
 :   ```
@@ -400,7 +400,7 @@ Description
 | 202 - Accepted     | [`CronJob`](cronjob-batch-v1.md#cronjob-batch-v1) schema |
 | 401 - Unauthorized | Empty                                                    |
 
-### /apis/batch/v1/watch/namespaces/{namespace}/cronjobs { #_apisbatchv1watchnamespaces_namespace_cronjobs }
+### /apis/batch/v1/watch/namespaces/{namespace}/cronjobs { #_apisbatchv1watchnamespacesnamespacecronjobs }
 
 HTTP method
 :   ```
@@ -419,7 +419,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/batch/v1/namespaces/{namespace}/cronjobs/{name} { #_apisbatchv1namespaces_namespace_cronjobs_name }
+### /apis/batch/v1/namespaces/{namespace}/cronjobs/{name} { #_apisbatchv1namespacesnamespacecronjobsname }
 
 **Global path parameters**
 
@@ -524,7 +524,7 @@ Description
 | 201 - Created      | [`CronJob`](cronjob-batch-v1.md#cronjob-batch-v1) schema |
 | 401 - Unauthorized | Empty                                                    |
 
-### /apis/batch/v1/watch/namespaces/{namespace}/cronjobs/{name} { #_apisbatchv1watchnamespaces_namespace_cronjobs_name }
+### /apis/batch/v1/watch/namespaces/{namespace}/cronjobs/{name} { #_apisbatchv1watchnamespacesnamespacecronjobsname }
 
 **Global path parameters**
 
@@ -549,7 +549,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/batch/v1/namespaces/{namespace}/cronjobs/{name}/status { #_apisbatchv1namespaces_namespace_cronjobs_name_status }
+### /apis/batch/v1/namespaces/{namespace}/cronjobs/{name}/status { #_apisbatchv1namespacesnamespacecronjobsnamestatus }
 
 **Global path parameters**
 

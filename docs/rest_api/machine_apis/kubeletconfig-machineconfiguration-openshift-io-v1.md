@@ -45,7 +45,7 @@ Type
 | `machineConfigPoolSelector` | `object`  | machineConfigPoolSelector selects which pools the KubeletConfig should apply to. When omitted or set to an empty selector {}, no pools are selected, which is equivalent to not matching any MachineConfigPool.                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `tlsSecurityProfile`        | `object`  | tlsSecurityProfile configures TLS settings for the kubelet. When omitted, the TLS configuration defaults to the value from apiservers.config.openshift.io/cluster. When specified, the type field can be set to either "Old", "Intermediate", "Modern", "Custom" or omitted for backward compatibility.                                                                                                                                                                                                                                                                                                                  |
 
-### .spec.machineConfigPoolSelector { #_specmachineconfigpoolselector }
+### .spec.machineConfigPoolSelector { #_spec_machineconfigpoolselector }
 
 Description
 :   machineConfigPoolSelector selects which pools the KubeletConfig should apply to. When omitted or set to an empty selector {}, no pools are selected, which is equivalent to not matching any MachineConfigPool.
@@ -61,7 +61,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.machineConfigPoolSelector.matchExpressions { #_specmachineconfigpoolselectormatchexpressions }
+### .spec.machineConfigPoolSelector.matchExpressions { #_spec_machineconfigpoolselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -71,7 +71,7 @@ Type
     `array`
     ```
 
-### .spec.machineConfigPoolSelector.matchExpressions\[\] { #_specmachineconfigpoolselectormatchexpressions }
+### .spec.machineConfigPoolSelector.matchExpressions\[\] { #_spec_machineconfigpoolselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -91,7 +91,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.tlsSecurityProfile { #_spectlssecurityprofile }
+### .spec.tlsSecurityProfile { #_spec_tlssecurityprofile }
 
 Description
 :   tlsSecurityProfile configures TLS settings for the kubelet. When omitted, the TLS configuration defaults to the value from apiservers.config.openshift.io/cluster. When specified, the type field can be set to either "Old", "Intermediate", "Modern", "Custom" or omitted for backward compatibility.
@@ -125,7 +125,7 @@ Type
 | `conditions[]`       | `object`  | KubeletConfigCondition defines the state of the KubeletConfig             |
 | `observedGeneration` | `integer` | observedGeneration represents the generation observed by the controller.  |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions represents the latest available observations of current state.
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   KubeletConfigCondition defines the state of the KubeletConfig
@@ -176,7 +176,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified KubeletConfig
     - `PUT`: replace status of the specified KubeletConfig
 
-### /apis/machineconfiguration.openshift.io/v1/kubeletconfigs { #_apismachineconfigurationopenshiftiov1kubeletconfigs }
+### /apis/machineconfiguration.openshift.io/v1/kubeletconfigs { #_apismachineconfiguration_openshift_iov1kubeletconfigs }
 
 HTTP method
 :   ```
@@ -244,7 +244,7 @@ Description
 | 202 - Accepted     | [`KubeletConfig`](kubeletconfig-machineconfiguration-openshift-io-v1.md#kubeletconfig-machineconfiguration-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                              |
 
-### /apis/machineconfiguration.openshift.io/v1/kubeletconfigs/{name} { #_apismachineconfigurationopenshiftiov1kubeletconfigs_name }
+### /apis/machineconfiguration.openshift.io/v1/kubeletconfigs/{name} { #_apismachineconfiguration_openshift_iov1kubeletconfigsname }
 
 **Global path parameters**
 
@@ -348,7 +348,7 @@ Description
 | 201 - Created      | [`KubeletConfig`](kubeletconfig-machineconfiguration-openshift-io-v1.md#kubeletconfig-machineconfiguration-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                              |
 
-### /apis/machineconfiguration.openshift.io/v1/kubeletconfigs/{name}/status { #_apismachineconfigurationopenshiftiov1kubeletconfigs_name_status }
+### /apis/machineconfiguration.openshift.io/v1/kubeletconfigs/{name}/status { #_apismachineconfiguration_openshift_iov1kubeletconfigsnamestatus }
 
 **Global path parameters**
 

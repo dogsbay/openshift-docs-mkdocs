@@ -35,7 +35,7 @@ Type
 | ---------- | -------- | ------------------------------------------------------------------------------------------ |
 | `userInfo` | `object` | UserInfo holds the information about the user needed to implement the user.Info interface. |
 
-### .status.userInfo { #_statususerinfo }
+### .status.userInfo { #_status_userinfo }
 
 Description
 :   UserInfo holds the information about the user needed to implement the user.Info interface.
@@ -53,7 +53,7 @@ Type
 | `uid`      | `string`         | A unique value that identifies this user across time. If this user is deleted and another user by the same name is added, they will have different UIDs. |
 | `username` | `string`         | The name that uniquely identifies this user among all active users.                                                                                      |
 
-### .status.userInfo.extra { #_statususerinfoextra }
+### .status.userInfo.extra { #_status_userinfo_extra }
 
 Description
 :   Any additional information provided by the authenticator.
@@ -71,7 +71,7 @@ The following API endpoints are available:
 
     - `POST`: create a SelfSubjectReview
 
-### /apis/authentication.k8s.io/v1/selfsubjectreviews { #_apisauthenticationk8siov1selfsubjectreviews }
+### /apis/authentication.k8s.io/v1/selfsubjectreviews { #_apisauthentication_k8s_iov1selfsubjectreviews }
 
 **Global query parameters**
 

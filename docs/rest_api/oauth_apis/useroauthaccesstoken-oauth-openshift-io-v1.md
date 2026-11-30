@@ -50,7 +50,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind UserOAuthAccessToken. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/oauth.openshift.io/v1/useroauthaccesstokens { #_apisoauthopenshiftiov1useroauthaccesstokens }
+### /apis/oauth.openshift.io/v1/useroauthaccesstokens { #_apisoauth_openshift_iov1useroauthaccesstokens }
 
 HTTP method
 :   ```
@@ -69,7 +69,7 @@ Description
 | 200 - OK           | [`UserOAuthAccessTokenList`](../objects.md#com-github-openshift-api-oauth-v1-UserOAuthAccessTokenList) schema |
 | 401 - Unauthorized | Empty                                                                                                         |
 
-### /apis/oauth.openshift.io/v1/watch/useroauthaccesstokens { #_apisoauthopenshiftiov1watchuseroauthaccesstokens }
+### /apis/oauth.openshift.io/v1/watch/useroauthaccesstokens { #_apisoauth_openshift_iov1watchuseroauthaccesstokens }
 
 HTTP method
 :   ```
@@ -88,7 +88,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/oauth.openshift.io/v1/useroauthaccesstokens/{name} { #_apisoauthopenshiftiov1useroauthaccesstokens_name }
+### /apis/oauth.openshift.io/v1/useroauthaccesstokens/{name} { #_apisoauth_openshift_iov1useroauthaccesstokensname }
 
 **Global path parameters**
 
@@ -137,7 +137,7 @@ Description
 | 200 - OK           | [`UserOAuthAccessToken`](useroauthaccesstoken-oauth-openshift-io-v1.md#useroauthaccesstoken-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                     |
 
-### /apis/oauth.openshift.io/v1/watch/useroauthaccesstokens/{name} { #_apisoauthopenshiftiov1watchuseroauthaccesstokens_name }
+### /apis/oauth.openshift.io/v1/watch/useroauthaccesstokens/{name} { #_apisoauth_openshift_iov1watchuseroauthaccesstokensname }
 
 **Global path parameters**
 

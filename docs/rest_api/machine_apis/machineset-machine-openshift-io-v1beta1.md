@@ -40,7 +40,7 @@ Type
 | `selector`        | `object`  | selector is a label query over machines that should match the replica count. Label keys and values that must match in order to be controlled by this MachineSet. It must match the machine template’s labels. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/#label-selectors |
 | `template`        | `object`  | template is the object that describes the machine that will be created if insufficient replicas are detected.                                                                                                                                                                                                      |
 
-### .spec.selector { #_specselector }
+### .spec.selector { #_spec_selector }
 
 Description
 :   selector is a label query over machines that should match the replica count. Label keys and values that must match in order to be controlled by this MachineSet. It must match the machine template’s labels. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/#label-selectors
@@ -56,7 +56,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.selector.matchExpressions { #_specselectormatchexpressions }
+### .spec.selector.matchExpressions { #_spec_selector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -66,7 +66,7 @@ Type
     `array`
     ```
 
-### .spec.selector.matchExpressions\[\] { #_specselectormatchexpressions }
+### .spec.selector.matchExpressions\[\] { #_spec_selector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -86,7 +86,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.template { #_spectemplate }
+### .spec.template { #_spec_template }
 
 Description
 :   template is the object that describes the machine that will be created if insufficient replicas are detected.
@@ -101,7 +101,7 @@ Type
 | `metadata` | `object` | Standard object’s metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata                                  |
 | `spec`     | `object` | Specification of the desired behavior of the machine. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status |
 
-### .spec.template.metadata { #_spectemplatemetadata }
+### .spec.template.metadata { #_spec_template_metadata }
 
 Description
 :   Standard object’s metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata
@@ -121,7 +121,7 @@ Type
 | `ownerReferences`   | `array`           | List of objects depended by this object. If ALL objects in the list have been deleted, this object will be garbage collected. If this object is managed by a controller, then an entry in this list will point to this controller, with the controller field set to true. There cannot be more than one managing controller.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | `ownerReferences[]` | `object`          | OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.template.metadata.ownerReferences { #_spectemplatemetadataownerreferences }
+### .spec.template.metadata.ownerReferences { #_spec_template_metadata_ownerreferences }
 
 Description
 :   List of objects depended by this object. If ALL objects in the list have been deleted, this object will be garbage collected. If this object is managed by a controller, then an entry in this list will point to this controller, with the controller field set to true. There cannot be more than one managing controller.
@@ -131,7 +131,7 @@ Type
     `array`
     ```
 
-### .spec.template.metadata.ownerReferences\[\] { #_spectemplatemetadataownerreferences }
+### .spec.template.metadata.ownerReferences\[\] { #_spec_template_metadata_ownerreferences_2 }
 
 Description
 :   OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.
@@ -156,7 +156,7 @@ Required
 | `name`               | `string`  | Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#names                                                                                                                                                                                                                                                                                                                                                                                      |
 | `uid`                | `string`  | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#uids                                                                                                                                                                                                                                                                                                                                                                                        |
 
-### .spec.template.spec { #_spectemplatespec }
+### .spec.template.spec { #_spec_template_spec }
 
 Description
 :   Specification of the desired behavior of the machine. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
@@ -175,7 +175,7 @@ Type
 | `taints`         | `array`  | The list of the taints to be applied to the corresponding Node in additive manner. This list will not overwrite any other taints added to the Node on an ongoing basis by other entities. These taints should be actively reconciled e.g. if you ask the machine controller to apply a taint and then manually remove the taint the machine controller will put it back) but not have the machine controller remove any taints                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `taints[]`       | `object` | The node this Taint is attached to has the "effect" on any pod that does not tolerate the Taint.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-### .spec.template.spec.lifecycleHooks { #_spectemplatespeclifecyclehooks }
+### .spec.template.spec.lifecycleHooks { #_spec_template_spec_lifecyclehooks }
 
 Description
 :   lifecycleHooks allow users to pause operations on the machine at certain predefined points within the machine lifecycle.
@@ -192,7 +192,7 @@ Type
 | `preTerminate`   | `array`  | preTerminate hooks prevent the machine from being terminated. PreTerminate hooks be actioned after the Machine has been drained. |
 | `preTerminate[]` | `object` | LifecycleHook represents a single instance of a lifecycle hook                                                                   |
 
-### .spec.template.spec.lifecycleHooks.preDrain { #_spectemplatespeclifecyclehookspredrain }
+### .spec.template.spec.lifecycleHooks.preDrain { #_spec_template_spec_lifecyclehooks_predrain }
 
 Description
 :   preDrain hooks prevent the machine from being drained. This also blocks further lifecycle events, such as termination.
@@ -202,7 +202,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.lifecycleHooks.preDrain\[\] { #_spectemplatespeclifecyclehookspredrain }
+### .spec.template.spec.lifecycleHooks.preDrain\[\] { #_spec_template_spec_lifecyclehooks_predrain_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -221,7 +221,7 @@ Required
 | `name`   | `string` | name defines a unique name for the lifcycle hook. The name should be unique and descriptive, ideally 1-3 words, in CamelCase or it may be namespaced, eg. foo.example.com/CamelCase. Names must be unique and should only be managed by a single entity.                  |
 | `owner`  | `string` | owner defines the owner of the lifecycle hook. This should be descriptive enough so that users can identify who/what is responsible for blocking the lifecycle. This could be the name of a controller (e.g. clusteroperator/etcd) or an administrator managing the hook. |
 
-### .spec.template.spec.lifecycleHooks.preTerminate { #_spectemplatespeclifecyclehookspreterminate }
+### .spec.template.spec.lifecycleHooks.preTerminate { #_spec_template_spec_lifecyclehooks_preterminate }
 
 Description
 :   preTerminate hooks prevent the machine from being terminated. PreTerminate hooks be actioned after the Machine has been drained.
@@ -231,7 +231,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.lifecycleHooks.preTerminate\[\] { #_spectemplatespeclifecyclehookspreterminate }
+### .spec.template.spec.lifecycleHooks.preTerminate\[\] { #_spec_template_spec_lifecyclehooks_preterminate_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -250,7 +250,7 @@ Required
 | `name`   | `string` | name defines a unique name for the lifcycle hook. The name should be unique and descriptive, ideally 1-3 words, in CamelCase or it may be namespaced, eg. foo.example.com/CamelCase. Names must be unique and should only be managed by a single entity.                  |
 | `owner`  | `string` | owner defines the owner of the lifecycle hook. This should be descriptive enough so that users can identify who/what is responsible for blocking the lifecycle. This could be the name of a controller (e.g. clusteroperator/etcd) or an administrator managing the hook. |
 
-### .spec.template.spec.metadata { #_spectemplatespecmetadata }
+### .spec.template.spec.metadata { #_spec_template_spec_metadata }
 
 Description
 :   ObjectMeta will autopopulate the Node created. Use this to indicate what labels, annotations, name prefix, etc., should be used when creating the Node.
@@ -270,7 +270,7 @@ Type
 | `ownerReferences`   | `array`           | List of objects depended by this object. If ALL objects in the list have been deleted, this object will be garbage collected. If this object is managed by a controller, then an entry in this list will point to this controller, with the controller field set to true. There cannot be more than one managing controller.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | `ownerReferences[]` | `object`          | OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.template.spec.metadata.ownerReferences { #_spectemplatespecmetadataownerreferences }
+### .spec.template.spec.metadata.ownerReferences { #_spec_template_spec_metadata_ownerreferences }
 
 Description
 :   List of objects depended by this object. If ALL objects in the list have been deleted, this object will be garbage collected. If this object is managed by a controller, then an entry in this list will point to this controller, with the controller field set to true. There cannot be more than one managing controller.
@@ -280,7 +280,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.metadata.ownerReferences\[\] { #_spectemplatespecmetadataownerreferences }
+### .spec.template.spec.metadata.ownerReferences\[\] { #_spec_template_spec_metadata_ownerreferences_2 }
 
 Description
 :   OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.
@@ -305,7 +305,7 @@ Required
 | `name`               | `string`  | Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#names                                                                                                                                                                                                                                                                                                                                                                                      |
 | `uid`                | `string`  | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#uids                                                                                                                                                                                                                                                                                                                                                                                        |
 
-### .spec.template.spec.providerSpec { #_spectemplatespecproviderspec }
+### .spec.template.spec.providerSpec { #_spec_template_spec_providerspec }
 
 Description
 :   providerSpec details Provider-specific configuration to use during node creation.
@@ -319,7 +319,7 @@ Type
 | -------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `value`  | \`\` | value is an inlined, serialized representation of the resource configuration. It is recommended that providers maintain their own versioned API types that should be serialized/deserialized from this field, akin to component config. |
 
-### .spec.template.spec.taints { #_spectemplatespectaints }
+### .spec.template.spec.taints { #_spec_template_spec_taints }
 
 Description
 :   The list of the taints to be applied to the corresponding Node in additive manner. This list will not overwrite any other taints added to the Node on an ongoing basis by other entities. These taints should be actively reconciled e.g. if you ask the machine controller to apply a taint and then manually remove the taint the machine controller will put it back) but not have the machine controller remove any taints
@@ -329,7 +329,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.taints\[\] { #_spectemplatespectaints }
+### .spec.template.spec.taints\[\] { #_spec_template_spec_taints_2 }
 
 Description
 :   The node this Taint is attached to has the "effect" on any pod that does not tolerate the Taint.
@@ -373,7 +373,7 @@ Type
 | `readyReplicas`        | `integer` | The number of ready replicas for this MachineSet. A machine is considered ready when the node has been created and is "Ready".                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | `replicas`             | `integer` | replicas is the most recently observed number of replicas.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions defines the current state of the MachineSet
@@ -383,7 +383,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition defines an observation of a Machine API resource operational state.
@@ -440,7 +440,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified MachineSet
     - `PUT`: replace status of the specified MachineSet
 
-### /apis/machine.openshift.io/v1beta1/machinesets { #_apismachineopenshiftiov1beta1machinesets }
+### /apis/machine.openshift.io/v1beta1/machinesets { #_apismachine_openshift_iov1beta1machinesets }
 
 HTTP method
 :   ```
@@ -459,7 +459,7 @@ Description
 | 200 - OK           | [`MachineSetList`](../objects.md#io-openshift-machine-v1beta1-MachineSetList) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets { #_apismachineopenshiftiov1beta1namespaces_namespace_machinesets }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets { #_apismachine_openshift_iov1beta1namespacesnamespacemachinesets }
 
 HTTP method
 :   ```
@@ -527,7 +527,7 @@ Description
 | 202 - Accepted     | [`MachineSet`](machineset-machine-openshift-io-v1beta1.md#machineset-machine-openshift-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                     |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets/{name} { #_apismachineopenshiftiov1beta1namespaces_namespace_machinesets_name }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets/{name} { #_apismachine_openshift_iov1beta1namespacesnamespacemachinesetsname }
 
 **Global path parameters**
 
@@ -631,7 +631,7 @@ Description
 | 201 - Created      | [`MachineSet`](machineset-machine-openshift-io-v1beta1.md#machineset-machine-openshift-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                     |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets/{name}/scale { #_apismachineopenshiftiov1beta1namespaces_namespace_machinesets_name_scale }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets/{name}/scale { #_apismachine_openshift_iov1beta1namespacesnamespacemachinesetsnamescale }
 
 **Global path parameters**
 
@@ -711,7 +711,7 @@ Description
 | 201 - Created      | [`Scale`](../autoscale_apis/scale-autoscaling-v1.md#scale-autoscaling-v1) schema |
 | 401 - Unauthorized | Empty                                                                            |
 
-### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets/{name}/status { #_apismachineopenshiftiov1beta1namespaces_namespace_machinesets_name_status }
+### /apis/machine.openshift.io/v1beta1/namespaces/{namespace}/machinesets/{name}/status { #_apismachine_openshift_iov1beta1namespacesnamespacemachinesetsnamestatus }
 
 **Global path parameters**
 

@@ -233,7 +233,7 @@ This features supports the following storage types:
 
     For information about installing GCP PD with user-managed encryption, see "Additional Google Cloud configuration parameters".
 
-- IBM Cloud(R) Virtual Private Cloud (VPC) Block storage
+- IBM Cloud® Virtual Private Cloud (VPC) Block storage
 
     For information about installing with IBM Cloud with user-managed encryption, see "User-managed encryption for IBM Cloud" and "Installing on IBM Cloud".
 

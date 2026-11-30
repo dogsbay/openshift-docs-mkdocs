@@ -69,7 +69,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ConsoleExternalLogLink
     - `PUT`: replace status of the specified ConsoleExternalLogLink
 
-### /apis/console.openshift.io/v1/consoleexternalloglinks { #_apisconsoleopenshiftiov1consoleexternalloglinks }
+### /apis/console.openshift.io/v1/consoleexternalloglinks { #_apisconsole_openshift_iov1consoleexternalloglinks }
 
 HTTP method
 :   ```
@@ -137,7 +137,7 @@ Description
 | 202 - Accepted     | [`ConsoleExternalLogLink`](consoleexternalloglink-console-openshift-io-v1.md#consoleexternalloglink-console-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                               |
 
-### /apis/console.openshift.io/v1/consoleexternalloglinks/{name} { #_apisconsoleopenshiftiov1consoleexternalloglinks_name }
+### /apis/console.openshift.io/v1/consoleexternalloglinks/{name} { #_apisconsole_openshift_iov1consoleexternalloglinksname }
 
 **Global path parameters**
 
@@ -241,7 +241,7 @@ Description
 | 201 - Created      | [`ConsoleExternalLogLink`](consoleexternalloglink-console-openshift-io-v1.md#consoleexternalloglink-console-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                               |
 
-### /apis/console.openshift.io/v1/consoleexternalloglinks/{name}/status { #_apisconsoleopenshiftiov1consoleexternalloglinks_name_status }
+### /apis/console.openshift.io/v1/consoleexternalloglinks/{name}/status { #_apisconsole_openshift_iov1consoleexternalloglinksnamestatus }
 
 **Global path parameters**
 

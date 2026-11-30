@@ -45,7 +45,7 @@ Required
 | `secretRef`           | `object`         | SecretRef points to the secret where the credentials should be stored once generated.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `serviceAccountNames` | `array (string)` | ServiceAccountNames contains a list of ServiceAccounts that will use permissions associated with this CredentialsRequest. This is not used by CCO, but the information is needed for being able to properly set up access control in the cloud provider when the ServiceAccounts are used as part of the cloud credentials flow.                                                                                                                                                                                                                                                                                                                                  |
 
-### .spec.secretRef { #_specsecretref }
+### .spec.secretRef { #_spec_secretref }
 
 Description
 :   SecretRef points to the secret where the credentials should be stored once generated.
@@ -90,7 +90,7 @@ Required
 | `providerStatus`                          | \`\`      | ProviderStatus contains cloud provider specific status.                                                                                                                                                                                           |
 | `provisioned`                             | `boolean` | Provisioned is true once the credentials have been initially provisioned.                                                                                                                                                                         |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   Conditions includes detailed status for the CredentialsRequest
@@ -100,7 +100,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   CredentialsRequestCondition contains details for any of the conditions on a CredentialsRequest object
@@ -150,7 +150,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified CredentialsRequest
     - `PUT`: replace status of the specified CredentialsRequest
 
-### /apis/cloudcredential.openshift.io/v1/credentialsrequests { #_apiscloudcredentialopenshiftiov1credentialsrequests }
+### /apis/cloudcredential.openshift.io/v1/credentialsrequests { #_apiscloudcredential_openshift_iov1credentialsrequests }
 
 HTTP method
 :   ```
@@ -169,7 +169,7 @@ Description
 | 200 - OK           | [`CredentialsRequestList`](../objects.md#io-openshift-cloudcredential-v1-CredentialsRequestList) schema |
 | 401 - Unauthorized | Empty                                                                                                   |
 
-### /apis/cloudcredential.openshift.io/v1/namespaces/{namespace}/credentialsrequests { #_apiscloudcredentialopenshiftiov1namespaces_namespace_credentialsrequests }
+### /apis/cloudcredential.openshift.io/v1/namespaces/{namespace}/credentialsrequests { #_apiscloudcredential_openshift_iov1namespacesnamespacecredentialsrequests }
 
 HTTP method
 :   ```
@@ -237,7 +237,7 @@ Description
 | 202 - Accepted     | [`CredentialsRequest`](credentialsrequest-cloudcredential-openshift-io-v1.md#credentialsrequest-cloudcredential-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                   |
 
-### /apis/cloudcredential.openshift.io/v1/namespaces/{namespace}/credentialsrequests/{name} { #_apiscloudcredentialopenshiftiov1namespaces_namespace_credentialsrequests_name }
+### /apis/cloudcredential.openshift.io/v1/namespaces/{namespace}/credentialsrequests/{name} { #_apiscloudcredential_openshift_iov1namespacesnamespacecredentialsrequestsname }
 
 **Global path parameters**
 
@@ -341,7 +341,7 @@ Description
 | 201 - Created      | [`CredentialsRequest`](credentialsrequest-cloudcredential-openshift-io-v1.md#credentialsrequest-cloudcredential-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                   |
 
-### /apis/cloudcredential.openshift.io/v1/namespaces/{namespace}/credentialsrequests/{name}/status { #_apiscloudcredentialopenshiftiov1namespaces_namespace_credentialsrequests_name_status }
+### /apis/cloudcredential.openshift.io/v1/namespaces/{namespace}/credentialsrequests/{name}/status { #_apiscloudcredential_openshift_iov1namespacesnamespacecredentialsrequestsnamestatus }
 
 **Global path parameters**
 

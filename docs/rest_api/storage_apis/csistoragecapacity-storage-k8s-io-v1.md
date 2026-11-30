@@ -68,7 +68,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind CSIStorageCapacity. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/storage.k8s.io/v1/csistoragecapacities { #_apisstoragek8siov1csistoragecapacities }
+### /apis/storage.k8s.io/v1/csistoragecapacities { #_apisstorage_k8s_iov1csistoragecapacities }
 
 HTTP method
 :   ```
@@ -87,7 +87,7 @@ Description
 | 200 - OK           | [`CSIStorageCapacityList`](../objects.md#io-k8s-api-storage-v1-CSIStorageCapacityList) schema |
 | 401 - Unauthorized | Empty                                                                                         |
 
-### /apis/storage.k8s.io/v1/watch/csistoragecapacities { #_apisstoragek8siov1watchcsistoragecapacities }
+### /apis/storage.k8s.io/v1/watch/csistoragecapacities { #_apisstorage_k8s_iov1watchcsistoragecapacities }
 
 HTTP method
 :   ```
@@ -106,7 +106,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/storage.k8s.io/v1/namespaces/{namespace}/csistoragecapacities { #_apisstoragek8siov1namespaces_namespace_csistoragecapacities }
+### /apis/storage.k8s.io/v1/namespaces/{namespace}/csistoragecapacities { #_apisstorage_k8s_iov1namespacesnamespacecsistoragecapacities }
 
 HTTP method
 :   ```
@@ -180,7 +180,7 @@ Description
 | 202 - Accepted     | [`CSIStorageCapacity`](csistoragecapacity-storage-k8s-io-v1.md#csistoragecapacity-storage-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                       |
 
-### /apis/storage.k8s.io/v1/watch/namespaces/{namespace}/csistoragecapacities { #_apisstoragek8siov1watchnamespaces_namespace_csistoragecapacities }
+### /apis/storage.k8s.io/v1/watch/namespaces/{namespace}/csistoragecapacities { #_apisstorage_k8s_iov1watchnamespacesnamespacecsistoragecapacities }
 
 HTTP method
 :   ```
@@ -199,7 +199,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/storage.k8s.io/v1/namespaces/{namespace}/csistoragecapacities/{name} { #_apisstoragek8siov1namespaces_namespace_csistoragecapacities_name }
+### /apis/storage.k8s.io/v1/namespaces/{namespace}/csistoragecapacities/{name} { #_apisstorage_k8s_iov1namespacesnamespacecsistoragecapacitiesname }
 
 **Global path parameters**
 
@@ -304,7 +304,7 @@ Description
 | 201 - Created      | [`CSIStorageCapacity`](csistoragecapacity-storage-k8s-io-v1.md#csistoragecapacity-storage-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                       |
 
-### /apis/storage.k8s.io/v1/watch/namespaces/{namespace}/csistoragecapacities/{name} { #_apisstoragek8siov1watchnamespaces_namespace_csistoragecapacities_name }
+### /apis/storage.k8s.io/v1/watch/namespaces/{namespace}/csistoragecapacities/{name} { #_apisstorage_k8s_iov1watchnamespacesnamespacecsistoragecapacitiesname }
 
 **Global path parameters**
 

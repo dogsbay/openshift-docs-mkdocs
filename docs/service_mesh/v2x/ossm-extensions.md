@@ -8,7 +8,7 @@ You can use WebAssembly extensions to add new features directly into the Red Ha
 
 !!! note
 
-    WebAssembly extensions are not supported on IBM Z(R) and IBM Power(R).
+    WebAssembly extensions are not supported on IBM Z® and IBM Power®.
 
 ## WebAssembly modules overview { #ossm-extensions-overview_ossm-extensions }
 

@@ -40,7 +40,7 @@ Required
 | `continueToken` | `string` | The token used in the list options to get the next chunk of objects to migrate. When the .status.conditions indicates the migration is "Running", users can use this token to check the progress of the migration. |
 | `resource`      | `object` | The resource that is being migrated. The migrator sends requests to the endpoint serving the resource. Immutable.                                                                                                  |
 
-### .spec.resource { #_specresource }
+### .spec.resource { #_spec_resource }
 
 Description
 :   The resource that is being migrated. The migrator sends requests to the endpoint serving the resource. Immutable.
@@ -71,7 +71,7 @@ Type
 | `conditions`   | `array`  | The latest available observations of the migration’s current state. |
 | `conditions[]` | `object` | Describes the state of a migration at a certain point.              |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   The latest available observations of the migration’s current state.
@@ -81,7 +81,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Describes the state of a migration at a certain point.
@@ -126,7 +126,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified StorageVersionMigration
     - `PUT`: replace status of the specified StorageVersionMigration
 
-### /apis/migration.k8s.io/v1alpha1/storageversionmigrations { #_apismigrationk8siov1alpha1storageversionmigrations }
+### /apis/migration.k8s.io/v1alpha1/storageversionmigrations { #_apismigration_k8s_iov1alpha1storageversionmigrations }
 
 HTTP method
 :   ```
@@ -194,7 +194,7 @@ Description
 | 202 - Accepted     | [`StorageVersionMigration`](storageversionmigration-migration-k8s-io-v1alpha1.md#storageversionmigration-migration-k8s-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                      |
 
-### /apis/migration.k8s.io/v1alpha1/storageversionmigrations/{name} { #_apismigrationk8siov1alpha1storageversionmigrations_name }
+### /apis/migration.k8s.io/v1alpha1/storageversionmigrations/{name} { #_apismigration_k8s_iov1alpha1storageversionmigrationsname }
 
 **Global path parameters**
 
@@ -298,7 +298,7 @@ Description
 | 201 - Created      | [`StorageVersionMigration`](storageversionmigration-migration-k8s-io-v1alpha1.md#storageversionmigration-migration-k8s-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                      |
 
-### /apis/migration.k8s.io/v1alpha1/storageversionmigrations/{name}/status { #_apismigrationk8siov1alpha1storageversionmigrations_name_status }
+### /apis/migration.k8s.io/v1alpha1/storageversionmigrations/{name}/status { #_apismigration_k8s_iov1alpha1storageversionmigrationsnamestatus }
 
 **Global path parameters**
 

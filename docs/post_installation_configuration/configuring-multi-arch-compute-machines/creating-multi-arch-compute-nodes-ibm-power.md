@@ -4,7 +4,7 @@ title: Creating a cluster with multi-architecture compute machines on IBM Power
 
 # Creating a cluster with multi-architecture compute machines on IBM Power { #creating-multi-arch-compute-nodes-ibm-power }
 
-To create a cluster with multi-architecture compute machines on IBM Power(R) (`ppc64le`), you must have an existing single-architecture (`x86_64`) cluster. You can then add `ppc64le` compute machines to your OpenShift Container Platform cluster.
+To create a cluster with multi-architecture compute machines on IBM Power® (`ppc64le`), you must have an existing single-architecture (`x86_64`) cluster. You can then add `ppc64le` compute machines to your OpenShift Container Platform cluster.
 
 !!! warning
 
@@ -15,7 +15,7 @@ The following procedures explain how to complete the following tasks:
 - Create a RHCOS compute machine by using an ISO image or network PXE booting.
 - Add `ppc64le` nodes to your cluster and deploy a cluster with multi-architecture compute machines.
 
-To create an IBM Power(R) (`ppc64le`) cluster with multi-architecture compute machines on `x86_64`, follow the instructions for "Installing a cluster on IBM Power(R)". You can then add `x86_64` compute machines as described in "Creating a cluster with multi-architecture compute machines on bare metal, IBM Power, or IBM Z".
+To create an IBM Power® (`ppc64le`) cluster with multi-architecture compute machines on `x86_64`, follow the instructions for "Installing a cluster on IBM Power®". You can then add `x86_64` compute machines as described in "Creating a cluster with multi-architecture compute machines on bare metal, IBM Power, or IBM Z".
 
 !!! note
 
@@ -24,7 +24,7 @@ To create an IBM Power(R) (`ppc64le`) cluster with multi-architecture compute ma
 **Additional resources**
 
 - [Migrating to a cluster with multi-architecture compute machines](../../updating/updating_a_cluster/migrating-to-multi-payload.md#migrating-to-multi-payload)
-- [Installing a cluster on IBM Power(R)](../../installing/installing_ibm_power/preparing-to-install-on-ibm-power.md#preparing-to-install-on-ibm-power)
+- [Installing a cluster on IBM Power®](../../installing/installing_ibm_power/preparing-to-install-on-ibm-power.md#preparing-to-install-on-ibm-power)
 - [Creating a cluster with multi-architecture compute machines on bare metal, IBM Power, or IBM Z](creating-multi-arch-compute-nodes-bare-metal.md#creating-multi-arch-compute-nodes-bare-metal)
 - [Managing workloads on multi-architecture clusters by using the Multiarch Tuning Operator](multiarch-tuning-operator.md#multiarch-tuning-operator)
 

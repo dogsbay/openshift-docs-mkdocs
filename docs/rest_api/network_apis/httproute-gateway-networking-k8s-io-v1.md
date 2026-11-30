@@ -43,7 +43,7 @@ Type
 | `rules`        | `array`          | Rules are a list of HTTP matchers, filters and actions.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `rules[]`      | `object`         | HTTPRouteRule defines semantics for matching an HTTP request based on conditions (matches), processing it (filters), and forwarding the request to an API object (backendRefs).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-### .spec.parentRefs { #_specparentrefs }
+### .spec.parentRefs { #_spec_parentrefs }
 
 Description
 :   ParentRefs references the resources (usually Gateways) that a Route wants to be attached to. Note that the referenced parent resource needs to allow this for the attachment to be complete. For Gateways, that means the Gateway needs to allow attachment from Routes of this kind and namespace. For Services, that means the Service must either be in the same namespace for a "producer" route, or the mesh implementation must support and allow "consumer" routes for the referenced Service. ReferenceGrant is not applicable for governing ParentRefs to Services - it is not possible to create a "producer" route for a Service in a different namespace from the Route.
@@ -75,7 +75,7 @@ Type
     `array`
     ```
 
-### .spec.parentRefs\[\] { #_specparentrefs }
+### .spec.parentRefs\[\] { #_spec_parentrefs_2 }
 
 Description
 :   ParentReference identifies an API object (usually a Gateway) that can be considered a parent of this resource (usually a route). There are two kinds of parent resources with "Core" support:
@@ -104,7 +104,7 @@ Required
 | `port`        | `integer` | Port is the network port this Route targets. It can be interpreted differently based on the type of parent resource.<br>When the parent resource is a Gateway, this targets all listeners listening on the specified port that also support this kind of Route(and select this Route). It’s not recommended to set `Port` unless the networking behaviors specified in a Route must apply to a specific port as opposed to a listener(s) whose port(s) may be changed. When both Port and SectionName are specified, the name and port of the selected listener must match both specified values.<br>Implementations MAY choose to support other parent resources. Implementations supporting other types of parent resources MUST clearly document how/if Port is interpreted.<br>For the purpose of status, an attachment is considered successful as long as the parent resource accepts it partially. For example, Gateway listeners can restrict which Routes can attach to them by Route kind, namespace, or hostname. If 1 of 2 Gateway listeners accept attachment from the referencing Route, the Route MUST be considered successfully attached. If no Gateway listeners accept attachment from this Route, the Route MUST be considered detached from the Gateway.<br>Support: Extended |
 | `sectionName` | `string`  | SectionName is the name of a section within the target resource. In the following resources, SectionName is interpreted as the following:<br>\* Gateway: Listener name. When both Port (experimental) and SectionName are specified, the name and port of the selected listener must match both specified values. \* Service: Port name. When both Port (experimental) and SectionName are specified, the name and port of the selected listener must match both specified values.<br>Implementations MAY choose to support attaching Routes to other resources. If that is the case, they MUST clearly document how SectionName is interpreted.<br>When unspecified (empty string), this will reference the entire resource. For the purpose of status, an attachment is considered successful if at least one section in the parent resource accepts it. For example, Gateway listeners can restrict which Routes can attach to them by Route kind, namespace, or hostname. If 1 of 2 Gateway listeners accept attachment from the referencing Route, the Route MUST be considered successfully attached. If no Gateway listeners accept attachment from this Route, the Route MUST be considered detached from the Gateway.<br>Support: Core                                                    |
 
-### .spec.rules { #_specrules }
+### .spec.rules { #_spec_rules }
 
 Description
 :   Rules are a list of HTTP matchers, filters and actions.
@@ -114,7 +114,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\] { #_specrules }
+### .spec.rules\[\] { #_spec_rules_2 }
 
 Description
 :   HTTPRouteRule defines semantics for matching an HTTP request based on conditions (matches), processing it (filters), and forwarding the request to an API object (backendRefs).
@@ -135,7 +135,7 @@ Type
 | `name`          | `string` | Name is the name of the route rule. This name MUST be unique within a Route if it is set.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `timeouts`      | `object` | Timeouts defines the timeouts that can be configured for an HTTP request.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-### .spec.rules\[\].backendRefs { #_specrulesbackendrefs }
+### .spec.rules\[\].backendRefs { #_spec_rules_backendrefs }
 
 Description
 :   BackendRefs defines the backend(s) where matching requests should be sent.
@@ -165,7 +165,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\] { #_specrulesbackendrefs }
+### .spec.rules\[\].backendRefs\[\] { #_spec_rules_backendrefs_2 }
 
 Description
 :   HTTPBackendRef defines how a HTTPRoute forwards a HTTP request.
@@ -191,7 +191,7 @@ Required
 | `port`      | `integer` | Port specifies the destination port number to use for this resource. Port is required when the referent is a Kubernetes Service. In this case, the port number is the service port number, not the target port. For other resources, destination port might be derived from the referent resource or this field.                                                                                                                                                                                                                                                                                                                                                                              |
 | `weight`    | `integer` | Weight specifies the proportion of requests forwarded to the referenced backend. This is computed as weight/(sum of all weights in this BackendRefs list). For non-zero values, there may be some epsilon from the exact proportion defined here depending on the precision an implementation supports. Weight is not a percentage and the sum of weights does not need to equal 100.<br>If only one backend is specified and it has a weight greater than 0, 100% of the traffic is forwarded to that backend. If weight is set to 0, no traffic should be forwarded for this entry. If unspecified, weight defaults to 1.<br>Support for this field varies based on the context where used. |
 
-### .spec.rules\[\].backendRefs\[\].filters { #_specrulesbackendrefsfilters }
+### .spec.rules\[\].backendRefs\[\].filters { #_spec_rules_backendrefs_filters }
 
 Description
 :   Filters defined at this level should be executed if and only if the request is being forwarded to the backend defined here.
@@ -203,7 +203,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\] { #_specrulesbackendrefsfilters }
+### .spec.rules\[\].backendRefs\[\].filters\[\] { #_spec_rules_backendrefs_filters_2 }
 
 Description
 :   HTTPRouteFilter defines processing steps that must be completed during the request or response lifecycle. HTTPRouteFilters are meant as an extension point to express processing that may be done in Gateway implementations. Some examples include request or response modification, implementing authentication strategies, rate-limiting, and traffic shaping. API guarantee/conformance is defined based on the type of the filter.
@@ -226,7 +226,7 @@ Required
 | `type`                   | `string` | Type identifies the type of filter to apply. As with other API fields, types are classified into three conformance levels:<br>- Core: Filter types and their corresponding configuration defined by   "Support: Core" in this package, e.g. "RequestHeaderModifier". All   implementations must support core filters.<br>- Extended: Filter types and their corresponding configuration defined by   "Support: Extended" in this package, e.g. "RequestMirror". Implementers   are encouraged to support extended filters.<br>- Implementation-specific: Filters that are defined and supported by   specific vendors.   In the future, filters showing convergence in behavior across multiple   implementations will be considered for inclusion in extended or core   conformance levels. Filter-specific configuration for such filters   is specified using the ExtensionRef field. `Type` should be set to   "ExtensionRef" for custom filters.<br>Implementers are encouraged to define custom implementation types to extend the core API with implementation-specific behavior.<br>If a reference to a custom filter type cannot be resolved, the filter MUST NOT be skipped. Instead, requests that would have been processed by that filter MUST receive a HTTP error response.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`. |
 | `urlRewrite`             | `object` | URLRewrite defines a schema for a filter that modifies a request during forwarding.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].extensionRef { #_specrulesbackendrefsfiltersextensionref }
+### .spec.rules\[\].backendRefs\[\].filters\[\].extensionRef { #_spec_rules_backendrefs_filters_extensionref }
 
 Description
 :   ExtensionRef is an optional, implementation-specific extension to the "filter" behavior.  For example, resource "myroutefilter" in group "networking.example.net"). ExtensionRef MUST NOT be used for core and extended filters.
@@ -251,7 +251,7 @@ Required
 | `kind`   | `string` | Kind is kind of the referent. For example "HTTPRoute" or "Service".                                                                         |
 | `name`   | `string` | Name is the name of the referent.                                                                                                           |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier { #_specrulesbackendrefsfiltersrequestheadermodifier }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier { #_spec_rules_backendrefs_filters_requestheadermodifier }
 
 Description
 :   RequestHeaderModifier defines a schema for a filter that modifies request headers.
@@ -271,7 +271,7 @@ Type
 | `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
 | `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.add { #_specrulesbackendrefsfiltersrequestheadermodifieradd }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.add { #_spec_rules_backendrefs_filters_requestheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -289,7 +289,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.add\[\] { #_specrulesbackendrefsfiltersrequestheadermodifieradd }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.add\[\] { #_spec_rules_backendrefs_filters_requestheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -308,7 +308,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.set { #_specrulesbackendrefsfiltersrequestheadermodifierset }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.set { #_spec_rules_backendrefs_filters_requestheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -326,7 +326,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.set\[\] { #_specrulesbackendrefsfiltersrequestheadermodifierset }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.set\[\] { #_spec_rules_backendrefs_filters_requestheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -345,7 +345,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror { #_specrulesbackendrefsfiltersrequestmirror }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror { #_spec_rules_backendrefs_filters_requestmirror }
 
 Description
 :   RequestMirror defines a schema for a filter that mirrors requests. Requests are sent to the specified destination, but responses from that destination are ignored.
@@ -368,7 +368,7 @@ Required
 | `fraction`   | `object`  | Fraction represents the fraction of requests that should be mirrored to BackendRef.<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `percent`    | `integer` | Percent represents the percentage of requests that should be mirrored to BackendRef. Its minimum value is 0 (indicating 0% of requests) and its maximum value is 100 (indicating 100% of requests).<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror.backendRef { #_specrulesbackendrefsfiltersrequestmirrorbackendref }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror.backendRef { #_spec_rules_backendrefs_filters_requestmirror_backendref }
 
 Description
 :   BackendRef references a resource where mirrored requests are sent.
@@ -401,7 +401,7 @@ Required
 | `namespace` | `string`  | Namespace is the namespace of the backend. When unspecified, the local namespace is inferred.<br>Note that when a namespace different than the local namespace is specified, a ReferenceGrant object is required in the referent namespace to allow that namespace’s owner to accept the reference. See the ReferenceGrant documentation for details.<br>Support: Core                                                                                                                                                                                                       |
 | `port`      | `integer` | Port specifies the destination port number to use for this resource. Port is required when the referent is a Kubernetes Service. In this case, the port number is the service port number, not the target port. For other resources, destination port might be derived from the referent resource or this field.                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror.fraction { #_specrulesbackendrefsfiltersrequestmirrorfraction }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror.fraction { #_spec_rules_backendrefs_filters_requestmirror_fraction }
 
 Description
 :   Fraction represents the fraction of requests that should be mirrored to BackendRef.
@@ -421,7 +421,7 @@ Required
 | `denominator` | `integer` |             |
 | `numerator`   | `integer` |             |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestRedirect { #_specrulesbackendrefsfiltersrequestredirect }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestRedirect { #_spec_rules_backendrefs_filters_requestredirect }
 
 Description
 :   RequestRedirect defines a schema for a filter that responds to the request with an HTTP redirection.
@@ -441,7 +441,7 @@ Type
 | `scheme`     | `string`  | Scheme is the scheme to be used in the value of the `Location` header in the response. When empty, the scheme of the request is used.<br>Scheme redirects can affect the port of the redirect, for more information, refer to the documentation for the port field of this filter.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                    |
 | `statusCode` | `integer` | StatusCode is the HTTP status code to be used in response.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestRedirect.path { #_specrulesbackendrefsfiltersrequestredirectpath }
+### .spec.rules\[\].backendRefs\[\].filters\[\].requestRedirect.path { #_spec_rules_backendrefs_filters_requestredirect_path }
 
 Description
 :   Path defines parameters used to modify the path of the incoming request. The modified path is then used to construct the `Location` header. When empty, the request path is used as-is.
@@ -462,7 +462,7 @@ Required
 | `replacePrefixMatch` | `string` | ReplacePrefixMatch specifies the value with which to replace the prefix match of a request during a rewrite or redirect. For example, a request to "/foo/bar" with a prefix match of "/foo" and a ReplacePrefixMatch of "/xyz" would be modified to "/xyz/bar".<br>Note that this matches the behavior of the PathPrefix match type. This matches full path elements. A path element refers to the list of labels in the path split by the `/` separator. When specified, a trailing `/` is ignored. For example, the paths `/abc`, `/abc/`, and `/abc/def` would all match the prefix `/abc`, but the path `/abcd` would not.<br>ReplacePrefixMatch is only compatible with a `PathPrefix` HTTPRouteMatch. Using any other HTTPRouteMatch type on the same HTTPRouteRule will result in the implementation setting the Accepted Condition for the Route to `status: False`.<br>Request Path \| Prefix Match \| Replace Prefix \| Modified Path |
 | `type`               | `string` | Type defines the type of path modifier. Additional types may be added in a future release of the API.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier { #_specrulesbackendrefsfiltersresponseheadermodifier }
+### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier { #_spec_rules_backendrefs_filters_responseheadermodifier }
 
 Description
 :   ResponseHeaderModifier defines a schema for a filter that modifies response headers.
@@ -482,7 +482,7 @@ Type
 | `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
 | `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.add { #_specrulesbackendrefsfiltersresponseheadermodifieradd }
+### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.add { #_spec_rules_backendrefs_filters_responseheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -500,7 +500,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.add\[\] { #_specrulesbackendrefsfiltersresponseheadermodifieradd }
+### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.add\[\] { #_spec_rules_backendrefs_filters_responseheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -519,7 +519,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.set { #_specrulesbackendrefsfiltersresponseheadermodifierset }
+### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.set { #_spec_rules_backendrefs_filters_responseheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -537,7 +537,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.set\[\] { #_specrulesbackendrefsfiltersresponseheadermodifierset }
+### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.set\[\] { #_spec_rules_backendrefs_filters_responseheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -556,7 +556,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].urlRewrite { #_specrulesbackendrefsfiltersurlrewrite }
+### .spec.rules\[\].backendRefs\[\].filters\[\].urlRewrite { #_spec_rules_backendrefs_filters_urlrewrite }
 
 Description
 :   URLRewrite defines a schema for a filter that modifies a request during forwarding.
@@ -573,7 +573,7 @@ Type
 | `hostname` | `string` | Hostname is the value to be used to replace the Host header value during forwarding.<br>Support: Extended |
 | `path`     | `object` | Path defines a path rewrite.<br>Support: Extended                                                         |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].urlRewrite.path { #_specrulesbackendrefsfiltersurlrewritepath }
+### .spec.rules\[\].backendRefs\[\].filters\[\].urlRewrite.path { #_spec_rules_backendrefs_filters_urlrewrite_path }
 
 Description
 :   Path defines a path rewrite.
@@ -594,7 +594,7 @@ Required
 | `replacePrefixMatch` | `string` | ReplacePrefixMatch specifies the value with which to replace the prefix match of a request during a rewrite or redirect. For example, a request to "/foo/bar" with a prefix match of "/foo" and a ReplacePrefixMatch of "/xyz" would be modified to "/xyz/bar".<br>Note that this matches the behavior of the PathPrefix match type. This matches full path elements. A path element refers to the list of labels in the path split by the `/` separator. When specified, a trailing `/` is ignored. For example, the paths `/abc`, `/abc/`, and `/abc/def` would all match the prefix `/abc`, but the path `/abcd` would not.<br>ReplacePrefixMatch is only compatible with a `PathPrefix` HTTPRouteMatch. Using any other HTTPRouteMatch type on the same HTTPRouteRule will result in the implementation setting the Accepted Condition for the Route to `status: False`.<br>Request Path \| Prefix Match \| Replace Prefix \| Modified Path |
 | `type`               | `string` | Type defines the type of path modifier. Additional types may be added in a future release of the API.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.rules\[\].filters { #_specrulesfilters }
+### .spec.rules\[\].filters { #_spec_rules_filters }
 
 Description
 :   Filters define the filters that are applied to requests that match this rule.
@@ -622,7 +622,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\] { #_specrulesfilters }
+### .spec.rules\[\].filters\[\] { #_spec_rules_filters_2 }
 
 Description
 :   HTTPRouteFilter defines processing steps that must be completed during the request or response lifecycle. HTTPRouteFilters are meant as an extension point to express processing that may be done in Gateway implementations. Some examples include request or response modification, implementing authentication strategies, rate-limiting, and traffic shaping. API guarantee/conformance is defined based on the type of the filter.
@@ -645,7 +645,7 @@ Required
 | `type`                   | `string` | Type identifies the type of filter to apply. As with other API fields, types are classified into three conformance levels:<br>- Core: Filter types and their corresponding configuration defined by   "Support: Core" in this package, e.g. "RequestHeaderModifier". All   implementations must support core filters.<br>- Extended: Filter types and their corresponding configuration defined by   "Support: Extended" in this package, e.g. "RequestMirror". Implementers   are encouraged to support extended filters.<br>- Implementation-specific: Filters that are defined and supported by   specific vendors.   In the future, filters showing convergence in behavior across multiple   implementations will be considered for inclusion in extended or core   conformance levels. Filter-specific configuration for such filters   is specified using the ExtensionRef field. `Type` should be set to   "ExtensionRef" for custom filters.<br>Implementers are encouraged to define custom implementation types to extend the core API with implementation-specific behavior.<br>If a reference to a custom filter type cannot be resolved, the filter MUST NOT be skipped. Instead, requests that would have been processed by that filter MUST receive a HTTP error response.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`. |
 | `urlRewrite`             | `object` | URLRewrite defines a schema for a filter that modifies a request during forwarding.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .spec.rules\[\].filters\[\].extensionRef { #_specrulesfiltersextensionref }
+### .spec.rules\[\].filters\[\].extensionRef { #_spec_rules_filters_extensionref }
 
 Description
 :   ExtensionRef is an optional, implementation-specific extension to the "filter" behavior.  For example, resource "myroutefilter" in group "networking.example.net"). ExtensionRef MUST NOT be used for core and extended filters.
@@ -670,7 +670,7 @@ Required
 | `kind`   | `string` | Kind is kind of the referent. For example "HTTPRoute" or "Service".                                                                         |
 | `name`   | `string` | Name is the name of the referent.                                                                                                           |
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier { #_specrulesfiltersrequestheadermodifier }
+### .spec.rules\[\].filters\[\].requestHeaderModifier { #_spec_rules_filters_requestheadermodifier }
 
 Description
 :   RequestHeaderModifier defines a schema for a filter that modifies request headers.
@@ -690,7 +690,7 @@ Type
 | `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
 | `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.add { #_specrulesfiltersrequestheadermodifieradd }
+### .spec.rules\[\].filters\[\].requestHeaderModifier.add { #_spec_rules_filters_requestheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -708,7 +708,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.add\[\] { #_specrulesfiltersrequestheadermodifieradd }
+### .spec.rules\[\].filters\[\].requestHeaderModifier.add\[\] { #_spec_rules_filters_requestheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -727,7 +727,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.set { #_specrulesfiltersrequestheadermodifierset }
+### .spec.rules\[\].filters\[\].requestHeaderModifier.set { #_spec_rules_filters_requestheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -745,7 +745,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.set\[\] { #_specrulesfiltersrequestheadermodifierset }
+### .spec.rules\[\].filters\[\].requestHeaderModifier.set\[\] { #_spec_rules_filters_requestheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -764,7 +764,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].requestMirror { #_specrulesfiltersrequestmirror }
+### .spec.rules\[\].filters\[\].requestMirror { #_spec_rules_filters_requestmirror }
 
 Description
 :   RequestMirror defines a schema for a filter that mirrors requests. Requests are sent to the specified destination, but responses from that destination are ignored.
@@ -787,7 +787,7 @@ Required
 | `fraction`   | `object`  | Fraction represents the fraction of requests that should be mirrored to BackendRef.<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `percent`    | `integer` | Percent represents the percentage of requests that should be mirrored to BackendRef. Its minimum value is 0 (indicating 0% of requests) and its maximum value is 100 (indicating 100% of requests).<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.rules\[\].filters\[\].requestMirror.backendRef { #_specrulesfiltersrequestmirrorbackendref }
+### .spec.rules\[\].filters\[\].requestMirror.backendRef { #_spec_rules_filters_requestmirror_backendref }
 
 Description
 :   BackendRef references a resource where mirrored requests are sent.
@@ -820,7 +820,7 @@ Required
 | `namespace` | `string`  | Namespace is the namespace of the backend. When unspecified, the local namespace is inferred.<br>Note that when a namespace different than the local namespace is specified, a ReferenceGrant object is required in the referent namespace to allow that namespace’s owner to accept the reference. See the ReferenceGrant documentation for details.<br>Support: Core                                                                                                                                                                                                       |
 | `port`      | `integer` | Port specifies the destination port number to use for this resource. Port is required when the referent is a Kubernetes Service. In this case, the port number is the service port number, not the target port. For other resources, destination port might be derived from the referent resource or this field.                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].filters\[\].requestMirror.fraction { #_specrulesfiltersrequestmirrorfraction }
+### .spec.rules\[\].filters\[\].requestMirror.fraction { #_spec_rules_filters_requestmirror_fraction }
 
 Description
 :   Fraction represents the fraction of requests that should be mirrored to BackendRef.
@@ -840,7 +840,7 @@ Required
 | `denominator` | `integer` |             |
 | `numerator`   | `integer` |             |
 
-### .spec.rules\[\].filters\[\].requestRedirect { #_specrulesfiltersrequestredirect }
+### .spec.rules\[\].filters\[\].requestRedirect { #_spec_rules_filters_requestredirect }
 
 Description
 :   RequestRedirect defines a schema for a filter that responds to the request with an HTTP redirection.
@@ -860,7 +860,7 @@ Type
 | `scheme`     | `string`  | Scheme is the scheme to be used in the value of the `Location` header in the response. When empty, the scheme of the request is used.<br>Scheme redirects can affect the port of the redirect, for more information, refer to the documentation for the port field of this filter.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                    |
 | `statusCode` | `integer` | StatusCode is the HTTP status code to be used in response.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-### .spec.rules\[\].filters\[\].requestRedirect.path { #_specrulesfiltersrequestredirectpath }
+### .spec.rules\[\].filters\[\].requestRedirect.path { #_spec_rules_filters_requestredirect_path }
 
 Description
 :   Path defines parameters used to modify the path of the incoming request. The modified path is then used to construct the `Location` header. When empty, the request path is used as-is.
@@ -881,7 +881,7 @@ Required
 | `replacePrefixMatch` | `string` | ReplacePrefixMatch specifies the value with which to replace the prefix match of a request during a rewrite or redirect. For example, a request to "/foo/bar" with a prefix match of "/foo" and a ReplacePrefixMatch of "/xyz" would be modified to "/xyz/bar".<br>Note that this matches the behavior of the PathPrefix match type. This matches full path elements. A path element refers to the list of labels in the path split by the `/` separator. When specified, a trailing `/` is ignored. For example, the paths `/abc`, `/abc/`, and `/abc/def` would all match the prefix `/abc`, but the path `/abcd` would not.<br>ReplacePrefixMatch is only compatible with a `PathPrefix` HTTPRouteMatch. Using any other HTTPRouteMatch type on the same HTTPRouteRule will result in the implementation setting the Accepted Condition for the Route to `status: False`.<br>Request Path \| Prefix Match \| Replace Prefix \| Modified Path |
 | `type`               | `string` | Type defines the type of path modifier. Additional types may be added in a future release of the API.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier { #_specrulesfiltersresponseheadermodifier }
+### .spec.rules\[\].filters\[\].responseHeaderModifier { #_spec_rules_filters_responseheadermodifier }
 
 Description
 :   ResponseHeaderModifier defines a schema for a filter that modifies response headers.
@@ -901,7 +901,7 @@ Type
 | `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
 | `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.add { #_specrulesfiltersresponseheadermodifieradd }
+### .spec.rules\[\].filters\[\].responseHeaderModifier.add { #_spec_rules_filters_responseheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -919,7 +919,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.add\[\] { #_specrulesfiltersresponseheadermodifieradd }
+### .spec.rules\[\].filters\[\].responseHeaderModifier.add\[\] { #_spec_rules_filters_responseheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -938,7 +938,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.set { #_specrulesfiltersresponseheadermodifierset }
+### .spec.rules\[\].filters\[\].responseHeaderModifier.set { #_spec_rules_filters_responseheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -956,7 +956,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.set\[\] { #_specrulesfiltersresponseheadermodifierset }
+### .spec.rules\[\].filters\[\].responseHeaderModifier.set\[\] { #_spec_rules_filters_responseheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -975,7 +975,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].urlRewrite { #_specrulesfiltersurlrewrite }
+### .spec.rules\[\].filters\[\].urlRewrite { #_spec_rules_filters_urlrewrite }
 
 Description
 :   URLRewrite defines a schema for a filter that modifies a request during forwarding.
@@ -992,7 +992,7 @@ Type
 | `hostname` | `string` | Hostname is the value to be used to replace the Host header value during forwarding.<br>Support: Extended |
 | `path`     | `object` | Path defines a path rewrite.<br>Support: Extended                                                         |
 
-### .spec.rules\[\].filters\[\].urlRewrite.path { #_specrulesfiltersurlrewritepath }
+### .spec.rules\[\].filters\[\].urlRewrite.path { #_spec_rules_filters_urlrewrite_path }
 
 Description
 :   Path defines a path rewrite.
@@ -1013,7 +1013,7 @@ Required
 | `replacePrefixMatch` | `string` | ReplacePrefixMatch specifies the value with which to replace the prefix match of a request during a rewrite or redirect. For example, a request to "/foo/bar" with a prefix match of "/foo" and a ReplacePrefixMatch of "/xyz" would be modified to "/xyz/bar".<br>Note that this matches the behavior of the PathPrefix match type. This matches full path elements. A path element refers to the list of labels in the path split by the `/` separator. When specified, a trailing `/` is ignored. For example, the paths `/abc`, `/abc/`, and `/abc/def` would all match the prefix `/abc`, but the path `/abcd` would not.<br>ReplacePrefixMatch is only compatible with a `PathPrefix` HTTPRouteMatch. Using any other HTTPRouteMatch type on the same HTTPRouteRule will result in the implementation setting the Accepted Condition for the Route to `status: False`.<br>Request Path \| Prefix Match \| Replace Prefix \| Modified Path |
 | `type`               | `string` | Type defines the type of path modifier. Additional types may be added in a future release of the API.<br>Note that values may be added to this enum, implementations must ensure that unknown values will not cause a crash.<br>Unknown values here must result in the implementation setting the Accepted Condition for the Route to `status: False`, with a Reason of `UnsupportedValue`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.rules\[\].matches { #_specrulesmatches }
+### .spec.rules\[\].matches { #_spec_rules_matches }
 
 Description
 :   Matches define conditions used for matching the rule against incoming HTTP requests. Each match is independent, i.e. this rule will be matched if **any** one of the matches is satisfied.
@@ -1059,7 +1059,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].matches\[\] { #_specrulesmatches }
+### .spec.rules\[\].matches\[\] { #_spec_rules_matches_2 }
 
 Description
 :   HTTPRouteMatch defines the predicate used to match requests to a given action. Multiple match types are ANDed together, i.e. the match will evaluate to true only if all conditions are satisfied.
@@ -1090,7 +1090,7 @@ Type
 | `queryParams`   | `array`  | QueryParams specifies HTTP query parameter matchers. Multiple match values are ANDed together, meaning, a request must match all the specified query parameters to select the route.<br>Support: Extended |
 | `queryParams[]` | `object` | HTTPQueryParamMatch describes how to select a HTTP route by matching HTTP query parameters.                                                                                                               |
 
-### .spec.rules\[\].matches\[\].headers { #_specrulesmatchesheaders }
+### .spec.rules\[\].matches\[\].headers { #_spec_rules_matches_headers }
 
 Description
 :   Headers specifies HTTP request header matchers. Multiple match values are ANDed together, meaning, a request must match all the specified headers to select the route.
@@ -1100,7 +1100,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].matches\[\].headers\[\] { #_specrulesmatchesheaders }
+### .spec.rules\[\].matches\[\].headers\[\] { #_spec_rules_matches_headers_2 }
 
 Description
 :   HTTPHeaderMatch describes how to select a HTTP route by matching HTTP request headers.
@@ -1120,7 +1120,7 @@ Required
 | `type`   | `string` | Type specifies how to match against the value of the header.<br>Support: Core (Exact)<br>Support: Implementation-specific (RegularExpression)<br>Since RegularExpression HeaderMatchType has implementation-specific conformance, implementations can support POSIX, PCRE or any other dialects of regular expressions. Please read the implementation’s documentation to determine the supported dialect.                                                                                                                                                                                                                                                                                                                                                                       |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### .spec.rules\[\].matches\[\].path { #_specrulesmatchespath }
+### .spec.rules\[\].matches\[\].path { #_spec_rules_matches_path }
 
 Description
 :   Path specifies a HTTP request path matcher. If this field is not specified, a default prefix match on the "/" path is provided.
@@ -1135,7 +1135,7 @@ Type
 | `type`   | `string` | Type specifies how to match against the path Value.<br>Support: Core (Exact, PathPrefix)<br>Support: Implementation-specific (RegularExpression) |
 | `value`  | `string` | Value of the HTTP path to match against.                                                                                                         |
 
-### .spec.rules\[\].matches\[\].queryParams { #_specrulesmatchesqueryparams }
+### .spec.rules\[\].matches\[\].queryParams { #_spec_rules_matches_queryparams }
 
 Description
 :   QueryParams specifies HTTP query parameter matchers. Multiple match values are ANDed together, meaning, a request must match all the specified query parameters to select the route.
@@ -1147,7 +1147,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].matches\[\].queryParams\[\] { #_specrulesmatchesqueryparams }
+### .spec.rules\[\].matches\[\].queryParams\[\] { #_spec_rules_matches_queryparams_2 }
 
 Description
 :   HTTPQueryParamMatch describes how to select a HTTP route by matching HTTP query parameters.
@@ -1167,7 +1167,7 @@ Required
 | `type`   | `string` | Type specifies how to match against the value of the query parameter.<br>Support: Extended (Exact)<br>Support: Implementation-specific (RegularExpression)<br>Since RegularExpression QueryParamMatchType has Implementation-specific conformance, implementations can support POSIX, PCRE or any other dialects of regular expressions. Please read the implementation’s documentation to determine the supported dialect.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `value`  | `string` | Value is the value of HTTP query param to be matched.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.rules\[\].timeouts { #_specrulestimeouts }
+### .spec.rules\[\].timeouts { #_spec_rules_timeouts }
 
 Description
 :   Timeouts defines the timeouts that can be configured for an HTTP request.
@@ -1202,7 +1202,7 @@ Required
 | `parents`   | `array`  | Parents is a list of parent resources (usually Gateways) that are associated with the route, and the status of the route with respect to each parent. When this route attaches to a parent, the controller that manages the parent must add an entry to this list when the controller first sees the route and should update the entry as appropriate when the route or gateway is modified.<br>Note that parent references that cannot be resolved by an implementation of this API will not be added to this list. Implementations of this API can only populate Route status for the Gateways/parent resources they are responsible for.<br>A maximum of 32 Gateways will be represented in this list. An empty list means the route has not been attached to any Gateway. |
 | `parents[]` | `object` | RouteParentStatus describes the status of a route with respect to an associated Parent.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-### .status.parents { #_statusparents }
+### .status.parents { #_status_parents }
 
 Description
 :   Parents is a list of parent resources (usually Gateways) that are associated with the route, and the status of the route with respect to each parent. When this route attaches to a parent, the controller that manages the parent must add an entry to this list when the controller first sees the route and should update the entry as appropriate when the route or gateway is modified.
@@ -1216,7 +1216,7 @@ Type
     `array`
     ```
 
-### .status.parents\[\] { #_statusparents }
+### .status.parents\[\] { #_status_parents_2 }
 
 Description
 :   RouteParentStatus describes the status of a route with respect to an associated Parent.
@@ -1238,7 +1238,7 @@ Required
 | `controllerName` | `string` | ControllerName is a domain/path string that indicates the name of the controller that wrote this status. This corresponds with the controllerName field on GatewayClass.<br>Example: "example.net/gateway-controller".<br>The format of this field is DOMAIN "/" PATH, where DOMAIN and PATH are valid Kubernetes names (https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names).<br>Controllers MUST populate this field when writing status. Controllers should ensure that entries to status populated with their ControllerName are cleaned up when they are no longer necessary.                                                                                                                                                                                                                                                                                                                                            |
 | `parentRef`      | `object` | ParentRef corresponds with a ParentRef in the spec that this RouteParentStatus struct describes the status of.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-### .status.parents\[\].conditions { #_statusparentsconditions }
+### .status.parents\[\].conditions { #_status_parents_conditions }
 
 Description
 :   Conditions describes the status of the route with respect to the Gateway. Note that the route’s availability is also subject to the Gateway’s own status conditions and listener status.
@@ -1258,7 +1258,7 @@ Type
     `array`
     ```
 
-### .status.parents\[\].conditions\[\] { #_statusparentsconditions }
+### .status.parents\[\].conditions\[\] { #_status_parents_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -1284,7 +1284,7 @@ Required
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.parents\[\].parentRef { #_statusparentsparentref }
+### .status.parents\[\].parentRef { #_status_parents_parentref }
 
 Description
 :   ParentRef corresponds with a ParentRef in the spec that this RouteParentStatus struct describes the status of.
@@ -1333,7 +1333,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified HTTPRoute
     - `PUT`: replace status of the specified HTTPRoute
 
-### /apis/gateway.networking.k8s.io/v1/httproutes { #_apisgatewaynetworkingk8siov1httproutes }
+### /apis/gateway.networking.k8s.io/v1/httproutes { #_apisgateway_networking_k8s_iov1httproutes }
 
 HTTP method
 :   ```
@@ -1352,7 +1352,7 @@ Description
 | 200 - OK           | [`HTTPRouteList`](../objects.md#io-k8s-networking-gateway-v1-HTTPRouteList) schema |
 | 401 - Unauthorized | Empty                                                                              |
 
-### /apis/gateway.networking.k8s.io/v1/namespaces/{namespace}/httproutes { #_apisgatewaynetworkingk8siov1namespaces_namespace_httproutes }
+### /apis/gateway.networking.k8s.io/v1/namespaces/{namespace}/httproutes { #_apisgateway_networking_k8s_iov1namespacesnamespacehttproutes }
 
 HTTP method
 :   ```
@@ -1420,7 +1420,7 @@ Description
 | 202 - Accepted     | [`HTTPRoute`](httproute-gateway-networking-k8s-io-v1.md#httproute-gateway-networking-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                  |
 
-### /apis/gateway.networking.k8s.io/v1/namespaces/{namespace}/httproutes/{name} { #_apisgatewaynetworkingk8siov1namespaces_namespace_httproutes_name }
+### /apis/gateway.networking.k8s.io/v1/namespaces/{namespace}/httproutes/{name} { #_apisgateway_networking_k8s_iov1namespacesnamespacehttproutesname }
 
 **Global path parameters**
 
@@ -1524,7 +1524,7 @@ Description
 | 201 - Created      | [`HTTPRoute`](httproute-gateway-networking-k8s-io-v1.md#httproute-gateway-networking-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                  |
 
-### /apis/gateway.networking.k8s.io/v1/namespaces/{namespace}/httproutes/{name}/status { #_apisgatewaynetworkingk8siov1namespaces_namespace_httproutes_name_status }
+### /apis/gateway.networking.k8s.io/v1/namespaces/{namespace}/httproutes/{name}/status { #_apisgateway_networking_k8s_iov1namespacesnamespacehttproutesnamestatus }
 
 **Global path parameters**
 

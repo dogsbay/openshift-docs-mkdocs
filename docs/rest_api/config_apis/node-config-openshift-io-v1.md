@@ -57,7 +57,7 @@ Type
 | `conditions`   | `array`  | conditions contain the details and the current state of the nodes.config object      |
 | `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions contain the details and the current state of the nodes.config object
@@ -67,7 +67,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -116,7 +116,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Node
     - `PUT`: replace status of the specified Node
 
-### /apis/config.openshift.io/v1/nodes { #_apisconfigopenshiftiov1nodes }
+### /apis/config.openshift.io/v1/nodes { #_apisconfig_openshift_iov1nodes }
 
 HTTP method
 :   ```
@@ -184,7 +184,7 @@ Description
 | 202 - Accepted     | [`Node`](node-config-openshift-io-v1.md#node-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                       |
 
-### /apis/config.openshift.io/v1/nodes/{name} { #_apisconfigopenshiftiov1nodes_name }
+### /apis/config.openshift.io/v1/nodes/{name} { #_apisconfig_openshift_iov1nodesname }
 
 **Global path parameters**
 
@@ -288,7 +288,7 @@ Description
 | 201 - Created      | [`Node`](node-config-openshift-io-v1.md#node-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                       |
 
-### /apis/config.openshift.io/v1/nodes/{name}/status { #_apisconfigopenshiftiov1nodes_name_status }
+### /apis/config.openshift.io/v1/nodes/{name}/status { #_apisconfig_openshift_iov1nodesnamestatus }
 
 **Global path parameters**
 

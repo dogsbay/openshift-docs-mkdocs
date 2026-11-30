@@ -45,7 +45,7 @@ Type
     `array`
     ```
 
-### .dockerImageLayers\[\] { #_dockerimagelayers }
+### .dockerImageLayers\[\] { #_dockerimagelayers_2 }
 
 Description
 :   ImageLayer represents a single layer of the image. Some images may have multiple layers. Some may have none.
@@ -76,7 +76,7 @@ Type
     `array`
     ```
 
-### .dockerImageManifests\[\] { #_dockerimagemanifests }
+### .dockerImageManifests\[\] { #_dockerimagemanifests_2 }
 
 Description
 :   ImageManifest represents sub-manifests of a manifest list. The Digest field points to a regular Image object.
@@ -112,7 +112,7 @@ Type
     `array`
     ```
 
-### .signatures\[\] { #_signatures }
+### .signatures\[\] { #_signatures_2 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -143,7 +143,7 @@ Required
 | `signedClaims`  | `object (string)`                                                             | Contains claims from the signature.                                                                                                                                                                                                                                                                |
 | `type`          | `string`                                                                      | Required: Describes a type of stored blob.                                                                                                                                                                                                                                                         |
 
-### .signatures\[\].conditions { #_signaturesconditions }
+### .signatures\[\].conditions { #_signatures_conditions }
 
 Description
 :   conditions represent the latest available observations of a signature’s current state.
@@ -153,7 +153,7 @@ Type
     `array`
     ```
 
-### .signatures\[\].conditions\[\] { #_signaturesconditions }
+### .signatures\[\].conditions\[\] { #_signatures_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.
@@ -176,7 +176,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.            |
 | `type`               | `string`                                                          | type of signature condition, Complete or Failed.                 |
 
-### .signatures\[\].issuedBy { #_signaturesissuedby }
+### .signatures\[\].issuedBy { #_signatures_issuedby }
 
 Description
 :   SignatureIssuer holds information about an issuer of signing certificate or key.
@@ -191,7 +191,7 @@ Type
 | `commonName`   | `string` | Common name (e.g. openshift-signing-service). |
 | `organization` | `string` | organization name.                            |
 
-### .signatures\[\].issuedTo { #_signaturesissuedto }
+### .signatures\[\].issuedTo { #_signatures_issuedto }
 
 Description
 :   SignatureSubject holds information about a person or entity who created the signature.
@@ -235,7 +235,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind Image. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/image.openshift.io/v1/images { #_apisimageopenshiftiov1images }
+### /apis/image.openshift.io/v1/images { #_apisimage_openshift_iov1images }
 
 HTTP method
 :   ```
@@ -309,7 +309,7 @@ Description
 | 202 - Accepted     | [`Image`](image-image-openshift-io-v1.md#image-image-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/image.openshift.io/v1/watch/images { #_apisimageopenshiftiov1watchimages }
+### /apis/image.openshift.io/v1/watch/images { #_apisimage_openshift_iov1watchimages }
 
 HTTP method
 :   ```
@@ -328,7 +328,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/image.openshift.io/v1/images/{name} { #_apisimageopenshiftiov1images_name }
+### /apis/image.openshift.io/v1/images/{name} { #_apisimage_openshift_iov1imagesname }
 
 **Global path parameters**
 
@@ -433,7 +433,7 @@ Description
 | 201 - Created      | [`Image`](image-image-openshift-io-v1.md#image-image-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/image.openshift.io/v1/watch/images/{name} { #_apisimageopenshiftiov1watchimages_name }
+### /apis/image.openshift.io/v1/watch/images/{name} { #_apisimage_openshift_iov1watchimagesname }
 
 **Global path parameters**
 

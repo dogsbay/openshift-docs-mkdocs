@@ -39,12 +39,12 @@ Type
 Required
 :   - `pinnedImages`
 
-| Property         | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| ---------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `pinnedImages`   | `array`  | pinnedImages is a list of OCI Image referenced by digest that should be pinned and pre-loaded by the nodes of a MachineConfigPool. Translates into a new file inside the /etc/crio/crio.conf.d directory with content similar to this:<br>     pinned_images = \[              "quay.io/openshift-release-dev/ocp-release@sha256:...",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:...",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:...",              ...      \]<br>Image references must be by digest. A maximum of 500 images may be specified. |
-| `pinnedImages[]` | `object` | PinnedImageRef represents a reference to an OCI image                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Property         | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| ---------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `pinnedImages`   | `array`  | pinnedImages is a list of OCI Image referenced by digest that should be pinned and pre-loaded by the nodes of a MachineConfigPool. Translates into a new file inside the /etc/crio/crio.conf.d directory with content similar to this:<br>     pinned_images = \[              "quay.io/openshift-release-dev/ocp-release@sha256:…​",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:…​",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:…​",              …​      \]<br>Image references must be by digest. A maximum of 500 images may be specified. |
+| `pinnedImages[]` | `object` | PinnedImageRef represents a reference to an OCI image                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-### .spec.pinnedImages { #_specpinnedimages }
+### .spec.pinnedImages { #_spec_pinnedimages }
 
 Description
 :   pinnedImages is a list of OCI Image referenced by digest that should be pinned and pre-loaded by the nodes of a MachineConfigPool. Translates into a new file inside the /etc/crio/crio.conf.d directory with content similar to this:
@@ -65,7 +65,7 @@ Type
     `array`
     ```
 
-### .spec.pinnedImages\[\] { #_specpinnedimages }
+### .spec.pinnedImages\[\] { #_spec_pinnedimages_2 }
 
 Description
 :   PinnedImageRef represents a reference to an OCI image
@@ -99,7 +99,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified PinnedImageSet
     - `PUT`: replace the specified PinnedImageSet
 
-### /apis/machineconfiguration.openshift.io/v1/pinnedimagesets { #_apismachineconfigurationopenshiftiov1pinnedimagesets }
+### /apis/machineconfiguration.openshift.io/v1/pinnedimagesets { #_apismachineconfiguration_openshift_iov1pinnedimagesets }
 
 HTTP method
 :   ```
@@ -167,7 +167,7 @@ Description
 | 202 - Accepted     | [`PinnedImageSet`](pinnedimageset-machineconfiguration-openshift-io-v1.md#pinnedimageset-machineconfiguration-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                 |
 
-### /apis/machineconfiguration.openshift.io/v1/pinnedimagesets/{name} { #_apismachineconfigurationopenshiftiov1pinnedimagesets_name }
+### /apis/machineconfiguration.openshift.io/v1/pinnedimagesets/{name} { #_apismachineconfiguration_openshift_iov1pinnedimagesetsname }
 
 **Global path parameters**
 

@@ -44,7 +44,7 @@ Type
 | `overrides[]`     | `object`         | Condition contains details for one aspect of the current state of this API Resource. |
 | `serviceAccounts` | `array (string)` |                                                                                      |
 
-### .spec.conditions { #_specconditions }
+### .spec.conditions { #_spec_conditions }
 
 Description
 
@@ -53,7 +53,7 @@ Type
     `array`
     ```
 
-### .spec.conditions\[\] { #_specconditions }
+### .spec.conditions\[\] { #_spec_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -79,7 +79,7 @@ Required
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .spec.overrides { #_specoverrides }
+### .spec.overrides { #_spec_overrides }
 
 Description
 
@@ -88,7 +88,7 @@ Type
     `array`
     ```
 
-### .spec.overrides\[\] { #_specoverrides }
+### .spec.overrides\[\] { #_spec_overrides_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -128,7 +128,7 @@ Type
 | `conditions`   | `array`  |                                                                                      |
 | `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 
@@ -137,7 +137,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -190,7 +190,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified OperatorCondition
     - `PUT`: replace status of the specified OperatorCondition
 
-### /apis/operators.coreos.com/v2/operatorconditions { #_apisoperatorscoreoscomv2operatorconditions }
+### /apis/operators.coreos.com/v2/operatorconditions { #_apisoperators_coreos_comv2operatorconditions }
 
 HTTP method
 :   ```
@@ -209,7 +209,7 @@ Description
 | 200 - OK           | [`OperatorConditionList`](../objects.md#com-coreos-operators-v2-OperatorConditionList) schema |
 | 401 - Unauthorized | Empty                                                                                         |
 
-### /apis/operators.coreos.com/v2/namespaces/{namespace}/operatorconditions { #_apisoperatorscoreoscomv2namespaces_namespace_operatorconditions }
+### /apis/operators.coreos.com/v2/namespaces/{namespace}/operatorconditions { #_apisoperators_coreos_comv2namespacesnamespaceoperatorconditions }
 
 HTTP method
 :   ```
@@ -277,7 +277,7 @@ Description
 | 202 - Accepted     | [`OperatorCondition`](operatorcondition-operators-coreos-com-v2.md#operatorcondition-operators-coreos-com-v2) schema |
 | 401 - Unauthorized | Empty                                                                                                                |
 
-### /apis/operators.coreos.com/v2/namespaces/{namespace}/operatorconditions/{name} { #_apisoperatorscoreoscomv2namespaces_namespace_operatorconditions_name }
+### /apis/operators.coreos.com/v2/namespaces/{namespace}/operatorconditions/{name} { #_apisoperators_coreos_comv2namespacesnamespaceoperatorconditionsname }
 
 **Global path parameters**
 
@@ -381,7 +381,7 @@ Description
 | 201 - Created      | [`OperatorCondition`](operatorcondition-operators-coreos-com-v2.md#operatorcondition-operators-coreos-com-v2) schema |
 | 401 - Unauthorized | Empty                                                                                                                |
 
-### /apis/operators.coreos.com/v2/namespaces/{namespace}/operatorconditions/{name}/status { #_apisoperatorscoreoscomv2namespaces_namespace_operatorconditions_name_status }
+### /apis/operators.coreos.com/v2/namespaces/{namespace}/operatorconditions/{name}/status { #_apisoperators_coreos_comv2namespacesnamespaceoperatorconditionsnamestatus }
 
 **Global path parameters**
 

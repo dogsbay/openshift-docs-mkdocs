@@ -72,7 +72,7 @@ Type
 | `readyReplicas`                 | `integer` | readyReplicas indicates how many replicas are ready and at the desired state                                            |
 | `version`                       | `string`  | version is the level this availability applies to                                                                       |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions is a list of conditions and their status
@@ -82,7 +82,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -105,7 +105,7 @@ Required
 | `status`             | `string` | status of the condition, one of True, False, Unknown.                                                                                                                                                                                 |
 | `type`               | `string` | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                       |
 
-### .status.generations { #_statusgenerations }
+### .status.generations { #_status_generations }
 
 Description
 :   generations are used to determine when an item needs to be reconciled or has changed in a way that needs a reaction.
@@ -115,7 +115,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_statusgenerations }
+### .status.generations\[\] { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.
@@ -140,7 +140,7 @@ Required
 | `namespace`      | `string`  | namespace is where the thing you’re tracking is                                                                       |
 | `resource`       | `string`  | resource is the resource type of the thing you’re tracking                                                            |
 
-### .status.nodeStatuses { #_statusnodestatuses }
+### .status.nodeStatuses { #_status_nodestatuses }
 
 Description
 :   nodeStatuses track the deployment values and errors across individual nodes
@@ -150,7 +150,7 @@ Type
     `array`
     ```
 
-### .status.nodeStatuses\[\] { #_statusnodestatuses }
+### .status.nodeStatuses\[\] { #_status_nodestatuses_2 }
 
 Description
 :   NodeStatus provides information about the current state of a particular node managed by this operator.
@@ -198,7 +198,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Etcd
     - `PUT`: replace status of the specified Etcd
 
-### /apis/operator.openshift.io/v1/etcds { #_apisoperatoropenshiftiov1etcds }
+### /apis/operator.openshift.io/v1/etcds { #_apisoperator_openshift_iov1etcds }
 
 HTTP method
 :   ```
@@ -266,7 +266,7 @@ Description
 | 202 - Accepted     | [`Etcd`](etcd-operator-openshift-io-v1.md#etcd-operator-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                           |
 
-### /apis/operator.openshift.io/v1/etcds/{name} { #_apisoperatoropenshiftiov1etcds_name }
+### /apis/operator.openshift.io/v1/etcds/{name} { #_apisoperator_openshift_iov1etcdsname }
 
 **Global path parameters**
 
@@ -370,7 +370,7 @@ Description
 | 201 - Created      | [`Etcd`](etcd-operator-openshift-io-v1.md#etcd-operator-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                           |
 
-### /apis/operator.openshift.io/v1/etcds/{name}/status { #_apisoperatoropenshiftiov1etcds_name_status }
+### /apis/operator.openshift.io/v1/etcds/{name}/status { #_apisoperator_openshift_iov1etcdsnamestatus }
 
 **Global path parameters**
 

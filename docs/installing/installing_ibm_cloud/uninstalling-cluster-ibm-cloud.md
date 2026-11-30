@@ -4,7 +4,7 @@ title: Uninstalling a cluster on IBM Cloud
 
 # Uninstalling a cluster on IBM Cloud { #uninstalling-cluster-ibm-cloud }
 
-You can remove an OpenShift Container Platform cluster that you deployed to IBM Cloud(R). The uninstall process removes all cluster resources and infrastructure components that the installation program provisioned.
+You can remove an OpenShift Container Platform cluster that you deployed to IBM Cloud®. The uninstall process removes all cluster resources and infrastructure components that the installation program provisioned.
 
 ## Removing a cluster that uses installer-provisioned infrastructure { #installation-uninstall-clouds_uninstalling-cluster-ibm-cloud }
 
@@ -19,7 +19,7 @@ To remove an OpenShift Container Platform cluster that uses installer-provisione
 - You have a copy of the installation program that you used to deploy the cluster.
 - You have the files that the installation program generated when you created your cluster.
 - You have configured the `ccoctl` binary.
-- You have installed the IBM Cloud(R) CLI and installed or updated the VPC infrastructure service plugin. For more information see "Prerequisites" in the [IBM Cloud(R) CLI documentation](https://cloud.ibm.com/docs/vpc?topic=vpc-infrastructure-cli-plugin-vpc-reference&interface=ui#cli-ref-prereqs).
+- You have installed the IBM Cloud® CLI and installed or updated the VPC infrastructure service plugin. For more information see "Prerequisites" in the [IBM Cloud® CLI documentation](https://cloud.ibm.com/docs/vpc?topic=vpc-infrastructure-cli-plugin-vpc-reference&interface=ui#cli-ref-prereqs).
 
 **Procedure**
 
@@ -31,7 +31,7 @@ To remove an OpenShift Container Platform cluster that uses installer-provisione
 
         In which case, the PVCs are not removed when uninstalling the cluster, which might prevent the resource group from being successfully removed. To prevent a failure:
 
-        1. Log in to the IBM Cloud(R) using the CLI.
+        1. Log in to the IBM Cloud® using the CLI.
 
         2. To list the PVCs, run the following command:
 
@@ -39,7 +39,7 @@ To remove an OpenShift Container Platform cluster that uses installer-provisione
             $ ibmcloud is volumes --resource-group-name <infrastructure_id>
             ```
 
-            For more information about listing volumes, see the [IBM Cloud(R) CLI documentation](https://cloud.ibm.com/docs/vpc?topic=vpc-infrastructure-cli-plugin-vpc-reference&interface=ui#volume-cli).
+            For more information about listing volumes, see the [IBM Cloud® CLI documentation](https://cloud.ibm.com/docs/vpc?topic=vpc-infrastructure-cli-plugin-vpc-reference&interface=ui#volume-cli).
 
         3. To delete the PVCs, run the following command:
 
@@ -47,7 +47,7 @@ To remove an OpenShift Container Platform cluster that uses installer-provisione
             $ ibmcloud is volume-delete --force <volume_id>
             ```
 
-            For more information about deleting volumes, see the [IBM Cloud(R) CLI documentation](https://cloud.ibm.com/docs/vpc?topic=vpc-infrastructure-cli-plugin-vpc-reference&interface=ui#volume-delete).
+            For more information about deleting volumes, see the [IBM Cloud® CLI documentation](https://cloud.ibm.com/docs/vpc?topic=vpc-infrastructure-cli-plugin-vpc-reference&interface=ui#volume-delete).
 
 2. Export the API key that was created as part of the installation process.
 

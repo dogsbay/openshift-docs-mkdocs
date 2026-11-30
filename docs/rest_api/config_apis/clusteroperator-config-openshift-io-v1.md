@@ -55,7 +55,7 @@ Type
 | `versions`         | `array`  | versions is a slice of operator and operand version tuples.  Operators which manage multiple operands will have multiple operand entries in the array.  Available operators must report the version of the operator itself with the name "operator". An operator reports a new "operator" version when it has rolled out the new version to all of its operands. |
 | `versions[]`       | `object` |                                                                                                                                                                                                                                                                                                                                                                  |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions describes the state of the operator’s managed and monitored components.
@@ -65,7 +65,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   ClusterOperatorStatusCondition represents the state of the operator’s managed and monitored components.
@@ -88,7 +88,7 @@ Required
 | `status`             | `string` | status of the condition, one of True, False, Unknown.                                                                                                                                             |
 | `type`               | `string` | type specifies the aspect reported by this condition.                                                                                                                                             |
 
-### .status.relatedObjects { #_statusrelatedobjects }
+### .status.relatedObjects { #_status_relatedobjects }
 
 Description
 :   relatedObjects is a list of objects that are "interesting" or related to this operator.  Common uses are:
@@ -102,7 +102,7 @@ Type
     `array`
     ```
 
-### .status.relatedObjects\[\] { #_statusrelatedobjects }
+### .status.relatedObjects\[\] { #_status_relatedobjects_2 }
 
 Description
 :   ObjectReference contains enough information to let you inspect or modify the referred object.
@@ -124,7 +124,7 @@ Required
 | `namespace` | `string` | namespace of the referent. |
 | `resource`  | `string` | resource of the referent.  |
 
-### .status.versions { #_statusversions }
+### .status.versions { #_status_versions }
 
 Description
 :   versions is a slice of operator and operand version tuples.  Operators which manage multiple operands will have multiple operand entries in the array.  Available operators must report the version of the operator itself with the name "operator". An operator reports a new "operator" version when it has rolled out the new version to all of its operands.
@@ -134,7 +134,7 @@ Type
     `array`
     ```
 
-### .status.versions\[\] { #_statusversions }
+### .status.versions\[\] { #_status_versions_2 }
 
 Description
 
@@ -175,7 +175,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ClusterOperator
     - `PUT`: replace status of the specified ClusterOperator
 
-### /apis/config.openshift.io/v1/clusteroperators { #_apisconfigopenshiftiov1clusteroperators }
+### /apis/config.openshift.io/v1/clusteroperators { #_apisconfig_openshift_iov1clusteroperators }
 
 HTTP method
 :   ```
@@ -243,7 +243,7 @@ Description
 | 202 - Accepted     | [`ClusterOperator`](clusteroperator-config-openshift-io-v1.md#clusteroperator-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                        |
 
-### /apis/config.openshift.io/v1/clusteroperators/{name} { #_apisconfigopenshiftiov1clusteroperators_name }
+### /apis/config.openshift.io/v1/clusteroperators/{name} { #_apisconfig_openshift_iov1clusteroperatorsname }
 
 **Global path parameters**
 
@@ -347,7 +347,7 @@ Description
 | 201 - Created      | [`ClusterOperator`](clusteroperator-config-openshift-io-v1.md#clusteroperator-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                        |
 
-### /apis/config.openshift.io/v1/clusteroperators/{name}/status { #_apisconfigopenshiftiov1clusteroperators_name_status }
+### /apis/config.openshift.io/v1/clusteroperators/{name}/status { #_apisconfig_openshift_iov1clusteroperatorsnamestatus }
 
 **Global path parameters**
 

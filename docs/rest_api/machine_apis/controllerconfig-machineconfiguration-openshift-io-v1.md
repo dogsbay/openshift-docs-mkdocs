@@ -65,7 +65,7 @@ Required
 | `infra`                          | `object`          | infra holds the infrastructure details                                                                                                                                                                                                                                                                                              |
 | `internalRegistryPullSecret`     | \`\`              | internalRegistryPullSecret is the pull secret for the internal registry, used by rpm-ostree to pull images from the internal registry if present                                                                                                                                                                                    |
 | `ipFamilies`                     | `string`          | ipFamilies indicates the IP families in use by the cluster network                                                                                                                                                                                                                                                                  |
-| `kubeAPIServerServingCAData`     | `string`          | kubeAPIServerServingCAData managed Kubelet to API Server Cert... Rotated automatically                                                                                                                                                                                                                                              |
+| `kubeAPIServerServingCAData`     | `string`          | kubeAPIServerServingCAData managed Kubelet to API Server Cert…​ Rotated automatically                                                                                                                                                                                                                                               |
 | `network`                        | \`\`              | network contains additional network related information                                                                                                                                                                                                                                                                             |
 | `networkType`                    | `string`          | networkType holds the type of network the cluster is using XXX: this is temporary and will be dropped as soon as possible in favor of a better support to start network related services the proper way. Nobody is also changing this once the cluster is up and running the first time, so, disallow regeneration if this changes. |
 | `osImageURL`                     | `string`          | osImageURL is the old-format container image that contains the OS update payload.                                                                                                                                                                                                                                                   |
@@ -75,7 +75,7 @@ Required
 | `releaseImage`                   | `string`          | releaseImage is the image used when installing the cluster                                                                                                                                                                                                                                                                          |
 | `rootCAData`                     | `string`          | rootCAData specifies the root CA data                                                                                                                                                                                                                                                                                               |
 
-### .spec.dns { #_specdns }
+### .spec.dns { #_spec_dns }
 
 Description
 :   dns holds the cluster dns details
@@ -96,7 +96,7 @@ Required
 | `kind`       | `string`                                                                      | kind is a string value representing the type of this object. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds |
 | `metadata`   | [`ObjectMeta`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-ObjectMeta) | Standard object’s metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata                                                   |
 
-### .spec.imageRegistryBundleData { #_specimageregistrybundledata }
+### .spec.imageRegistryBundleData { #_spec_imageregistrybundledata }
 
 Description
 :   imageRegistryBundleData is the ImageRegistryData
@@ -106,7 +106,7 @@ Type
     `array`
     ```
 
-### .spec.imageRegistryBundleData\[\] { #_specimageregistrybundledata }
+### .spec.imageRegistryBundleData\[\] { #_spec_imageregistrybundledata_2 }
 
 Description
 :   ImageRegistryBundle contains information for writing image registry certificates
@@ -125,7 +125,7 @@ Required
 | `data`   | `string` | data holds the contents of the bundle that will be written to the file location |
 | `file`   | `string` | file holds the name of the file where the bundle will be written to disk        |
 
-### .spec.imageRegistryBundleUserData { #_specimageregistrybundleuserdata }
+### .spec.imageRegistryBundleUserData { #_spec_imageregistrybundleuserdata }
 
 Description
 :   imageRegistryBundleUserData is Image Registry Data provided by the user
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .spec.imageRegistryBundleUserData\[\] { #_specimageregistrybundleuserdata }
+### .spec.imageRegistryBundleUserData\[\] { #_spec_imageregistrybundleuserdata_2 }
 
 Description
 :   ImageRegistryBundle contains information for writing image registry certificates
@@ -154,7 +154,7 @@ Required
 | `data`   | `string` | data holds the contents of the bundle that will be written to the file location |
 | `file`   | `string` | file holds the name of the file where the bundle will be written to disk        |
 
-### .spec.infra { #_specinfra }
+### .spec.infra { #_spec_infra }
 
 Description
 :   infra holds the infrastructure details
@@ -175,7 +175,7 @@ Required
 | `kind`       | `string`                                                                      | kind is a string value representing the type of this object. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds |
 | `metadata`   | [`ObjectMeta`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-ObjectMeta) | Standard object’s metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata                                                   |
 
-### .spec.pullSecret { #_specpullsecret }
+### .spec.pullSecret { #_spec_pullsecret }
 
 Description
 :   pullSecret is the default pull secret that needs to be installed on all machines.
@@ -213,7 +213,7 @@ Type
 | `controllerCertificates[]` | `object`  | ControllerCertificate contains info about a specific cert.                                                                 |
 | `observedGeneration`       | `integer` | observedGeneration represents the generation observed by the controller.                                                   |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions represents the latest available observations of current state.
@@ -223,7 +223,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   ControllerConfigStatusCondition contains condition information for ControllerConfigStatus
@@ -245,7 +245,7 @@ Required
 | `status`             | `string` | status of the condition, one of True, False, Unknown.                                                       |
 | `type`               | `string` | type specifies the state of the operator’s reconciliation functionality.                                    |
 
-### .status.controllerCertificates { #_statuscontrollercertificates }
+### .status.controllerCertificates { #_status_controllercertificates }
 
 Description
 :   controllerCertificates represents the latest available observations of the automatically rotating certificates in the MCO.
@@ -255,7 +255,7 @@ Type
     `array`
     ```
 
-### .status.controllerCertificates\[\] { #_statuscontrollercertificates }
+### .status.controllerCertificates\[\] { #_status_controllercertificates_2 }
 
 Description
 :   ControllerCertificate contains info about a specific cert.
@@ -301,7 +301,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ControllerConfig
     - `PUT`: replace status of the specified ControllerConfig
 
-### /apis/machineconfiguration.openshift.io/v1/controllerconfigs { #_apismachineconfigurationopenshiftiov1controllerconfigs }
+### /apis/machineconfiguration.openshift.io/v1/controllerconfigs { #_apismachineconfiguration_openshift_iov1controllerconfigs }
 
 HTTP method
 :   ```
@@ -369,7 +369,7 @@ Description
 | 202 - Accepted     | [`ControllerConfig`](controllerconfig-machineconfiguration-openshift-io-v1.md#controllerconfig-machineconfiguration-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                       |
 
-### /apis/machineconfiguration.openshift.io/v1/controllerconfigs/{name} { #_apismachineconfigurationopenshiftiov1controllerconfigs_name }
+### /apis/machineconfiguration.openshift.io/v1/controllerconfigs/{name} { #_apismachineconfiguration_openshift_iov1controllerconfigsname }
 
 **Global path parameters**
 
@@ -473,7 +473,7 @@ Description
 | 201 - Created      | [`ControllerConfig`](controllerconfig-machineconfiguration-openshift-io-v1.md#controllerconfig-machineconfiguration-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                       |
 
-### /apis/machineconfiguration.openshift.io/v1/controllerconfigs/{name}/status { #_apismachineconfigurationopenshiftiov1controllerconfigs_name_status }
+### /apis/machineconfiguration.openshift.io/v1/controllerconfigs/{name}/status { #_apismachineconfiguration_openshift_iov1controllerconfigsnamestatus }
 
 **Global path parameters**
 

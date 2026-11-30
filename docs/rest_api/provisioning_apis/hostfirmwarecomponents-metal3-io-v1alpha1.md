@@ -40,7 +40,7 @@ Required
 | `updates`   | `array`  |                                                         |
 | `updates[]` | `object` | FirmwareUpdate defines a firmware update specification. |
 
-### .spec.updates { #_specupdates }
+### .spec.updates { #_spec_updates }
 
 Description
 
@@ -49,7 +49,7 @@ Type
     `array`
     ```
 
-### .spec.updates\[\] { #_specupdates }
+### .spec.updates\[\] { #_spec_updates_2 }
 
 Description
 :   FirmwareUpdate defines a firmware update specification.
@@ -88,7 +88,7 @@ Type
 | `updates`      | `array`  | Updates is the list of all firmware components that should be updated they are specified via name and url fields. |
 | `updates[]`    | `object` | FirmwareUpdate defines a firmware update specification.                                                           |
 
-### .status.components { #_statuscomponents }
+### .status.components { #_status_components }
 
 Description
 :   Components is the list of all available firmware components and their information.
@@ -98,7 +98,7 @@ Type
     `array`
     ```
 
-### .status.components\[\] { #_statuscomponents }
+### .status.components\[\] { #_status_components_2 }
 
 Description
 :   FirmwareComponentStatus defines the status of a firmware component.
@@ -120,7 +120,7 @@ Required
 | `lastVersionFlashed` | `string` |             |
 | `updatedAt`          | `string` |             |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   Track whether updates stored in the spec are valid based on the schema
@@ -130,7 +130,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -156,7 +156,7 @@ Required
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.updates { #_statusupdates }
+### .status.updates { #_status_updates }
 
 Description
 :   Updates is the list of all firmware components that should be updated they are specified via name and url fields.
@@ -166,7 +166,7 @@ Type
     `array`
     ```
 
-### .status.updates\[\] { #_statusupdates }
+### .status.updates\[\] { #_status_updates_2 }
 
 Description
 :   FirmwareUpdate defines a firmware update specification.
@@ -212,7 +212,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified HostFirmwareComponents
     - `PUT`: replace status of the specified HostFirmwareComponents
 
-### /apis/metal3.io/v1alpha1/hostfirmwarecomponents { #_apismetal3iov1alpha1hostfirmwarecomponents }
+### /apis/metal3.io/v1alpha1/hostfirmwarecomponents { #_apismetal3_iov1alpha1hostfirmwarecomponents }
 
 HTTP method
 :   ```
@@ -231,7 +231,7 @@ Description
 | 200 - OK           | [`HostFirmwareComponentsList`](../objects.md#io-metal3-v1alpha1-HostFirmwareComponentsList) schema |
 | 401 - Unauthorized | Empty                                                                                              |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwarecomponents { #_apismetal3iov1alpha1namespaces_namespace_hostfirmwarecomponents }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwarecomponents { #_apismetal3_iov1alpha1namespacesnamespacehostfirmwarecomponents }
 
 HTTP method
 :   ```
@@ -299,7 +299,7 @@ Description
 | 202 - Accepted     | [`HostFirmwareComponents`](hostfirmwarecomponents-metal3-io-v1alpha1.md#hostfirmwarecomponents-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                     |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwarecomponents/{name} { #_apismetal3iov1alpha1namespaces_namespace_hostfirmwarecomponents_name }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwarecomponents/{name} { #_apismetal3_iov1alpha1namespacesnamespacehostfirmwarecomponentsname }
 
 **Global path parameters**
 
@@ -403,7 +403,7 @@ Description
 | 201 - Created      | [`HostFirmwareComponents`](hostfirmwarecomponents-metal3-io-v1alpha1.md#hostfirmwarecomponents-metal3-io-v1alpha1) schema |
 | 401 - Unauthorized | Empty                                                                                                                     |
 
-### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwarecomponents/{name}/status { #_apismetal3iov1alpha1namespaces_namespace_hostfirmwarecomponents_name_status }
+### /apis/metal3.io/v1alpha1/namespaces/{namespace}/hostfirmwarecomponents/{name}/status { #_apismetal3_iov1alpha1namespacesnamespacehostfirmwarecomponentsnamestatus }
 
 **Global path parameters**
 

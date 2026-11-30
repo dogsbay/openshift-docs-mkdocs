@@ -235,7 +235,7 @@ The following procedure restricts the default Ingress Controller from servicing 
 
 !!! warning
 
-    You must keep all of OpenShift Container Platform's administration routes on the same Ingress Controller. Therefore, avoid adding additional selectors to the default Ingress Controller that exclude these essential routes.
+    You must keep all of OpenShift Container Platform’s administration routes on the same Ingress Controller. Therefore, avoid adding additional selectors to the default Ingress Controller that exclude these essential routes.
 
 **Prerequisites**
 

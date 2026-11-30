@@ -51,7 +51,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind OAuthClientAuthorization. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/oauth.openshift.io/v1/oauthclientauthorizations { #_apisoauthopenshiftiov1oauthclientauthorizations }
+### /apis/oauth.openshift.io/v1/oauthclientauthorizations { #_apisoauth_openshift_iov1oauthclientauthorizations }
 
 HTTP method
 :   ```
@@ -125,7 +125,7 @@ Description
 | 202 - Accepted     | [`OAuthClientAuthorization`](oauthclientauthorization-oauth-openshift-io-v1.md#oauthclientauthorization-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                 |
 
-### /apis/oauth.openshift.io/v1/watch/oauthclientauthorizations { #_apisoauthopenshiftiov1watchoauthclientauthorizations }
+### /apis/oauth.openshift.io/v1/watch/oauthclientauthorizations { #_apisoauth_openshift_iov1watchoauthclientauthorizations }
 
 HTTP method
 :   ```
@@ -144,7 +144,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/oauth.openshift.io/v1/oauthclientauthorizations/{name} { #_apisoauthopenshiftiov1oauthclientauthorizations_name }
+### /apis/oauth.openshift.io/v1/oauthclientauthorizations/{name} { #_apisoauth_openshift_iov1oauthclientauthorizationsname }
 
 **Global path parameters**
 
@@ -249,7 +249,7 @@ Description
 | 201 - Created      | [`OAuthClientAuthorization`](oauthclientauthorization-oauth-openshift-io-v1.md#oauthclientauthorization-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                 |
 
-### /apis/oauth.openshift.io/v1/watch/oauthclientauthorizations/{name} { #_apisoauthopenshiftiov1watchoauthclientauthorizations_name }
+### /apis/oauth.openshift.io/v1/watch/oauthclientauthorizations/{name} { #_apisoauth_openshift_iov1watchoauthclientauthorizationsname }
 
 **Global path parameters**
 

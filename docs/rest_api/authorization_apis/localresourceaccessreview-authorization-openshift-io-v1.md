@@ -49,7 +49,7 @@ The following API endpoints are available:
 
     - `POST`: create a LocalResourceAccessReview
 
-### /apis/authorization.openshift.io/v1/namespaces/{namespace}/localresourceaccessreviews { #_apisauthorizationopenshiftiov1namespaces_namespace_localresourceaccessreviews }
+### /apis/authorization.openshift.io/v1/namespaces/{namespace}/localresourceaccessreviews { #_apisauthorization_openshift_iov1namespacesnamespacelocalresourceaccessreviews }
 
 **Global query parameters**
 

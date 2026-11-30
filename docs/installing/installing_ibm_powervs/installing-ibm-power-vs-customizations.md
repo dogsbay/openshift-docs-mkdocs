@@ -4,15 +4,15 @@ title: Installing a cluster on IBM Power Virtual Server with customizations
 
 # Installing a cluster on IBM Power Virtual Server with customizations { #installing-ibm-power-vs-customizations }
 
-To install a customized OpenShift Container Platform cluster on IBM Power(R) Virtual Server, use installer-provisioned infrastructure and adjust the `install-config.yaml` parameters before you run the installation program.
+To install a customized OpenShift Container Platform cluster on IBM Power® Virtual Server, use installer-provisioned infrastructure and adjust the `install-config.yaml` parameters before you run the installation program.
 
 ## Prerequisites { #prereqs-ibm-power-vs_installing-ibm-power-vs-customizations }
 
-Before you install a OpenShift Container Platform cluster on IBM Power(R) Virtual Server, complete the prerequisite tasks to configure your IBM Cloud(R) account, firewall, and credential utility.
+Before you install a OpenShift Container Platform cluster on IBM Power® Virtual Server, complete the prerequisite tasks to configure your IBM Cloud® account, firewall, and credential utility.
 
 - You reviewed details about the OpenShift Container Platform installation and update processes.
 - You read the documentation on selecting a cluster installation method and preparing it for users.
-- You configured an IBM Cloud(R) account to host the cluster.
+- You configured an IBM Cloud® account to host the cluster.
 - If you use a firewall, you configured it to allow the sites that your cluster requires access to.
 - You configured the `ccoctl` utility before you installed the cluster.
 
@@ -20,7 +20,7 @@ Before you install a OpenShift Container Platform cluster on IBM Power(R) Virtua
 
 - [OpenShift Container Platform installation and update](../../architecture/architecture-installation.md#architecture-installation)
 - [Selecting a cluster installation method and preparing it for users](../overview/installing-preparing.md#installing-preparing)
-- [Configuring an IBM Cloud(R) account](installing-ibm-cloud-account-power-vs.md#installing-ibm-cloud-account-power-vs)
+- [Configuring an IBM Cloud® account](installing-ibm-cloud-account-power-vs.md#installing-ibm-cloud-account-power-vs)
 - [Configuring your firewall](../install_config/configuring-firewall.md#configuring-firewall-module_configuring-firewall)
 - [Configuring the Cloud Credential Operator utility](preparing-to-install-on-ibm-power-vs.md#cco-ccoctl-configuring_preparing-to-install-on-ibm-power-vs)
 
@@ -153,7 +153,7 @@ You must set the API key you created as a global variable; the installation prog
 
 **Prerequisites**
 
-- You have created either a user API key or service ID API key for your IBM Cloud(R) account.
+- You have created either a user API key or service ID API key for your IBM Cloud® account.
 
 **Procedure**
 
@@ -227,7 +227,7 @@ You can customize the OpenShift Container Platform cluster you install on
 
 **Additional resources**
 
-- [Installation configuration parameters for IBM Power(R) Virtual Server](installation-config-parameters-ibm-power-vs.md#installation-config-parameters-ibm-power-vs)
+- [Installation configuration parameters for IBM Power® Virtual Server](installation-config-parameters-ibm-power-vs.md#installation-config-parameters-ibm-power-vs)
 
 ### Sample customized install-config.yaml file for IBM Power Virtual Server { #installation-ibm-power-vs-config-yaml_installing-ibm-power-vs-customizations }
 
@@ -398,7 +398,7 @@ Production environments can deny direct access to the internet and instead have 
 
 To install OpenShift Container Platform, the Cloud Credential Operator (CCO) must operate in manual mode. While the installation program configures the CCO for manual mode, you must specify the identity and access management secrets for your cloud provider.
 
-You can use the Cloud Credential Operator (CCO) utility (`ccoctl`) to create the required IBM Cloud(R) resources.
+You can use the Cloud Credential Operator (CCO) utility (`ccoctl`) to create the required IBM Cloud® resources.
 
 **Prerequisites**
 

@@ -39,7 +39,7 @@ Type
 | ---------- | -------- | -------------------------------------------------------- |
 | `features` | `object` | Features contains the list of configurable OLM features. |
 
-### .spec.features { #_specfeatures }
+### .spec.features { #_spec_features }
 
 Description
 :   Features contains the list of configurable OLM features.
@@ -69,7 +69,7 @@ Type
 | `conditions`   | `array`  |                                                                                      |
 | `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 
@@ -78,7 +78,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -127,7 +127,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified OLMConfig
     - `PUT`: replace status of the specified OLMConfig
 
-### /apis/operators.coreos.com/v1/olmconfigs { #_apisoperatorscoreoscomv1olmconfigs }
+### /apis/operators.coreos.com/v1/olmconfigs { #_apisoperators_coreos_comv1olmconfigs }
 
 HTTP method
 :   ```
@@ -195,7 +195,7 @@ Description
 | 202 - Accepted     | [`OLMConfig`](olmconfig-operators-coreos-com-v1.md#olmconfig-operators-coreos-com-v1) schema |
 | 401 - Unauthorized | Empty                                                                                        |
 
-### /apis/operators.coreos.com/v1/olmconfigs/{name} { #_apisoperatorscoreoscomv1olmconfigs_name }
+### /apis/operators.coreos.com/v1/olmconfigs/{name} { #_apisoperators_coreos_comv1olmconfigsname }
 
 **Global path parameters**
 
@@ -299,7 +299,7 @@ Description
 | 201 - Created      | [`OLMConfig`](olmconfig-operators-coreos-com-v1.md#olmconfig-operators-coreos-com-v1) schema |
 | 401 - Unauthorized | Empty                                                                                        |
 
-### /apis/operators.coreos.com/v1/olmconfigs/{name}/status { #_apisoperatorscoreoscomv1olmconfigs_name_status }
+### /apis/operators.coreos.com/v1/olmconfigs/{name}/status { #_apisoperators_coreos_comv1olmconfigsnamestatus }
 
 **Global path parameters**
 

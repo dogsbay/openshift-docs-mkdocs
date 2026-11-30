@@ -175,7 +175,7 @@ Two physical x86 servers host the NVIDIA BlueField-3 DPUs and act as worker node
 
     As part of the installation process, a Linux bridge named `br-ex` is automatically created on the worker node’s physical management port by using a `MachineConfig` custom resource to facilitate control-plane traffic from the DPU through the host server.
 
-### NVIDIA BlueField-3 DPUs { #_nvidia_bluefield-3_dpus }
+### NVIDIA BlueField-3 DPUs { #_nvidia_bluefield_3_dpus }
 
 One NVIDIA BlueField-3 DPU is required per worker node.
 
@@ -247,14 +247,14 @@ The base BFB is layered with the NVIDIA DOCA stack at provisioning time, and the
 | DOCA Telemetry Service (DTS) | 1.25.5                                         |
 | OVN-Kubernetes               | Delivered by the DPF OVN-Kubernetes Helm chart |
 
-### Required command-line tools { #_required_command-line_tools }
+### Required command-line tools { #_required_command_line_tools }
 
 Install the following tools on the workstation from which you run the deployment commands:
 
-- `oc` -- the OpenShift Container Platform CLI, version 4.22.
-- `helm` -- required to install the DPF Operator and related Helm charts.
-- `envsubst` -- substitutes environment variables into the manifest templates used throughout this documentation (the `envsubst < file.yaml | oc apply -f -` pattern). Provided by the `gettext` package.
-- `jq` -- parses JSON output during verification and troubleshooting.
+- `oc` — the OpenShift Container Platform CLI, version 4.22.
+- `helm` — required to install the DPF Operator and related Helm charts.
+- `envsubst` — substitutes environment variables into the manifest templates used throughout this documentation (the `envsubst < file.yaml | oc apply -f -` pattern). Provided by the `gettext` package.
+- `jq` — parses JSON output during verification and troubleshooting.
 
 ### Access requirements { #_access_requirements }
 

@@ -48,7 +48,7 @@ service DevicePlugin {
 - Nvidia official GPU device plugin
 - Solarflare device plugin
 - KubeVirt device plugins: vfio and kvm
-- Kubernetes device plugin for IBM(R) Crypto Express (CEX) cards
+- Kubernetes device plugin for IBM® Crypto Express (CEX) cards
 
 !!! note
 
@@ -67,7 +67,7 @@ service DevicePlugin {
 - [Nvidia official GPU device plugin](https://github.com/NVIDIA/k8s-device-plugin)
 - [Solarflare device plugin](https://github.com/vikaschoudhary16/sfc-device-plugin)
 - [KubeVirt device plugins: vfio and kvm](https://github.com/kubevirt/kubernetes-device-plugins)
-- [Kubernetes device plugin for IBM(R) Crypto Express (CEX) cards](https://github.com/ibm-s390-cloud/k8s-cex-dev-plugin)
+- [Kubernetes device plugin for IBM® Crypto Express (CEX) cards](https://github.com/ibm-s390-cloud/k8s-cex-dev-plugin)
 
 ## Understand the Device Manager { #nodes-pods-plugins-device-mgr_nodes-pods-device }
 

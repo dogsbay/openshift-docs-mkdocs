@@ -40,7 +40,7 @@ Type
     `array`
     ```
 
-### .parameters\[\] { #_parameters }
+### .parameters\[\] { #_parameters_2 }
 
 Description
 :   Parameter defines a name/value variable that is to be processed during the Template to Config transformation.
@@ -100,7 +100,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind Template. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/template.openshift.io/v1/templates { #_apistemplateopenshiftiov1templates }
+### /apis/template.openshift.io/v1/templates { #_apistemplate_openshift_iov1templates }
 
 HTTP method
 :   ```
@@ -119,7 +119,7 @@ Description
 | 200 - OK           | [`TemplateList`](../objects.md#com-github-openshift-api-template-v1-TemplateList) schema |
 | 401 - Unauthorized | Empty                                                                                    |
 
-### /apis/template.openshift.io/v1/watch/templates { #_apistemplateopenshiftiov1watchtemplates }
+### /apis/template.openshift.io/v1/watch/templates { #_apistemplate_openshift_iov1watchtemplates }
 
 HTTP method
 :   ```
@@ -138,7 +138,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/template.openshift.io/v1/namespaces/{namespace}/templates { #_apistemplateopenshiftiov1namespaces_namespace_templates }
+### /apis/template.openshift.io/v1/namespaces/{namespace}/templates { #_apistemplate_openshift_iov1namespacesnamespacetemplates }
 
 HTTP method
 :   ```
@@ -212,7 +212,7 @@ Description
 | 202 - Accepted     | [`Template`](template-template-openshift-io-v1.md#template-template-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                       |
 
-### /apis/template.openshift.io/v1/watch/namespaces/{namespace}/templates { #_apistemplateopenshiftiov1watchnamespaces_namespace_templates }
+### /apis/template.openshift.io/v1/watch/namespaces/{namespace}/templates { #_apistemplate_openshift_iov1watchnamespacesnamespacetemplates }
 
 HTTP method
 :   ```
@@ -231,7 +231,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/template.openshift.io/v1/namespaces/{namespace}/templates/{name} { #_apistemplateopenshiftiov1namespaces_namespace_templates_name }
+### /apis/template.openshift.io/v1/namespaces/{namespace}/templates/{name} { #_apistemplate_openshift_iov1namespacesnamespacetemplatesname }
 
 **Global path parameters**
 
@@ -336,7 +336,7 @@ Description
 | 201 - Created      | [`Template`](template-template-openshift-io-v1.md#template-template-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                       |
 
-### /apis/template.openshift.io/v1/namespaces/{namespace}/processedtemplates { #_apistemplateopenshiftiov1namespaces_namespace_processedtemplates }
+### /apis/template.openshift.io/v1/namespaces/{namespace}/processedtemplates { #_apistemplate_openshift_iov1namespacesnamespaceprocessedtemplates }
 
 **Global query parameters**
 
@@ -370,7 +370,7 @@ Description
 | 202 - Accepted     | [`Template`](template-template-openshift-io-v1.md#template-template-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                       |
 
-### /apis/template.openshift.io/v1/watch/namespaces/{namespace}/templates/{name} { #_apistemplateopenshiftiov1watchnamespaces_namespace_templates_name }
+### /apis/template.openshift.io/v1/watch/namespaces/{namespace}/templates/{name} { #_apistemplate_openshift_iov1watchnamespacesnamespacetemplatesname }
 
 **Global path parameters**
 

@@ -640,7 +640,7 @@ While the offer must be purchased in North America or EMEA, you can deploy the c
 
 Based on your subscription, the installation program dynamically generates the list of available Microsoft Azure public regions.
 
-### Supported Azure public regions { #_supported_azure_short_public_regions }
+### Supported Azure public regions { #_supported_azure_public_regions }
 
 - `australiacentral` (Australia Central)
 - `australiaeast` (Australia East)
@@ -690,7 +690,7 @@ Based on your subscription, the installation program dynamically generates the l
 - `westus2` (West US 2)
 - `westus3` (West US 3)
 
-### Supported Azure Government regions { #_supported_azure_short_government_regions }
+### Supported Azure Government regions { #_supported_azure_government_regions }
 
 Support for the following Microsoft Azure Government (MAG) regions was added in OpenShift Container Platform version 4.6:
 

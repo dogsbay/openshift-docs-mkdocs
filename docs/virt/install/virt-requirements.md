@@ -19,7 +19,7 @@ CPU requirements for OpenShift Virtualization
 
         For more information, see "Configuring a required node affinity rule" in the Additional resources section.
 
-    - Supports AMD64, Intel 64-bit (x86-64-v2), IBM Z(R) (`s390x`), or ARM64-based (`arm64` or `aarch64`) architectures and their respective CPU extensions.
+    - Supports AMD64, Intel 64-bit (x86-64-v2), IBM Z® (`s390x`), or ARM64-based (`arm64` or `aarch64`) architectures and their respective CPU extensions.
     - Intel VT-x, AMD-V, or ARM virtualization extensions are enabled, or `s390x` virtualization support is enabled.
     - NX (no execute) flag is enabled.
     - If you use `s390x` architecture, the default CPU model is set to `gen15b`. For more information, see "Configuring the default CPU model" in the Additional resources section.
@@ -223,7 +223,7 @@ Methods of configuring HA
 
         In OpenShift Container Platform clusters installed using installer-provisioned infrastructure and with a properly configured `MachineHealthCheck` resource, if a node fails the machine health check and becomes unavailable to the cluster, it is recycled. What happens next with VMs that ran on the failed node depends on a series of conditions. See the "Run strategies" documentation for more detailed information about the potential outcomes and how run strategies affect those outcomes.
 
-        Currently, installer-provisioned infrastructure is not supported on IBM Z(R).
+        Currently, installer-provisioned infrastructure is not supported on IBM Z®.
 
     - Automatic high availability for both IPI and non-IPI is available by using the **Node Health Check Operator** on the OpenShift Container Platform cluster to deploy the `NodeHealthCheck` controller. The controller identifies unhealthy nodes and uses a remediation provider, such as the Self Node Remediation Operator or Fence Agents Remediation Operator, to remediate the unhealthy nodes. For more information on remediation, fencing, and maintaining nodes, see the [Workload Availability for Red Hat OpenShift](https://access.redhat.com/documentation/en-us/workload_availability_for_red_hat_openshift) documentation.
 

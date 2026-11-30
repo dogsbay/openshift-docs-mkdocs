@@ -40,7 +40,7 @@ Type
 | `recommend`       | `array`  | Selection logic for all Tuned profiles.                                                                                                                                                    |
 | `recommend[]`     | `object` | Selection logic for a single Tuned profile.                                                                                                                                                |
 
-### .spec.profile { #_specprofile }
+### .spec.profile { #_spec_profile }
 
 Description
 :   Tuned profiles.
@@ -50,7 +50,7 @@ Type
     `array`
     ```
 
-### .spec.profile\[\] { #_specprofile }
+### .spec.profile\[\] { #_spec_profile_2 }
 
 Description
 :   A Tuned profile.
@@ -69,7 +69,7 @@ Required
 | `data`   | `string` | Specification of the Tuned profile to be consumed by the Tuned daemon. |
 | `name`   | `string` | Name of the Tuned profile to be used in the recommend section.         |
 
-### .spec.recommend { #_specrecommend }
+### .spec.recommend { #_spec_recommend }
 
 Description
 :   Selection logic for all Tuned profiles.
@@ -79,7 +79,7 @@ Type
     `array`
     ```
 
-### .spec.recommend\[\] { #_specrecommend }
+### .spec.recommend\[\] { #_spec_recommend_2 }
 
 Description
 :   Selection logic for a single Tuned profile.
@@ -102,7 +102,7 @@ Required
 | `priority`            | `integer`         | Tuned profile priority. Highest priority is 0.                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | `profile`             | `string`          | Name of the Tuned profile to recommend.                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .spec.recommend\[\].match { #_specrecommendmatch }
+### .spec.recommend\[\].match { #_spec_recommend_match }
 
 Description
 :   Rules governing application of a Tuned profile connected by logical OR operator.
@@ -112,7 +112,7 @@ Type
     `array`
     ```
 
-### .spec.recommend\[\].match\[\] { #_specrecommendmatch }
+### .spec.recommend\[\].match\[\] { #_spec_recommend_match_2 }
 
 Description
 :   Rules governing application of a Tuned profile.
@@ -132,7 +132,7 @@ Required
 | `type`   | `string`            | Match type: \[node/pod\]. If omitted, "node" is assumed.                                       |
 | `value`  | `string`            | Node or Pod label value. If omitted, the presence of label name is enough to match.            |
 
-### .spec.recommend\[\].operand { #_specrecommendoperand }
+### .spec.recommend\[\].operand { #_spec_recommend_operand }
 
 Description
 :   Optional operand configuration.
@@ -148,7 +148,7 @@ Type
 | `tunedConfig` | `object`  | Global configuration for the TuneD daemon as defined in tuned-main.conf   |
 | `verbosity`   | `integer` | klog logging verbosity                                                    |
 
-### .spec.recommend\[\].operand.tunedConfig { #_specrecommendoperandtunedconfig }
+### .spec.recommend\[\].operand.tunedConfig { #_spec_recommend_operand_tunedconfig }
 
 Description
 :   Global configuration for the TuneD daemon as defined in tuned-main.conf
@@ -177,7 +177,7 @@ Type
 | `conditions`   | `array`  | conditions represents the state of the Tuned profile                            |
 | `conditions[]` | `object` | StatusCondition represents a partial state of the per-node Profile application. |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions represents the state of the Tuned profile
@@ -187,7 +187,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   StatusCondition represents a partial state of the per-node Profile application.
@@ -237,7 +237,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Tuned
     - `PUT`: replace status of the specified Tuned
 
-### /apis/tuned.openshift.io/v1/tuneds { #_apistunedopenshiftiov1tuneds }
+### /apis/tuned.openshift.io/v1/tuneds { #_apistuned_openshift_iov1tuneds }
 
 HTTP method
 :   ```
@@ -256,7 +256,7 @@ Description
 | 200 - OK           | [`TunedList`](../objects.md#io-openshift-tuned-v1-TunedList) schema |
 | 401 - Unauthorized | Empty                                                               |
 
-### /apis/tuned.openshift.io/v1/namespaces/{namespace}/tuneds { #_apistunedopenshiftiov1namespaces_namespace_tuneds }
+### /apis/tuned.openshift.io/v1/namespaces/{namespace}/tuneds { #_apistuned_openshift_iov1namespacesnamespacetuneds }
 
 HTTP method
 :   ```
@@ -324,7 +324,7 @@ Description
 | 202 - Accepted     | [`Tuned`](tuned-tuned-openshift-io-v1.md#tuned-tuned-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/tuned.openshift.io/v1/namespaces/{namespace}/tuneds/{name} { #_apistunedopenshiftiov1namespaces_namespace_tuneds_name }
+### /apis/tuned.openshift.io/v1/namespaces/{namespace}/tuneds/{name} { #_apistuned_openshift_iov1namespacesnamespacetunedsname }
 
 **Global path parameters**
 
@@ -428,7 +428,7 @@ Description
 | 201 - Created      | [`Tuned`](tuned-tuned-openshift-io-v1.md#tuned-tuned-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                        |
 
-### /apis/tuned.openshift.io/v1/namespaces/{namespace}/tuneds/{name}/status { #_apistunedopenshiftiov1namespaces_namespace_tuneds_name_status }
+### /apis/tuned.openshift.io/v1/namespaces/{namespace}/tuneds/{name}/status { #_apistuned_openshift_iov1namespacesnamespacetunedsnamestatus }
 
 **Global path parameters**
 

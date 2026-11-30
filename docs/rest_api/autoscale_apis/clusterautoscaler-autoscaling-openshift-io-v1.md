@@ -47,7 +47,7 @@ Type
 | `scaleUp`                     | `object`         | Configuration of scale up operation                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `skipNodesWithLocalStorage`   | `boolean`        | Enables/Disables `--skip-nodes-with-local-storage` CA feature flag. If true cluster autoscaler will never delete nodes with pods with local storage, e.g. EmptyDir or HostPath. true by default at autoscaler                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
-### .spec.resourceLimits { #_specresourcelimits }
+### .spec.resourceLimits { #_spec_resourcelimits }
 
 Description
 :   Constraints of autoscaling resources
@@ -65,7 +65,7 @@ Type
 | `maxNodesTotal` | `integer` | Maximum number of nodes in all node groups. Cluster autoscaler will not grow the cluster beyond this number.                                                                                              |
 | `memory`        | `object`  | Minimum and maximum number of GiB of memory in cluster, in the format &lt;min>:&lt;max>. Cluster autoscaler will not scale the cluster beyond these numbers.                                              |
 
-### .spec.resourceLimits.cores { #_specresourcelimitscores }
+### .spec.resourceLimits.cores { #_spec_resourcelimits_cores }
 
 Description
 :   Minimum and maximum number of cores in cluster, in the format &lt;min>:&lt;max>. Cluster autoscaler will not scale the cluster beyond these numbers.
@@ -84,7 +84,7 @@ Required
 | `max`    | `integer` |             |
 | `min`    | `integer` |             |
 
-### .spec.resourceLimits.gpus { #_specresourcelimitsgpus }
+### .spec.resourceLimits.gpus { #_spec_resourcelimits_gpus }
 
 Description
 :   Minimum and maximum number of different GPUs in cluster, in the format &lt;gpu_type>:&lt;min>:&lt;max>. Cluster autoscaler will not scale the cluster beyond these numbers. Can be passed multiple times.
@@ -94,7 +94,7 @@ Type
     `array`
     ```
 
-### .spec.resourceLimits.gpus\[\] { #_specresourcelimitsgpus }
+### .spec.resourceLimits.gpus\[\] { #_spec_resourcelimits_gpus_2 }
 
 Description
 
@@ -114,7 +114,7 @@ Required
 | `min`    | `integer` |                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | `type`   | `string`  | The type of GPU to associate with the minimum and maximum limits. This value is used by the Cluster Autoscaler to identify Nodes that will have GPU capacity by searching for it as a label value on the Node objects. For example, Nodes that carry the label key `cluster-api/accelerator` with the label value being the same as the Type field will be counted towards the resource limits by the Cluster Autoscaler. |
 
-### .spec.resourceLimits.memory { #_specresourcelimitsmemory }
+### .spec.resourceLimits.memory { #_spec_resourcelimits_memory }
 
 Description
 :   Minimum and maximum number of GiB of memory in cluster, in the format &lt;min>:&lt;max>. Cluster autoscaler will not scale the cluster beyond these numbers.
@@ -133,7 +133,7 @@ Required
 | `max`    | `integer` |             |
 | `min`    | `integer` |             |
 
-### .spec.scaleDown { #_specscaledown }
+### .spec.scaleDown { #_spec_scaledown }
 
 Description
 :   Configuration of scale down operation
@@ -156,7 +156,7 @@ Required
 | `unneededTime`                | `string`  | How long a node should be unneeded before it is eligible for scale down                                                                |
 | `utilizationThreshold`        | `string`  | Node utilization level, defined as sum of requested resources divided by capacity, below which a node can be considered for scale down |
 
-### .spec.scaleUp { #_specscaleup }
+### .spec.scaleUp { #_spec_scaleup }
 
 Description
 :   Configuration of scale up operation
@@ -203,7 +203,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ClusterAutoscaler
     - `PUT`: replace status of the specified ClusterAutoscaler
 
-### /apis/autoscaling.openshift.io/v1/clusterautoscalers { #_apisautoscalingopenshiftiov1clusterautoscalers }
+### /apis/autoscaling.openshift.io/v1/clusterautoscalers { #_apisautoscaling_openshift_iov1clusterautoscalers }
 
 HTTP method
 :   ```
@@ -271,7 +271,7 @@ Description
 | 202 - Accepted     | [`ClusterAutoscaler`](clusterautoscaler-autoscaling-openshift-io-v1.md#clusterautoscaler-autoscaling-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                        |
 
-### /apis/autoscaling.openshift.io/v1/clusterautoscalers/{name} { #_apisautoscalingopenshiftiov1clusterautoscalers_name }
+### /apis/autoscaling.openshift.io/v1/clusterautoscalers/{name} { #_apisautoscaling_openshift_iov1clusterautoscalersname }
 
 **Global path parameters**
 
@@ -375,7 +375,7 @@ Description
 | 201 - Created      | [`ClusterAutoscaler`](clusterautoscaler-autoscaling-openshift-io-v1.md#clusterautoscaler-autoscaling-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                        |
 
-### /apis/autoscaling.openshift.io/v1/clusterautoscalers/{name}/status { #_apisautoscalingopenshiftiov1clusterautoscalers_name_status }
+### /apis/autoscaling.openshift.io/v1/clusterautoscalers/{name}/status { #_apisautoscaling_openshift_iov1clusterautoscalersnamestatus }
 
 **Global path parameters**
 

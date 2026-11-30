@@ -89,7 +89,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind Event. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/events.k8s.io/v1/events { #_apiseventsk8siov1events }
+### /apis/events.k8s.io/v1/events { #_apisevents_k8s_iov1events }
 
 HTTP method
 :   ```
@@ -108,7 +108,7 @@ Description
 | 200 - OK           | [`EventList`](../objects.md#io-k8s-api-events-v1-EventList) schema |
 | 401 - Unauthorized | Empty                                                              |
 
-### /apis/events.k8s.io/v1/watch/events { #_apiseventsk8siov1watchevents }
+### /apis/events.k8s.io/v1/watch/events { #_apisevents_k8s_iov1watchevents }
 
 HTTP method
 :   ```
@@ -127,7 +127,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/events.k8s.io/v1/namespaces/{namespace}/events { #_apiseventsk8siov1namespaces_namespace_events }
+### /apis/events.k8s.io/v1/namespaces/{namespace}/events { #_apisevents_k8s_iov1namespacesnamespaceevents }
 
 HTTP method
 :   ```
@@ -201,7 +201,7 @@ Description
 | 202 - Accepted     | [`Event`](event-events-k8s-io-v1.md#event-events-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                              |
 
-### /apis/events.k8s.io/v1/watch/namespaces/{namespace}/events { #_apiseventsk8siov1watchnamespaces_namespace_events }
+### /apis/events.k8s.io/v1/watch/namespaces/{namespace}/events { #_apisevents_k8s_iov1watchnamespacesnamespaceevents }
 
 HTTP method
 :   ```
@@ -220,7 +220,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/events.k8s.io/v1/namespaces/{namespace}/events/{name} { #_apiseventsk8siov1namespaces_namespace_events_name }
+### /apis/events.k8s.io/v1/namespaces/{namespace}/events/{name} { #_apisevents_k8s_iov1namespacesnamespaceeventsname }
 
 **Global path parameters**
 
@@ -325,7 +325,7 @@ Description
 | 201 - Created      | [`Event`](event-events-k8s-io-v1.md#event-events-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                              |
 
-### /apis/events.k8s.io/v1/watch/namespaces/{namespace}/events/{name} { #_apiseventsk8siov1watchnamespaces_namespace_events_name }
+### /apis/events.k8s.io/v1/watch/namespaces/{namespace}/events/{name} { #_apisevents_k8s_iov1watchnamespacesnamespaceeventsname }
 
 **Global path parameters**
 

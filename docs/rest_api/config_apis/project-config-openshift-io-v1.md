@@ -42,7 +42,7 @@ Type
 | `projectRequestMessage`  | `string` | projectRequestMessage is the string presented to a user if they are unable to request a project via the projectrequest api endpoint                                                                                                   |
 | `projectRequestTemplate` | `object` | projectRequestTemplate is the template to use for creating projects in response to projectrequest. This must point to a template in 'openshift-config' namespace. It is optional. If it is not specified, a default template is used. |
 
-### .spec.projectRequestTemplate { #_specprojectrequesttemplate }
+### .spec.projectRequestTemplate { #_spec_projectrequesttemplate }
 
 Description
 :   projectRequestTemplate is the template to use for creating projects in response to projectrequest. This must point to a template in 'openshift-config' namespace. It is optional. If it is not specified, a default template is used.
@@ -89,7 +89,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Project
     - `PUT`: replace status of the specified Project
 
-### /apis/config.openshift.io/v1/projects { #_apisconfigopenshiftiov1projects }
+### /apis/config.openshift.io/v1/projects { #_apisconfig_openshift_iov1projects }
 
 HTTP method
 :   ```
@@ -157,7 +157,7 @@ Description
 | 202 - Accepted     | [`Project`](project-config-openshift-io-v1.md#project-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/config.openshift.io/v1/projects/{name} { #_apisconfigopenshiftiov1projects_name }
+### /apis/config.openshift.io/v1/projects/{name} { #_apisconfig_openshift_iov1projectsname }
 
 **Global path parameters**
 
@@ -261,7 +261,7 @@ Description
 | 201 - Created      | [`Project`](project-config-openshift-io-v1.md#project-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/config.openshift.io/v1/projects/{name}/status { #_apisconfigopenshiftiov1projects_name_status }
+### /apis/config.openshift.io/v1/projects/{name}/status { #_apisconfig_openshift_iov1projectsnamestatus }
 
 **Global path parameters**
 

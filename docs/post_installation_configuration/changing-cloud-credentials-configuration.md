@@ -261,7 +261,7 @@ To rotate the key, you delete the existing key on your cluster, which causes the
       --body ${TEMPDIR}/jwks.new.json
     ```
 
-### Rotating Google Cloud OIDC bound service account signer keys { #_rotating_gcp_short_oidc_bound_service_account_signer_keys }
+### Rotating Google Cloud OIDC bound service account signer keys { #_rotating_google_cloud_oidc_bound_service_account_signer_keys }
 
 You can rotate the bound service account signer key for an OpenShift Container Platform cluster on Google Cloud that uses the Cloud Credential Operator (CCO) in manual mode with GCP Workload Identity.
 
@@ -478,7 +478,7 @@ To rotate the key, you delete the existing key on your cluster, which causes the
           --jwk-json-path=${TEMPDIR}/jwks.new.json
         ```
 
-### Rotating Azure OIDC bound service account signer keys { #_rotating_azure_short_oidc_bound_service_account_signer_keys }
+### Rotating Azure OIDC bound service account signer keys { #_rotating_azure_oidc_bound_service_account_signer_keys }
 
 You can rotate the bound service account signer key for an OpenShift Container Platform cluster on Microsoft Azure that uses the Cloud Credential Operator (CCO) in manual mode with Microsoft Entra Workload ID.
 

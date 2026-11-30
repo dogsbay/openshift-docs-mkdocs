@@ -5,7 +5,7 @@ title: "Eviction [policy/v1]"
 # Eviction \[policy/v1\] { #eviction-policy-v1 }
 
 Description
-:   Eviction evicts a pod from its node subject to certain policies and safety constraints. This is a subresource of Pod.  A request to cause such an eviction is created by POSTing to .../pods/&lt;pod name>/evictions.
+:   Eviction evicts a pod from its node subject to certain policies and safety constraints. This is a subresource of Pod.  A request to cause such an eviction is created by POSTing to …​/pods/&lt;pod name>/evictions.
 
 Type
 :   ```
@@ -29,7 +29,7 @@ The following API endpoints are available:
 
     - `POST`: create eviction of a Pod
 
-### /api/v1/namespaces/{namespace}/pods/{name}/eviction { #_apiv1namespaces_namespace_pods_name_eviction }
+### /api/v1/namespaces/{namespace}/pods/{name}/eviction { #_apiv1namespacesnamespacepodsnameeviction }
 
 **Global path parameters**
 

@@ -40,7 +40,7 @@ Required
 | `profile`   | `array`  | Tuned profiles.  |
 | `profile[]` | `object` | A Tuned profile. |
 
-### .spec.config { #_specconfig }
+### .spec.config { #_spec_config }
 
 Description
 
@@ -60,7 +60,7 @@ Required
 | `tunedProfile` | `string`  | TuneD profile to apply                                                                                        |
 | `verbosity`    | `integer` | klog logging verbosity                                                                                        |
 
-### .spec.config.tunedConfig { #_specconfigtunedconfig }
+### .spec.config.tunedConfig { #_spec_config_tunedconfig }
 
 Description
 :   Global configuration for the TuneD daemon as defined in tuned-main.conf
@@ -74,7 +74,7 @@ Type
 | ---------------- | --------- | ------------------------------------------------------------------------- |
 | `reapply_sysctl` | `boolean` | turn reapply_sysctl functionality on/off for the TuneD daemon: true/false |
 
-### .spec.profile { #_specprofile }
+### .spec.profile { #_spec_profile }
 
 Description
 :   Tuned profiles.
@@ -84,7 +84,7 @@ Type
     `array`
     ```
 
-### .spec.profile\[\] { #_specprofile }
+### .spec.profile\[\] { #_spec_profile_2 }
 
 Description
 :   A Tuned profile.
@@ -123,7 +123,7 @@ Required
 | `observedGeneration` | `integer` | If set, this represents the .metadata.generation that the conditions were set based upon. |
 | `tunedProfile`       | `string`  | the current profile in use by the Tuned daemon                                            |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions represents the state of the per-node Profile application
@@ -133,7 +133,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   StatusCondition represents a partial state of the per-node Profile application.
@@ -183,7 +183,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Profile
     - `PUT`: replace status of the specified Profile
 
-### /apis/tuned.openshift.io/v1/profiles { #_apistunedopenshiftiov1profiles }
+### /apis/tuned.openshift.io/v1/profiles { #_apistuned_openshift_iov1profiles }
 
 HTTP method
 :   ```
@@ -202,7 +202,7 @@ Description
 | 200 - OK           | [`ProfileList`](../objects.md#io-openshift-tuned-v1-ProfileList) schema |
 | 401 - Unauthorized | Empty                                                                   |
 
-### /apis/tuned.openshift.io/v1/namespaces/{namespace}/profiles { #_apistunedopenshiftiov1namespaces_namespace_profiles }
+### /apis/tuned.openshift.io/v1/namespaces/{namespace}/profiles { #_apistuned_openshift_iov1namespacesnamespaceprofiles }
 
 HTTP method
 :   ```
@@ -270,7 +270,7 @@ Description
 | 202 - Accepted     | [`Profile`](profile-tuned-openshift-io-v1.md#profile-tuned-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                              |
 
-### /apis/tuned.openshift.io/v1/namespaces/{namespace}/profiles/{name} { #_apistunedopenshiftiov1namespaces_namespace_profiles_name }
+### /apis/tuned.openshift.io/v1/namespaces/{namespace}/profiles/{name} { #_apistuned_openshift_iov1namespacesnamespaceprofilesname }
 
 **Global path parameters**
 
@@ -374,7 +374,7 @@ Description
 | 201 - Created      | [`Profile`](profile-tuned-openshift-io-v1.md#profile-tuned-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                              |
 
-### /apis/tuned.openshift.io/v1/namespaces/{namespace}/profiles/{name}/status { #_apistunedopenshiftiov1namespaces_namespace_profiles_name_status }
+### /apis/tuned.openshift.io/v1/namespaces/{namespace}/profiles/{name}/status { #_apistuned_openshift_iov1namespacesnamespaceprofilesnamestatus }
 
 **Global path parameters**
 

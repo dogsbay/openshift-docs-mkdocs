@@ -71,7 +71,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind BrokerTemplateInstance. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/template.openshift.io/v1/brokertemplateinstances { #_apistemplateopenshiftiov1brokertemplateinstances }
+### /apis/template.openshift.io/v1/brokertemplateinstances { #_apistemplate_openshift_iov1brokertemplateinstances }
 
 HTTP method
 :   ```
@@ -145,7 +145,7 @@ Description
 | 202 - Accepted     | [`BrokerTemplateInstance`](brokertemplateinstance-template-openshift-io-v1.md#brokertemplateinstance-template-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                 |
 
-### /apis/template.openshift.io/v1/watch/brokertemplateinstances { #_apistemplateopenshiftiov1watchbrokertemplateinstances }
+### /apis/template.openshift.io/v1/watch/brokertemplateinstances { #_apistemplate_openshift_iov1watchbrokertemplateinstances }
 
 HTTP method
 :   ```
@@ -164,7 +164,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/template.openshift.io/v1/brokertemplateinstances/{name} { #_apistemplateopenshiftiov1brokertemplateinstances_name }
+### /apis/template.openshift.io/v1/brokertemplateinstances/{name} { #_apistemplate_openshift_iov1brokertemplateinstancesname }
 
 **Global path parameters**
 
@@ -269,7 +269,7 @@ Description
 | 201 - Created      | [`BrokerTemplateInstance`](brokertemplateinstance-template-openshift-io-v1.md#brokertemplateinstance-template-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                 |
 
-### /apis/template.openshift.io/v1/watch/brokertemplateinstances/{name} { #_apistemplateopenshiftiov1watchbrokertemplateinstances_name }
+### /apis/template.openshift.io/v1/watch/brokertemplateinstances/{name} { #_apistemplate_openshift_iov1watchbrokertemplateinstancesname }
 
 **Global path parameters**
 

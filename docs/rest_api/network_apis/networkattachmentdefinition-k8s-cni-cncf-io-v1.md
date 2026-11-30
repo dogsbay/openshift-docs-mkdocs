@@ -56,7 +56,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified NetworkAttachmentDefinition
     - `PUT`: replace the specified NetworkAttachmentDefinition
 
-### /apis/k8s.cni.cncf.io/v1/network-attachment-definitions { #_apisk8scnicncfiov1network-attachment-definitions }
+### /apis/k8s.cni.cncf.io/v1/network-attachment-definitions { #_apisk8s_cni_cncf_iov1network_attachment_definitions }
 
 HTTP method
 :   ```
@@ -75,7 +75,7 @@ Description
 | 200 - OK           | [`NetworkAttachmentDefinitionList`](../objects.md#io-cncf-cni-k8s-v1-NetworkAttachmentDefinitionList) schema |
 | 401 - Unauthorized | Empty                                                                                                        |
 
-### /apis/k8s.cni.cncf.io/v1/namespaces/{namespace}/network-attachment-definitions { #_apisk8scnicncfiov1namespaces_namespace_network-attachment-definitions }
+### /apis/k8s.cni.cncf.io/v1/namespaces/{namespace}/network-attachment-definitions { #_apisk8s_cni_cncf_iov1namespacesnamespacenetwork_attachment_definitions }
 
 HTTP method
 :   ```
@@ -143,7 +143,7 @@ Description
 | 202 - Accepted     | [`NetworkAttachmentDefinition`](networkattachmentdefinition-k8s-cni-cncf-io-v1.md#networkattachmentdefinition-k8s-cni-cncf-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                    |
 
-### /apis/k8s.cni.cncf.io/v1/namespaces/{namespace}/network-attachment-definitions/{name} { #_apisk8scnicncfiov1namespaces_namespace_network-attachment-definitions_name }
+### /apis/k8s.cni.cncf.io/v1/namespaces/{namespace}/network-attachment-definitions/{name} { #_apisk8s_cni_cncf_iov1namespacesnamespacenetwork_attachment_definitionsname }
 
 **Global path parameters**
 

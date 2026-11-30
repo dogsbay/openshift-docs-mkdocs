@@ -58,7 +58,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind OAuthAccessToken. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/oauth.openshift.io/v1/oauthaccesstokens { #_apisoauthopenshiftiov1oauthaccesstokens }
+### /apis/oauth.openshift.io/v1/oauthaccesstokens { #_apisoauth_openshift_iov1oauthaccesstokens }
 
 HTTP method
 :   ```
@@ -132,7 +132,7 @@ Description
 | 202 - Accepted     | [`OAuthAccessToken`](oauthaccesstoken-oauth-openshift-io-v1.md#oauthaccesstoken-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                         |
 
-### /apis/oauth.openshift.io/v1/watch/oauthaccesstokens { #_apisoauthopenshiftiov1watchoauthaccesstokens }
+### /apis/oauth.openshift.io/v1/watch/oauthaccesstokens { #_apisoauth_openshift_iov1watchoauthaccesstokens }
 
 HTTP method
 :   ```
@@ -151,7 +151,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/oauth.openshift.io/v1/oauthaccesstokens/{name} { #_apisoauthopenshiftiov1oauthaccesstokens_name }
+### /apis/oauth.openshift.io/v1/oauthaccesstokens/{name} { #_apisoauth_openshift_iov1oauthaccesstokensname }
 
 **Global path parameters**
 
@@ -256,7 +256,7 @@ Description
 | 201 - Created      | [`OAuthAccessToken`](oauthaccesstoken-oauth-openshift-io-v1.md#oauthaccesstoken-oauth-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                         |
 
-### /apis/oauth.openshift.io/v1/watch/oauthaccesstokens/{name} { #_apisoauthopenshiftiov1watchoauthaccesstokens_name }
+### /apis/oauth.openshift.io/v1/watch/oauthaccesstokens/{name} { #_apisoauth_openshift_iov1watchoauthaccesstokensname }
 
 **Global path parameters**
 

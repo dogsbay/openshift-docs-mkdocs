@@ -62,7 +62,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified TestExtensionAdmission
     - `PUT`: replace status of the specified TestExtensionAdmission
 
-### /apis/testextension.redhat.io/v1/testextensionadmissions { #_apistestextensionredhatiov1testextensionadmissions }
+### /apis/testextension.redhat.io/v1/testextensionadmissions { #_apistestextension_redhat_iov1testextensionadmissions }
 
 HTTP method
 :   ```
@@ -130,7 +130,7 @@ Description
 | 202 - Accepted     | [`TestExtensionAdmission`](testextensionadmission-testextension-redhat-io-v1.md#testextensionadmission-testextension-redhat-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                     |
 
-### /apis/testextension.redhat.io/v1/testextensionadmissions/{name} { #_apistestextensionredhatiov1testextensionadmissions_name }
+### /apis/testextension.redhat.io/v1/testextensionadmissions/{name} { #_apistestextension_redhat_iov1testextensionadmissionsname }
 
 **Global path parameters**
 
@@ -234,7 +234,7 @@ Description
 | 201 - Created      | [`TestExtensionAdmission`](testextensionadmission-testextension-redhat-io-v1.md#testextensionadmission-testextension-redhat-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                     |
 
-### /apis/testextension.redhat.io/v1/testextensionadmissions/{name}/status { #_apistestextensionredhatiov1testextensionadmissions_name_status }
+### /apis/testextension.redhat.io/v1/testextensionadmissions/{name}/status { #_apistestextension_redhat_iov1testextensionadmissionsnamestatus }
 
 **Global path parameters**
 

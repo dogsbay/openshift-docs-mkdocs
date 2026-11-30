@@ -47,7 +47,7 @@ Required
 | `strategy`                | `object`                                                                            | DeploymentStrategy describes how to replace existing pods with new ones.                                                                                                                                                                                                                                                                                                       |
 | `template`                | [`PodTemplateSpec`](../objects.md#io-k8s-api-core-v1-PodTemplateSpec)               | Template describes the pods that will be created. The only allowed template.spec.restartPolicy value is "Always".                                                                                                                                                                                                                                                              |
 
-### .spec.strategy { #_specstrategy }
+### .spec.strategy { #_spec_strategy }
 
 Description
 :   DeploymentStrategy describes how to replace existing pods with new ones.
@@ -62,7 +62,7 @@ Type
 | `rollingUpdate` | `object` | Spec to control the desired behavior of rolling update.                                                                                                                                                                                                                                                                               |
 | `type`          | `string` | Type of deployment. Can be "Recreate" or "RollingUpdate". Default is RollingUpdate.<br>Possible enum values:  - `"Recreate"` Kill all existing pods before creating new ones.  - `"RollingUpdate"` Replace the old ReplicaSets by new one using rolling update i.e gradually scale down the old ReplicaSets and scale up the new one. |
 
-### .spec.strategy.rollingUpdate { #_specstrategyrollingupdate }
+### .spec.strategy.rollingUpdate { #_spec_strategy_rollingupdate }
 
 Description
 :   Spec to control the desired behavior of rolling update.
@@ -100,7 +100,7 @@ Type
 | `unavailableReplicas` | `integer` | Total number of unavailable pods targeted by this deployment. This is the total number of pods that are still required for the deployment to have 100% available capacity. They may either be pods that are running but not yet available or pods that still have not been created.                            |
 | `updatedReplicas`     | `integer` | Total number of non-terminating pods targeted by this deployment that have the desired template spec.                                                                                                                                                                                                          |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   Represents the latest available observations of a deployment’s current state.
@@ -110,7 +110,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   DeploymentCondition describes the state of a deployment at a certain point.
@@ -210,7 +210,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apps/v1/namespaces/{namespace}/deployments { #_apisappsv1namespaces_namespace_deployments }
+### /apis/apps/v1/namespaces/{namespace}/deployments { #_apisappsv1namespacesnamespacedeployments }
 
 HTTP method
 :   ```
@@ -284,7 +284,7 @@ Description
 | 202 - Accepted     | [`Deployment`](deployment-apps-v1.md#deployment-apps-v1) schema |
 | 401 - Unauthorized | Empty                                                           |
 
-### /apis/apps/v1/watch/namespaces/{namespace}/deployments { #_apisappsv1watchnamespaces_namespace_deployments }
+### /apis/apps/v1/watch/namespaces/{namespace}/deployments { #_apisappsv1watchnamespacesnamespacedeployments }
 
 HTTP method
 :   ```
@@ -303,7 +303,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apps/v1/namespaces/{namespace}/deployments/{name} { #_apisappsv1namespaces_namespace_deployments_name }
+### /apis/apps/v1/namespaces/{namespace}/deployments/{name} { #_apisappsv1namespacesnamespacedeploymentsname }
 
 **Global path parameters**
 
@@ -408,7 +408,7 @@ Description
 | 201 - Created      | [`Deployment`](deployment-apps-v1.md#deployment-apps-v1) schema |
 | 401 - Unauthorized | Empty                                                           |
 
-### /apis/apps/v1/watch/namespaces/{namespace}/deployments/{name} { #_apisappsv1watchnamespaces_namespace_deployments_name }
+### /apis/apps/v1/watch/namespaces/{namespace}/deployments/{name} { #_apisappsv1watchnamespacesnamespacedeploymentsname }
 
 **Global path parameters**
 
@@ -433,7 +433,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apps/v1/namespaces/{namespace}/deployments/{name}/status { #_apisappsv1namespaces_namespace_deployments_name_status }
+### /apis/apps/v1/namespaces/{namespace}/deployments/{name}/status { #_apisappsv1namespacesnamespacedeploymentsnamestatus }
 
 **Global path parameters**
 

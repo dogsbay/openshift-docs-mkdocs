@@ -41,7 +41,7 @@ Type
 | `repositoryDigestMirrors`   | `array`  | repositoryDigestMirrors allows images referenced by image digests in pods to be pulled from alternative mirrored repository locations. The image pull specification provided to the pod will be compared to the source locations described in RepositoryDigestMirrors and the image may be pulled down from any of the mirrors in the list instead of the specified repository allowing administrators to choose a potentially faster mirror. To pull image from mirrors by tags, should set the "allowMirrorByTags".<br>Each “source” repository is treated independently; configurations for different “source” repositories don’t interact.<br>If the "mirrors" is not specified, the image will continue to be pulled from the specified repository in the pull spec.<br>When multiple policies are defined for the same “source” repository, the sets of defined mirrors will be merged together, preserving the relative order of the mirrors, if possible. For example, if policy A has mirrors `a, b, c` and policy B has mirrors `c, d, e`, the mirrors will be used in the order `a, b, c, d, e`.  If the orders of mirror entries conflict (e.g. `a, b` vs. `b, a`) the configuration is not rejected but the resulting order is unspecified. |
 | `repositoryDigestMirrors[]` | `object` | RepositoryDigestMirrors holds cluster-wide information about how to handle mirrors in the registries config.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-### .spec.repositoryDigestMirrors { #_specrepositorydigestmirrors }
+### .spec.repositoryDigestMirrors { #_spec_repositorydigestmirrors }
 
 Description
 :   repositoryDigestMirrors allows images referenced by image digests in pods to be pulled from alternative mirrored repository locations. The image pull specification provided to the pod will be compared to the source locations described in RepositoryDigestMirrors and the image may be pulled down from any of the mirrors in the list instead of the specified repository allowing administrators to choose a potentially faster mirror. To pull image from mirrors by tags, should set the "allowMirrorByTags".
@@ -57,7 +57,7 @@ Type
     `array`
     ```
 
-### .spec.repositoryDigestMirrors\[\] { #_specrepositorydigestmirrors }
+### .spec.repositoryDigestMirrors\[\] { #_spec_repositorydigestmirrors_2 }
 
 Description
 :   RepositoryDigestMirrors holds cluster-wide information about how to handle mirrors in the registries config.
@@ -99,7 +99,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ImageContentPolicy
     - `PUT`: replace status of the specified ImageContentPolicy
 
-### /apis/config.openshift.io/v1/imagecontentpolicies { #_apisconfigopenshiftiov1imagecontentpolicies }
+### /apis/config.openshift.io/v1/imagecontentpolicies { #_apisconfig_openshift_iov1imagecontentpolicies }
 
 HTTP method
 :   ```
@@ -167,7 +167,7 @@ Description
 | 202 - Accepted     | [`ImageContentPolicy`](imagecontentpolicy-config-openshift-io-v1.md#imagecontentpolicy-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                 |
 
-### /apis/config.openshift.io/v1/imagecontentpolicies/{name} { #_apisconfigopenshiftiov1imagecontentpolicies_name }
+### /apis/config.openshift.io/v1/imagecontentpolicies/{name} { #_apisconfig_openshift_iov1imagecontentpoliciesname }
 
 **Global path parameters**
 
@@ -271,7 +271,7 @@ Description
 | 201 - Created      | [`ImageContentPolicy`](imagecontentpolicy-config-openshift-io-v1.md#imagecontentpolicy-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                 |
 
-### /apis/config.openshift.io/v1/imagecontentpolicies/{name}/status { #_apisconfigopenshiftiov1imagecontentpolicies_name_status }
+### /apis/config.openshift.io/v1/imagecontentpolicies/{name}/status { #_apisconfig_openshift_iov1imagecontentpoliciesnamestatus }
 
 **Global path parameters**
 

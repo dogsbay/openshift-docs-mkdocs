@@ -4,7 +4,7 @@ title: Template APIs
 
 # Template APIs { #template-apis }
 
-## BrokerTemplateInstance \[template.openshift.io/v1\] { #_brokertemplateinstance_templateopenshiftiov1 }
+## BrokerTemplateInstance \[template.openshift.io/v1\] { #_brokertemplateinstance_template_openshift_iov1 }
 
 Description
 :   BrokerTemplateInstance holds the service broker-related state associated with a TemplateInstance.  BrokerTemplateInstance is part of an experimental API.
@@ -26,7 +26,7 @@ Type
     `object`
     ```
 
-## Template \[template.openshift.io/v1\] { #_template_templateopenshiftiov1 }
+## Template \[template.openshift.io/v1\] { #_template_template_openshift_iov1 }
 
 Description
 :   Template contains the inputs needed to produce a Config.
@@ -38,7 +38,7 @@ Type
     `object`
     ```
 
-## TemplateInstance \[template.openshift.io/v1\] { #_templateinstance_templateopenshiftiov1 }
+## TemplateInstance \[template.openshift.io/v1\] { #_templateinstance_template_openshift_iov1 }
 
 Description
 :   TemplateInstance requests and records the instantiation of a Template. TemplateInstance is part of an experimental API.

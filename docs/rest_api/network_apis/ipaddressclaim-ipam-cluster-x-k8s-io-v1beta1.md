@@ -40,7 +40,7 @@ Required
 | `clusterName` | `string` | clusterName is the name of the Cluster this object belongs to.                 |
 | `poolRef`     | `object` | poolRef is a reference to the pool from which an IP address should be created. |
 
-### .spec.poolRef { #_specpoolref }
+### .spec.poolRef { #_spec_poolref }
 
 Description
 :   poolRef is a reference to the pool from which an IP address should be created.
@@ -77,7 +77,7 @@ Type
 | `conditions[]` | `object` | Condition defines an observation of a Cluster API resource operational state.                                     |
 | `v1beta2`      | `object` | v1beta2 groups all the fields that will be added or modified in IPAddressClaim’s status with the V1Beta2 version. |
 
-### .status.addressRef { #_statusaddressref }
+### .status.addressRef { #_status_addressref }
 
 Description
 :   addressRef is a reference to the address that was created for this claim.
@@ -91,7 +91,7 @@ Type
 | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `name`   | `string` | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions summarises the current state of the IPAddressClaim
@@ -101,7 +101,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition defines an observation of a Cluster API resource operational state.
@@ -125,7 +125,7 @@ Required
 | `status`             | `string` | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                             |
 | `type`               | `string` | type of condition in CamelCase or in foo.example.com/CamelCase. Many .condition.type values are consistent across resources like Available, but because arbitrary conditions can be useful (see .node.status.conditions), the ability to deconflict is important. |
 
-### .status.v1beta2 { #_statusv1beta2 }
+### .status.v1beta2 { #_status_v1beta2 }
 
 Description
 :   v1beta2 groups all the fields that will be added or modified in IPAddressClaim’s status with the V1Beta2 version.
@@ -140,7 +140,7 @@ Type
 | `conditions`   | `array`  | conditions represents the observations of a IPAddressClaim’s current state.          |
 | `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. |
 
-### .status.v1beta2.conditions { #_statusv1beta2conditions }
+### .status.v1beta2.conditions { #_status_v1beta2_conditions }
 
 Description
 :   conditions represents the observations of a IPAddressClaim’s current state.
@@ -150,7 +150,7 @@ Type
     `array`
     ```
 
-### .status.v1beta2.conditions\[\] { #_statusv1beta2conditions }
+### .status.v1beta2.conditions\[\] { #_status_v1beta2_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -203,7 +203,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified IPAddressClaim
     - `PUT`: replace status of the specified IPAddressClaim
 
-### /apis/ipam.cluster.x-k8s.io/v1beta1/ipaddressclaims { #_apisipamclusterx-k8siov1beta1ipaddressclaims }
+### /apis/ipam.cluster.x-k8s.io/v1beta1/ipaddressclaims { #_apisipam_cluster_x_k8s_iov1beta1ipaddressclaims }
 
 HTTP method
 :   ```
@@ -222,7 +222,7 @@ Description
 | 200 - OK           | [`IPAddressClaimList`](../objects.md#io-x-k8s-cluster-ipam-v1beta1-IPAddressClaimList) schema |
 | 401 - Unauthorized | Empty                                                                                         |
 
-### /apis/ipam.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/ipaddressclaims { #_apisipamclusterx-k8siov1beta1namespaces_namespace_ipaddressclaims }
+### /apis/ipam.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/ipaddressclaims { #_apisipam_cluster_x_k8s_iov1beta1namespacesnamespaceipaddressclaims }
 
 HTTP method
 :   ```
@@ -290,7 +290,7 @@ Description
 | 202 - Accepted     | [`IPAddressClaim`](ipaddressclaim-ipam-cluster-x-k8s-io-v1beta1.md#ipaddressclaim-ipam-cluster-x-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                   |
 
-### /apis/ipam.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/ipaddressclaims/{name} { #_apisipamclusterx-k8siov1beta1namespaces_namespace_ipaddressclaims_name }
+### /apis/ipam.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/ipaddressclaims/{name} { #_apisipam_cluster_x_k8s_iov1beta1namespacesnamespaceipaddressclaimsname }
 
 **Global path parameters**
 
@@ -394,7 +394,7 @@ Description
 | 201 - Created      | [`IPAddressClaim`](ipaddressclaim-ipam-cluster-x-k8s-io-v1beta1.md#ipaddressclaim-ipam-cluster-x-k8s-io-v1beta1) schema |
 | 401 - Unauthorized | Empty                                                                                                                   |
 
-### /apis/ipam.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/ipaddressclaims/{name}/status { #_apisipamclusterx-k8siov1beta1namespaces_namespace_ipaddressclaims_name_status }
+### /apis/ipam.cluster.x-k8s.io/v1beta1/namespaces/{namespace}/ipaddressclaims/{name}/status { #_apisipam_cluster_x_k8s_iov1beta1namespacesnamespaceipaddressclaimsnamestatus }
 
 **Global path parameters**
 

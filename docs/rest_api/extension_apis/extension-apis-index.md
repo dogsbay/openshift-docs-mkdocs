@@ -4,7 +4,7 @@ title: Extension APIs
 
 # Extension APIs { #extension-apis }
 
-## APIService \[apiregistration.k8s.io/v1\] { #_apiservice_apiregistrationk8siov1 }
+## APIService \[apiregistration.k8s.io/v1\] { #_apiservice_apiregistration_k8s_iov1 }
 
 Description
 :   APIService represents a server for a particular GroupVersion. Name must be "version.group".
@@ -14,7 +14,7 @@ Type
     `object`
     ```
 
-## CustomResourceDefinition \[apiextensions.k8s.io/v1\] { #_customresourcedefinition_apiextensionsk8siov1 }
+## CustomResourceDefinition \[apiextensions.k8s.io/v1\] { #_customresourcedefinition_apiextensions_k8s_iov1 }
 
 Description
 :   CustomResourceDefinition represents a resource that should be exposed on the API server.  Its name MUST be in the format <.spec.name>.<.spec.group>.
@@ -24,7 +24,7 @@ Type
     `object`
     ```
 
-## MutatingWebhookConfiguration \[admissionregistration.k8s.io/v1\] { #_mutatingwebhookconfiguration_admissionregistrationk8siov1 }
+## MutatingWebhookConfiguration \[admissionregistration.k8s.io/v1\] { #_mutatingwebhookconfiguration_admissionregistration_k8s_iov1 }
 
 Description
 :   MutatingWebhookConfiguration describes the configuration of and admission webhook that accept or reject and may change the object.
@@ -34,7 +34,7 @@ Type
     `object`
     ```
 
-## TestExtensionAdmission \[testextension.redhat.io/v1\] { #_testextensionadmission_testextensionredhatiov1 }
+## TestExtensionAdmission \[testextension.redhat.io/v1\] { #_testextensionadmission_testextension_redhat_iov1 }
 
 Description
 :   TestExtensionAdmission controls which ImageStreams are permitted to provide extension test binaries
@@ -44,7 +44,7 @@ Type
     `object`
     ```
 
-## ValidatingAdmissionPolicy \[admissionregistration.k8s.io/v1\] { #_validatingadmissionpolicy_admissionregistrationk8siov1 }
+## ValidatingAdmissionPolicy \[admissionregistration.k8s.io/v1\] { #_validatingadmissionpolicy_admissionregistration_k8s_iov1 }
 
 Description
 :   ValidatingAdmissionPolicy describes the definition of an admission validation policy that accepts or rejects an object without changing it.
@@ -54,7 +54,7 @@ Type
     `object`
     ```
 
-## ValidatingAdmissionPolicyBinding \[admissionregistration.k8s.io/v1\] { #_validatingadmissionpolicybinding_admissionregistrationk8siov1 }
+## ValidatingAdmissionPolicyBinding \[admissionregistration.k8s.io/v1\] { #_validatingadmissionpolicybinding_admissionregistration_k8s_iov1 }
 
 Description
 :   ValidatingAdmissionPolicyBinding binds the ValidatingAdmissionPolicy with paramerized resources. ValidatingAdmissionPolicyBinding and parameter CRDs together define how cluster administrators configure policies for clusters.
@@ -68,7 +68,7 @@ Type
     `object`
     ```
 
-## ValidatingWebhookConfiguration \[admissionregistration.k8s.io/v1\] { #_validatingwebhookconfiguration_admissionregistrationk8siov1 }
+## ValidatingWebhookConfiguration \[admissionregistration.k8s.io/v1\] { #_validatingwebhookconfiguration_admissionregistration_k8s_iov1 }
 
 Description
 :   ValidatingWebhookConfiguration describes the configuration of and admission webhook that accept or reject and object without changing it.

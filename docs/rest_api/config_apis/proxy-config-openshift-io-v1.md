@@ -45,7 +45,7 @@ Type
 | `readinessEndpoints` | `array (string)` | readinessEndpoints is a list of endpoints used to verify readiness of the proxy.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | `trustedCA`          | `object`         | trustedCA is a reference to a ConfigMap containing a CA certificate bundle. The trustedCA field should only be consumed by a proxy validator. The validator is responsible for reading the certificate bundle from the required key "ca-bundle.crt", merging it with the system default trust bundle, and writing the merged trust bundle to a ConfigMap named "trusted-ca-bundle" in the "openshift-config-managed" namespace. Clients that expect to make proxy connections must use the trusted-ca-bundle for all HTTPS requests to the proxy, and may use the trusted-ca-bundle for non-proxy HTTPS requests as well.<br>The namespace for the ConfigMap referenced by trustedCA is "openshift-config". Here is an example ConfigMap (in yaml):<br>apiVersion: v1 kind: ConfigMap metadata:  name: user-ca-bundle  namespace: openshift-config  data:    ca-bundle.crt: \|      -----BEGIN CERTIFICATE-----      Custom CA certificate bundle.      -----END CERTIFICATE----- |
 
-### .spec.trustedCA { #_spectrustedca }
+### .spec.trustedCA { #_spec_trustedca }
 
 Description
 :   trustedCA is a reference to a ConfigMap containing a CA certificate bundle. The trustedCA field should only be consumed by a proxy validator. The validator is responsible for reading the certificate bundle from the required key "ca-bundle.crt", merging it with the system default trust bundle, and writing the merged trust bundle to a ConfigMap named "trusted-ca-bundle" in the "openshift-config-managed" namespace. Clients that expect to make proxy connections must use the trusted-ca-bundle for all HTTPS requests to the proxy, and may use the trusted-ca-bundle for non-proxy HTTPS requests as well.
@@ -105,7 +105,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified Proxy
     - `PUT`: replace status of the specified Proxy
 
-### /apis/config.openshift.io/v1/proxies { #_apisconfigopenshiftiov1proxies }
+### /apis/config.openshift.io/v1/proxies { #_apisconfig_openshift_iov1proxies }
 
 HTTP method
 :   ```
@@ -173,7 +173,7 @@ Description
 | 202 - Accepted     | [`Proxy`](proxy-config-openshift-io-v1.md#proxy-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                          |
 
-### /apis/config.openshift.io/v1/proxies/{name} { #_apisconfigopenshiftiov1proxies_name }
+### /apis/config.openshift.io/v1/proxies/{name} { #_apisconfig_openshift_iov1proxiesname }
 
 **Global path parameters**
 
@@ -277,7 +277,7 @@ Description
 | 201 - Created      | [`Proxy`](proxy-config-openshift-io-v1.md#proxy-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                          |
 
-### /apis/config.openshift.io/v1/proxies/{name}/status { #_apisconfigopenshiftiov1proxies_name_status }
+### /apis/config.openshift.io/v1/proxies/{name}/status { #_apisconfig_openshift_iov1proxiesnamestatus }
 
 **Global path parameters**
 

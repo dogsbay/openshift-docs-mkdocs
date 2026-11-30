@@ -152,7 +152,7 @@ Configure the following ports on both the front and back of the load balancers:
 
     If you are deploying a three-node cluster with zero compute nodes, the Ingress Controller pods run on the control plane nodes. In three-node cluster deployments, you must configure your application Ingress load balancer to route HTTP and HTTPS traffic to the control plane nodes.
 
-#### Example load balancer configuration for clusters that are deployed with user-managed load balancers { #_example_load_balancer_configuration_for_clusters_that_are_deployed_with_user-managed_load_balancers }
+#### Example load balancer configuration for clusters that are deployed with user-managed load balancers { #_example_load_balancer_configuration_for_clusters_that_are_deployed_with_user_managed_load_balancers }
 
 This section provides an example API and application Ingress load balancer configuration that meets the load balancing requirements for clusters that are deployed with user-managed load balancers. The sample is an `/etc/haproxy/haproxy.cfg` configuration for an HAProxy load balancer. The example is not meant to provide advice for choosing one load balancing solution over another.
 

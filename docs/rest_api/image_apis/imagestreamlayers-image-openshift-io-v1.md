@@ -40,7 +40,7 @@ Type
     `object`
     ```
 
-### .blobs{} { #_blobs }
+### .blobs{} { #_blobs_2 }
 
 Description
 :   ImageLayerData contains metadata about an image layer.
@@ -69,7 +69,7 @@ Type
     `object`
     ```
 
-### .images{} { #_images }
+### .images{} { #_images_2 }
 
 Description
 :   ImageBlobReferences describes the blob references within an image.
@@ -94,7 +94,7 @@ The following API endpoints are available:
 
     - `GET`: read layers of the specified ImageStream
 
-### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams/{name}/layers { #_apisimageopenshiftiov1namespaces_namespace_imagestreams_name_layers }
+### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams/{name}/layers { #_apisimage_openshift_iov1namespacesnamespaceimagestreamsnamelayers }
 
 **Global path parameters**
 

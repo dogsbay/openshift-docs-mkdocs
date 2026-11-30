@@ -80,7 +80,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind RuntimeClass. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/node.k8s.io/v1/runtimeclasses { #_apisnodek8siov1runtimeclasses }
+### /apis/node.k8s.io/v1/runtimeclasses { #_apisnode_k8s_iov1runtimeclasses }
 
 HTTP method
 :   ```
@@ -154,7 +154,7 @@ Description
 | 202 - Accepted     | [`RuntimeClass`](runtimeclass-node-k8s-io-v1.md#runtimeclass-node-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                               |
 
-### /apis/node.k8s.io/v1/watch/runtimeclasses { #_apisnodek8siov1watchruntimeclasses }
+### /apis/node.k8s.io/v1/watch/runtimeclasses { #_apisnode_k8s_iov1watchruntimeclasses }
 
 HTTP method
 :   ```
@@ -173,7 +173,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/node.k8s.io/v1/runtimeclasses/{name} { #_apisnodek8siov1runtimeclasses_name }
+### /apis/node.k8s.io/v1/runtimeclasses/{name} { #_apisnode_k8s_iov1runtimeclassesname }
 
 **Global path parameters**
 
@@ -278,7 +278,7 @@ Description
 | 201 - Created      | [`RuntimeClass`](runtimeclass-node-k8s-io-v1.md#runtimeclass-node-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                               |
 
-### /apis/node.k8s.io/v1/watch/runtimeclasses/{name} { #_apisnodek8siov1watchruntimeclasses_name }
+### /apis/node.k8s.io/v1/watch/runtimeclasses/{name} { #_apisnode_k8s_iov1watchruntimeclassesname }
 
 **Global path parameters**
 

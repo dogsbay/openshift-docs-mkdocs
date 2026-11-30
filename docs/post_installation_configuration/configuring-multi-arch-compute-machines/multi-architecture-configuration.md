@@ -120,9 +120,9 @@ To create a cluster with multi-architecture compute machines with different inst
 - [Creating a cluster with multi-architecture compute machines on AWS](creating-multi-arch-compute-nodes-aws.md#creating-multi-arch-compute-nodes-aws)
 - [Creating a cluster with multi-architecture compute machines on Google Cloud](creating-multi-arch-compute-nodes-google-cloud.md#creating-multi-arch-compute-nodes-google-cloud)
 - [Creating a cluster with multi-architecture compute machines on bare metal, IBM Power, or IBM Z](creating-multi-arch-compute-nodes-bare-metal.md#creating-multi-arch-compute-nodes-bare-metal)
-- [Creating a cluster with multi-architecture compute machines on IBM Z(R) and IBM(R) LinuxONE with z/VM](creating-multi-arch-compute-nodes-ibm-z.md#creating-multi-arch-compute-nodes-ibm-z)
-- [Creating a cluster with multi-architecture compute machines on IBM Z(R) and IBM(R) LinuxONE with RHEL KVM](creating-multi-arch-compute-nodes-ibm-z-kvm.md#creating-multi-arch-compute-nodes-ibm-z-kvm)
-- [Creating a cluster with multi-architecture compute machines on IBM Power(R)](creating-multi-arch-compute-nodes-ibm-power.md#creating-multi-arch-compute-nodes-ibm-power)
+- [Creating a cluster with multi-architecture compute machines on IBM Z® and IBM® LinuxONE with z/VM](creating-multi-arch-compute-nodes-ibm-z.md#creating-multi-arch-compute-nodes-ibm-z)
+- [Creating a cluster with multi-architecture compute machines on IBM Z® and IBM® LinuxONE with RHEL KVM](creating-multi-arch-compute-nodes-ibm-z-kvm.md#creating-multi-arch-compute-nodes-ibm-z-kvm)
+- [Creating a cluster with multi-architecture compute machines on IBM Power®](creating-multi-arch-compute-nodes-ibm-power.md#creating-multi-arch-compute-nodes-ibm-power)
 
 ## Verifying cluster compatibility { #multi-architecture-verifying-cluster-compatibility_multi-architecture-configuration }
 

@@ -64,7 +64,7 @@ Type
 | `readyReplicas`           | `integer` | readyReplicas indicates how many replicas are ready and at the desired state                                            |
 | `version`                 | `string`  | version is the level this availability applies to                                                                       |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions is a list of conditions and their status
@@ -74,7 +74,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -97,7 +97,7 @@ Required
 | `status`             | `string` | status of the condition, one of True, False, Unknown.                                                                                                                                                                                 |
 | `type`               | `string` | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                       |
 
-### .status.generations { #_statusgenerations }
+### .status.generations { #_status_generations }
 
 Description
 :   generations are used to determine when an item needs to be reconciled or has changed in a way that needs a reaction.
@@ -107,7 +107,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_statusgenerations }
+### .status.generations\[\] { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.
@@ -155,7 +155,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified OpenShiftControllerManager
     - `PUT`: replace status of the specified OpenShiftControllerManager
 
-### /apis/operator.openshift.io/v1/openshiftcontrollermanagers { #_apisoperatoropenshiftiov1openshiftcontrollermanagers }
+### /apis/operator.openshift.io/v1/openshiftcontrollermanagers { #_apisoperator_openshift_iov1openshiftcontrollermanagers }
 
 HTTP method
 :   ```
@@ -223,7 +223,7 @@ Description
 | 202 - Accepted     | [`OpenShiftControllerManager`](openshiftcontrollermanager-operator-openshift-io-v1.md#openshiftcontrollermanager-operator-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                             |
 
-### /apis/operator.openshift.io/v1/openshiftcontrollermanagers/{name} { #_apisoperatoropenshiftiov1openshiftcontrollermanagers_name }
+### /apis/operator.openshift.io/v1/openshiftcontrollermanagers/{name} { #_apisoperator_openshift_iov1openshiftcontrollermanagersname }
 
 **Global path parameters**
 
@@ -327,7 +327,7 @@ Description
 | 201 - Created      | [`OpenShiftControllerManager`](openshiftcontrollermanager-operator-openshift-io-v1.md#openshiftcontrollermanager-operator-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                             |
 
-### /apis/operator.openshift.io/v1/openshiftcontrollermanagers/{name}/status { #_apisoperatoropenshiftiov1openshiftcontrollermanagers_name_status }
+### /apis/operator.openshift.io/v1/openshiftcontrollermanagers/{name}/status { #_apisoperator_openshift_iov1openshiftcontrollermanagersnamestatus }
 
 **Global path parameters**
 

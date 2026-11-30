@@ -59,7 +59,7 @@ Type
 | `featureGates`   | `array`  | featureGates contains a list of enabled and disabled featureGates that are keyed by payloadVersion. Operators other than the CVO and cluster-config-operator, must read the .status.featureGates, locate the version they are managing, find the enabled/disabled featuregates and make the operand and operator match. The enabled/disabled values for a particular version may change during the life of the cluster as various .spec.featureSet values are selected. Operators may choose to restart their processes to pick up these changes, but remembering past enable/disable lists is beyond the scope of this API and is the responsibility of individual operators. Only featureGates with .version in the ClusterVersion.status will be present in this list. |
 | `featureGates[]` | `object` |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   conditions represent the observations of the current state. Known .status.conditions.type are: "DeterminationDegraded"
@@ -69,7 +69,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -95,7 +95,7 @@ Required
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.featureGates { #_statusfeaturegates }
+### .status.featureGates { #_status_featuregates }
 
 Description
 :   featureGates contains a list of enabled and disabled featureGates that are keyed by payloadVersion. Operators other than the CVO and cluster-config-operator, must read the .status.featureGates, locate the version they are managing, find the enabled/disabled featuregates and make the operand and operator match. The enabled/disabled values for a particular version may change during the life of the cluster as various .spec.featureSet values are selected. Operators may choose to restart their processes to pick up these changes, but remembering past enable/disable lists is beyond the scope of this API and is the responsibility of individual operators. Only featureGates with .version in the ClusterVersion.status will be present in this list.
@@ -105,7 +105,7 @@ Type
     `array`
     ```
 
-### .status.featureGates\[\] { #_statusfeaturegates }
+### .status.featureGates\[\] { #_status_featuregates_2 }
 
 Description
 
@@ -125,7 +125,7 @@ Required
 | `enabled[]`  | `object` |                                                                                                              |
 | `version`    | `string` | version matches the version provided by the ClusterVersion and in the ClusterOperator.Status.Versions field. |
 
-### .status.featureGates\[\].disabled { #_statusfeaturegatesdisabled }
+### .status.featureGates\[\].disabled { #_status_featuregates_disabled }
 
 Description
 :   disabled is a list of all feature gates that are disabled in the cluster for the named version.
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.featureGates\[\].disabled\[\] { #_statusfeaturegatesdisabled }
+### .status.featureGates\[\].disabled\[\] { #_status_featuregates_disabled_2 }
 
 Description
 
@@ -151,7 +151,7 @@ Required
 | -------- | -------- | ------------------------------------ |
 | `name`   | `string` | name is the name of the FeatureGate. |
 
-### .status.featureGates\[\].enabled { #_statusfeaturegatesenabled }
+### .status.featureGates\[\].enabled { #_status_featuregates_enabled }
 
 Description
 :   enabled is a list of all feature gates that are enabled in the cluster for the named version.
@@ -161,7 +161,7 @@ Type
     `array`
     ```
 
-### .status.featureGates\[\].enabled\[\] { #_statusfeaturegatesenabled }
+### .status.featureGates\[\].enabled\[\] { #_status_featuregates_enabled_2 }
 
 Description
 
@@ -200,7 +200,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified FeatureGate
     - `PUT`: replace status of the specified FeatureGate
 
-### /apis/config.openshift.io/v1/featuregates { #_apisconfigopenshiftiov1featuregates }
+### /apis/config.openshift.io/v1/featuregates { #_apisconfig_openshift_iov1featuregates }
 
 HTTP method
 :   ```
@@ -268,7 +268,7 @@ Description
 | 202 - Accepted     | [`FeatureGate`](featuregate-config-openshift-io-v1.md#featuregate-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                            |
 
-### /apis/config.openshift.io/v1/featuregates/{name} { #_apisconfigopenshiftiov1featuregates_name }
+### /apis/config.openshift.io/v1/featuregates/{name} { #_apisconfig_openshift_iov1featuregatesname }
 
 **Global path parameters**
 
@@ -372,7 +372,7 @@ Description
 | 201 - Created      | [`FeatureGate`](featuregate-config-openshift-io-v1.md#featuregate-config-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                            |
 
-### /apis/config.openshift.io/v1/featuregates/{name}/status { #_apisconfigopenshiftiov1featuregates_name_status }
+### /apis/config.openshift.io/v1/featuregates/{name}/status { #_apisconfig_openshift_iov1featuregatesnamestatus }
 
 **Global path parameters**
 

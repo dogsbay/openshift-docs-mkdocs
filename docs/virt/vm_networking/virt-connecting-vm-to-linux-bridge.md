@@ -68,7 +68,7 @@ You can configure a Linux bridge network for live migration or external access t
 
         !!! note
 
-            To create the NNCP manifest for a Linux bridge using Open Systems Adapter (OSA) with IBM Z(R), you must disable VLAN filtering by the setting the `rx-vlan-filter` to `false` in the `NodeNetworkConfigurationPolicy` manifest.
+            To create the NNCP manifest for a Linux bridge using Open Systems Adapter (OSA) with IBM Z®, you must disable VLAN filtering by the setting the `rx-vlan-filter` to `false` in the `NodeNetworkConfigurationPolicy` manifest.
 
             Alternatively, if you have SSH access to the node, you can disable VLAN filtering by running the following command:
 
@@ -110,7 +110,7 @@ Use the OpenShift Container Platform web console to create a `NetworkAttachmentD
 
     !!! note
 
-        Open Systems Adapter (OSA) interfaces on IBM Z(R) do not support VLAN filtering and drop VLAN-tagged traffic. Avoid using VLAN-tagged `NetworkAttachmentDefinitions` with OSA interfaces.
+        Open Systems Adapter (OSA) interfaces on IBM Z® do not support VLAN filtering and drop VLAN-tagged traffic. Avoid using VLAN-tagged `NetworkAttachmentDefinitions` with OSA interfaces.
 
 7. Optional: Select **MAC Spoof Check** to enable MAC spoof filtering. This feature provides security against a MAC spoofing attack by allowing only a single MAC address to exit the pod.
 
@@ -177,7 +177,7 @@ The NAD and the VM must be in the same namespace.
 
     !!! note
 
-        OSA interfaces on IBM Z(R) do not support VLAN filtering and VLAN-tagged traffic is dropped. Avoid using VLAN-tagged NADs with OSA interfaces.
+        OSA interfaces on IBM Z® do not support VLAN filtering and VLAN-tagged traffic is dropped. Avoid using VLAN-tagged NADs with OSA interfaces.
 
     - `metadata.name` defines the name for the `NetworkAttachmentDefinition` object.
     - `metadata.annotations.k8s.v1.cni.cncf.io/resourceName` is optional and defines the annotation key-value pair for node selection for the bridge configured on some nodes. If you add this annotation to your network attachment definition, your virtual machine instances will only run on the nodes that have the defined bridge connected.
@@ -390,7 +390,7 @@ You can configure a virtual machine (VM) network interface for a bridge network 
 
     !!! note
 
-        When running OpenShift Virtualization on IBM Z(R) using OSA, RoCE, or HiperSockets interfaces, you must register the MAC address of the device. For more information, see [OSA interface traffic forwarding](https://www.ibm.com/docs/en/linux-on-systems?topic=choices-osa-interface-traffic-forwarding) (IBM documentation).
+        When running OpenShift Virtualization on IBM Z® using OSA, RoCE, or HiperSockets interfaces, you must register the MAC address of the device. For more information, see [OSA interface traffic forwarding](https://www.ibm.com/docs/en/linux-on-systems?topic=choices-osa-interface-traffic-forwarding) (IBM documentation).
 
 **Additional resources**
 

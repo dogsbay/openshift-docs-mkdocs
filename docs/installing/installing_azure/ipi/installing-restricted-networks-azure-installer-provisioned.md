@@ -530,8 +530,8 @@ To ensure that your OpenShift Container Platform cluster runs as expected, each 
 
     - x86-64 architecture requires x86-64-v2 ISA
     - ARM64 architecture requires ARMv8.0-A ISA
-    - ppc64le architecture requires IBM(R) Power9 ISA
-    - s390x architecture requires IBM(R) z14 ISA
+    - ppc64le architecture requires IBM® Power9 ISA
+    - s390x architecture requires IBM® z14 ISA
 
     For more information, see [Architectures](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.8_release_notes/index#architectures) in the RHEL documentation.
 

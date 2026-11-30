@@ -47,7 +47,7 @@ Type
     `array`
     ```
 
-### .rules\[\] { #_rules }
+### .rules\[\] { #_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.
@@ -93,7 +93,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind ClusterRole. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/rbac.authorization.k8s.io/v1/clusterroles { #_apisrbacauthorizationk8siov1clusterroles }
+### /apis/rbac.authorization.k8s.io/v1/clusterroles { #_apisrbac_authorization_k8s_iov1clusterroles }
 
 HTTP method
 :   ```
@@ -167,7 +167,7 @@ Description
 | 202 - Accepted     | [`ClusterRole`](clusterrole-rbac-authorization-k8s-io-v1.md#clusterrole-rbac-authorization-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                        |
 
-### /apis/rbac.authorization.k8s.io/v1/watch/clusterroles { #_apisrbacauthorizationk8siov1watchclusterroles }
+### /apis/rbac.authorization.k8s.io/v1/watch/clusterroles { #_apisrbac_authorization_k8s_iov1watchclusterroles }
 
 HTTP method
 :   ```
@@ -186,7 +186,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/rbac.authorization.k8s.io/v1/clusterroles/{name} { #_apisrbacauthorizationk8siov1clusterroles_name }
+### /apis/rbac.authorization.k8s.io/v1/clusterroles/{name} { #_apisrbac_authorization_k8s_iov1clusterrolesname }
 
 **Global path parameters**
 
@@ -291,7 +291,7 @@ Description
 | 201 - Created      | [`ClusterRole`](clusterrole-rbac-authorization-k8s-io-v1.md#clusterrole-rbac-authorization-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                        |
 
-### /apis/rbac.authorization.k8s.io/v1/watch/clusterroles/{name} { #_apisrbacauthorizationk8siov1watchclusterroles_name }
+### /apis/rbac.authorization.k8s.io/v1/watch/clusterroles/{name} { #_apisrbac_authorization_k8s_iov1watchclusterrolesname }
 
 **Global path parameters**
 

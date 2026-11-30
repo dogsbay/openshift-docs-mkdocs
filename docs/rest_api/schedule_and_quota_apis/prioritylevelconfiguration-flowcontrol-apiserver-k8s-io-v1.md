@@ -41,7 +41,7 @@ Required
 | `limited` | `object` | LimitedPriorityLevelConfiguration specifies how to handle requests that are subject to limits. It addresses two issues:   - How are requests for this priority level limited?   - What should be done with requests that exceed the limit?                                                                                                                                                                                                                                                                      |
 | `type`    | `string` | `type` indicates whether this priority level is subject to limitation on request execution.  A value of `"Exempt"` means that requests of this priority level are not subject to a limit (and thus are never queued) and do not detract from the capacity made available to other priority levels.  A value of `"Limited"` means that (a) requests of this priority level *are* subject to limits and (b) some of the server’s limited capacity is made available exclusively to this priority level. Required. |
 
-### .spec.exempt { #_specexempt }
+### .spec.exempt { #_spec_exempt }
 
 Description
 :   ExemptPriorityLevelConfiguration describes the configurable aspects of the handling of exempt requests. In the mandatory exempt configuration object the values in the fields here can be modified by authorized users, unlike the rest of the `spec`.
@@ -56,7 +56,7 @@ Type
 | `lendablePercent`          | `integer` | `lendablePercent` prescribes the fraction of the level’s NominalCL that can be borrowed by other priority levels.  This value of this field must be between 0 and 100, inclusive, and it defaults to 0. The number of seats that other levels can borrow from this level, known as this level’s LendableConcurrencyLimit (LendableCL), is defined as follows.<br>LendableCL(i) = round( NominalCL(i) \* lendablePercent(i)/100.0 )                                                                                                                                                                                                                                                                                      |
 | `nominalConcurrencyShares` | `integer` | `nominalConcurrencyShares` (NCS) contributes to the computation of the NominalConcurrencyLimit (NominalCL) of this level. This is the number of execution seats nominally reserved for this priority level. This DOES NOT limit the dispatching from this priority level but affects the other priority levels through the borrowing mechanism. The server’s concurrency limit (ServerCL) is divided among all the priority levels in proportion to their NCS values:<br>NominalCL(i)  = ceil( ServerCL \* NCS(i) / sum_ncs ) sum_ncs = sum\[priority level k\] NCS(k)<br>Bigger numbers mean a larger nominal concurrency limit, at the expense of every other priority level. This field has a default value of zero. |
 
-### .spec.limited { #_speclimited }
+### .spec.limited { #_spec_limited }
 
 Description
 :   LimitedPriorityLevelConfiguration specifies how to handle requests that are subject to limits. It addresses two issues:
@@ -76,7 +76,7 @@ Type
 | `limitResponse`            | `object`  | LimitResponse defines how to handle requests that can not be executed right now.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | `nominalConcurrencyShares` | `integer` | `nominalConcurrencyShares` (NCS) contributes to the computation of the NominalConcurrencyLimit (NominalCL) of this level. This is the number of execution seats available at this priority level. This is used both for requests dispatched from this priority level as well as requests dispatched from other priority levels borrowing seats from this level. The server’s concurrency limit (ServerCL) is divided among the Limited priority levels in proportion to their NCS values:<br>NominalCL(i)  = ceil( ServerCL \* NCS(i) / sum_ncs ) sum_ncs = sum\[priority level k\] NCS(k)<br>Bigger numbers mean a larger nominal concurrency limit, at the expense of every other priority level.<br>If not specified, this field defaults to a value of 30.<br>Setting this field to zero supports the construction of a "jail" for this priority level that is used to hold some request(s) |
 
-### .spec.limited.limitResponse { #_speclimitedlimitresponse }
+### .spec.limited.limitResponse { #_spec_limited_limitresponse }
 
 Description
 :   LimitResponse defines how to handle requests that can not be executed right now.
@@ -94,7 +94,7 @@ Required
 | `queuing` | `object` | QueuingConfiguration holds the configuration parameters for queuing                                                                                                                                                                                                       |
 | `type`    | `string` | `type` is "Queue" or "Reject". "Queue" means that requests that can not be executed upon arrival are held in a queue until they can be executed or a queuing limit is reached. "Reject" means that requests that can not be executed upon arrival are rejected. Required. |
 
-### .spec.limited.limitResponse.queuing { #_speclimitedlimitresponsequeuing }
+### .spec.limited.limitResponse.queuing { #_spec_limited_limitresponse_queuing }
 
 Description
 :   QueuingConfiguration holds the configuration parameters for queuing
@@ -125,7 +125,7 @@ Type
 | `conditions`   | `array`  | `conditions` is the current state of "request-priority".                     |
 | `conditions[]` | `object` | PriorityLevelConfigurationCondition defines the condition of priority level. |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   `conditions` is the current state of "request-priority".
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   PriorityLevelConfigurationCondition defines the condition of priority level.
@@ -184,7 +184,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified PriorityLevelConfiguration
     - `PUT`: replace status of the specified PriorityLevelConfiguration
 
-### /apis/flowcontrol.apiserver.k8s.io/v1/prioritylevelconfigurations { #_apisflowcontrolapiserverk8siov1prioritylevelconfigurations }
+### /apis/flowcontrol.apiserver.k8s.io/v1/prioritylevelconfigurations { #_apisflowcontrol_apiserver_k8s_iov1prioritylevelconfigurations }
 
 HTTP method
 :   ```
@@ -258,7 +258,7 @@ Description
 | 202 - Accepted     | [`PriorityLevelConfiguration`](prioritylevelconfiguration-flowcontrol-apiserver-k8s-io-v1.md#prioritylevelconfiguration-flowcontrol-apiserver-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                           |
 
-### /apis/flowcontrol.apiserver.k8s.io/v1/watch/prioritylevelconfigurations { #_apisflowcontrolapiserverk8siov1watchprioritylevelconfigurations }
+### /apis/flowcontrol.apiserver.k8s.io/v1/watch/prioritylevelconfigurations { #_apisflowcontrol_apiserver_k8s_iov1watchprioritylevelconfigurations }
 
 HTTP method
 :   ```
@@ -277,7 +277,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/flowcontrol.apiserver.k8s.io/v1/prioritylevelconfigurations/{name} { #_apisflowcontrolapiserverk8siov1prioritylevelconfigurations_name }
+### /apis/flowcontrol.apiserver.k8s.io/v1/prioritylevelconfigurations/{name} { #_apisflowcontrol_apiserver_k8s_iov1prioritylevelconfigurationsname }
 
 **Global path parameters**
 
@@ -382,7 +382,7 @@ Description
 | 201 - Created      | [`PriorityLevelConfiguration`](prioritylevelconfiguration-flowcontrol-apiserver-k8s-io-v1.md#prioritylevelconfiguration-flowcontrol-apiserver-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                                                           |
 
-### /apis/flowcontrol.apiserver.k8s.io/v1/watch/prioritylevelconfigurations/{name} { #_apisflowcontrolapiserverk8siov1watchprioritylevelconfigurations_name }
+### /apis/flowcontrol.apiserver.k8s.io/v1/watch/prioritylevelconfigurations/{name} { #_apisflowcontrol_apiserver_k8s_iov1watchprioritylevelconfigurationsname }
 
 **Global path parameters**
 
@@ -407,7 +407,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/flowcontrol.apiserver.k8s.io/v1/prioritylevelconfigurations/{name}/status { #_apisflowcontrolapiserverk8siov1prioritylevelconfigurations_name_status }
+### /apis/flowcontrol.apiserver.k8s.io/v1/prioritylevelconfigurations/{name}/status { #_apisflowcontrol_apiserver_k8s_iov1prioritylevelconfigurationsnamestatus }
 
 **Global path parameters**
 

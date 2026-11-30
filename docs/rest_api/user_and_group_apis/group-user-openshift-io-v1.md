@@ -51,7 +51,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind Group. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/user.openshift.io/v1/groups { #_apisuseropenshiftiov1groups }
+### /apis/user.openshift.io/v1/groups { #_apisuser_openshift_iov1groups }
 
 HTTP method
 :   ```
@@ -125,7 +125,7 @@ Description
 | 202 - Accepted     | [`Group`](group-user-openshift-io-v1.md#group-user-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                      |
 
-### /apis/user.openshift.io/v1/watch/groups { #_apisuseropenshiftiov1watchgroups }
+### /apis/user.openshift.io/v1/watch/groups { #_apisuser_openshift_iov1watchgroups }
 
 HTTP method
 :   ```
@@ -144,7 +144,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/user.openshift.io/v1/groups/{name} { #_apisuseropenshiftiov1groups_name }
+### /apis/user.openshift.io/v1/groups/{name} { #_apisuser_openshift_iov1groupsname }
 
 **Global path parameters**
 
@@ -249,7 +249,7 @@ Description
 | 201 - Created      | [`Group`](group-user-openshift-io-v1.md#group-user-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                      |
 
-### /apis/user.openshift.io/v1/watch/groups/{name} { #_apisuseropenshiftiov1watchgroups_name }
+### /apis/user.openshift.io/v1/watch/groups/{name} { #_apisuser_openshift_iov1watchgroupsname }
 
 **Global path parameters**
 

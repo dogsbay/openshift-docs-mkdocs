@@ -60,7 +60,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified MachineConfig
     - `PUT`: replace the specified MachineConfig
 
-### /apis/machineconfiguration.openshift.io/v1/machineconfigs { #_apismachineconfigurationopenshiftiov1machineconfigs }
+### /apis/machineconfiguration.openshift.io/v1/machineconfigs { #_apismachineconfiguration_openshift_iov1machineconfigs }
 
 HTTP method
 :   ```
@@ -128,7 +128,7 @@ Description
 | 202 - Accepted     | [`MachineConfig`](machineconfig-machineconfiguration-openshift-io-v1.md#machineconfig-machineconfiguration-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                              |
 
-### /apis/machineconfiguration.openshift.io/v1/machineconfigs/{name} { #_apismachineconfigurationopenshiftiov1machineconfigs_name }
+### /apis/machineconfiguration.openshift.io/v1/machineconfigs/{name} { #_apismachineconfiguration_openshift_iov1machineconfigsname }
 
 **Global path parameters**
 

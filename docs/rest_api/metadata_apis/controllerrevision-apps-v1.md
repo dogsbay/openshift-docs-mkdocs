@@ -96,7 +96,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apps/v1/namespaces/{namespace}/controllerrevisions { #_apisappsv1namespaces_namespace_controllerrevisions }
+### /apis/apps/v1/namespaces/{namespace}/controllerrevisions { #_apisappsv1namespacesnamespacecontrollerrevisions }
 
 HTTP method
 :   ```
@@ -170,7 +170,7 @@ Description
 | 202 - Accepted     | [`ControllerRevision`](controllerrevision-apps-v1.md#controllerrevision-apps-v1) schema |
 | 401 - Unauthorized | Empty                                                                                   |
 
-### /apis/apps/v1/watch/namespaces/{namespace}/controllerrevisions { #_apisappsv1watchnamespaces_namespace_controllerrevisions }
+### /apis/apps/v1/watch/namespaces/{namespace}/controllerrevisions { #_apisappsv1watchnamespacesnamespacecontrollerrevisions }
 
 HTTP method
 :   ```
@@ -189,7 +189,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apps/v1/namespaces/{namespace}/controllerrevisions/{name} { #_apisappsv1namespaces_namespace_controllerrevisions_name }
+### /apis/apps/v1/namespaces/{namespace}/controllerrevisions/{name} { #_apisappsv1namespacesnamespacecontrollerrevisionsname }
 
 **Global path parameters**
 
@@ -294,7 +294,7 @@ Description
 | 201 - Created      | [`ControllerRevision`](controllerrevision-apps-v1.md#controllerrevision-apps-v1) schema |
 | 401 - Unauthorized | Empty                                                                                   |
 
-### /apis/apps/v1/watch/namespaces/{namespace}/controllerrevisions/{name} { #_apisappsv1watchnamespaces_namespace_controllerrevisions_name }
+### /apis/apps/v1/watch/namespaces/{namespace}/controllerrevisions/{name} { #_apisappsv1watchnamespacesnamespacecontrollerrevisionsname }
 
 **Global path parameters**
 

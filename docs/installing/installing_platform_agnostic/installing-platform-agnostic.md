@@ -132,8 +132,8 @@ To ensure that your OpenShift Container Platform cluster runs as expected, each 
 
     - x86-64 architecture requires x86-64-v2 ISA
     - ARM64 architecture requires ARMv8.0-A ISA
-    - ppc64le architecture requires IBM(R) Power9 ISA
-    - s390x architecture requires IBM(R) z14 ISA
+    - ppc64le architecture requires IBM® Power9 ISA
+    - s390x architecture requires IBM® z14 ISA
 
     For more information, see [Architectures](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.8_release_notes/index#architectures) in the RHEL documentation.
 
@@ -282,7 +282,7 @@ This section provides details about the ports that are required.
 </table>
 
 
-#### NTP configuration for user-provisioned infrastructure { #_ntp_configuration_for_user-provisioned_infrastructure }
+#### NTP configuration for user-provisioned infrastructure { #_ntp_configuration_for_user_provisioned_infrastructure }
 
 OpenShift Container Platform clusters are configured to use a public Network Time Protocol (NTP) server by default. If you want to use a local enterprise NTP server, or if your cluster is being deployed in a disconnected network, you can configure the cluster to use a specific time server. For more information, see the documentation for *Configuring chrony time service*.
 
@@ -1071,7 +1071,7 @@ Installing the cluster requires that you manually create the installation config
 
         Back up the `install-config.yaml` file now, because the installation process consumes the file in the next step.
 
-### Sample install-config.yaml file for other platforms { #_sample_install-configyaml_file_for_other_platforms }
+### Sample install-config.yaml file for other platforms { #_sample_install_config_yaml_file_for_other_platforms }
 
 You can customize the `install-config.yaml` file to specify more details about your OpenShift Container Platform cluster platform or modify the values of the required parameters.
 

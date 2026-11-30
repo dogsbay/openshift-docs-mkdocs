@@ -41,7 +41,7 @@ Type
 | `tags`                  | `array`  | tags map arbitrary string values to specific image locators                                                                                                                                                                                                                                                  |
 | `tags[]`                | `object` | TagReference specifies optional annotations for images using this tag and an optional reference to an ImageStreamTag, ImageStreamImage, or DockerImage this tag should track.                                                                                                                                |
 
-### .spec.lookupPolicy { #_speclookuppolicy }
+### .spec.lookupPolicy { #_spec_lookuppolicy }
 
 Description
 :   ImageLookupPolicy describes how an image stream can be used to override the image references used by pods, builds, and other resources in a namespace.
@@ -58,7 +58,7 @@ Required
 | -------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `local`  | `boolean` | local will change the docker short image references (like "mysql" or "php:latest") on objects in this namespace to the image ID whenever they match this image stream, instead of reaching out to a remote registry. The name will be fully qualified to an image ID if found. The tag’s referencePolicy is taken into account on the replaced value. Only works within the current namespace. |
 
-### .spec.tags { #_spectags }
+### .spec.tags { #_spec_tags }
 
 Description
 :   tags map arbitrary string values to specific image locators
@@ -68,7 +68,7 @@ Type
     `array`
     ```
 
-### .spec.tags\[\] { #_spectags }
+### .spec.tags\[\] { #_spec_tags_2 }
 
 Description
 :   TagReference specifies optional annotations for images using this tag and an optional reference to an ImageStreamTag, ImageStreamImage, or DockerImage this tag should track.
@@ -91,7 +91,7 @@ Required
 | `reference`       | `boolean`                                                             | reference states if the tag will be imported. Default value is false, which means the tag will be imported.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `referencePolicy` | `object`                                                              | TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.tags\[\].importPolicy { #_spectagsimportpolicy }
+### .spec.tags\[\].importPolicy { #_spec_tags_importpolicy }
 
 Description
 :   TagImportPolicy controls how images related to this tag will be imported.
@@ -107,7 +107,7 @@ Type
 | `insecure`   | `boolean` | insecure is true if the server may bypass certificate verification or connect directly over HTTP during image import.   |
 | `scheduled`  | `boolean` | scheduled indicates to the server that this tag should be periodically checked to ensure it is up to date, and imported |
 
-### .spec.tags\[\].referencePolicy { #_spectagsreferencepolicy }
+### .spec.tags\[\].referencePolicy { #_spec_tags_referencepolicy }
 
 Description
 :   TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.
@@ -141,7 +141,7 @@ Type
 | `tags`                        | `array`  | tags are a historical record of images associated with each tag. The first entry in the TagEvent array is the currently tagged image.                                                                               |
 | `tags[]`                      | `object` | NamedTagEventList relates a tag to its image history.                                                                                                                                                               |
 
-### .status.tags { #_statustags }
+### .status.tags { #_status_tags }
 
 Description
 :   tags are a historical record of images associated with each tag. The first entry in the TagEvent array is the currently tagged image.
@@ -151,7 +151,7 @@ Type
     `array`
     ```
 
-### .status.tags\[\] { #_statustags }
+### .status.tags\[\] { #_status_tags_2 }
 
 Description
 :   NamedTagEventList relates a tag to its image history.
@@ -173,7 +173,7 @@ Required
 | `items[]`      | `object` | TagEvent is used by ImageStreamStatus to keep a historical record of images associated with a tag. |
 | `tag`          | `string` | tag is the tag for which the history is recorded                                                   |
 
-### .status.tags\[\].conditions { #_statustagsconditions }
+### .status.tags\[\].conditions { #_status_tags_conditions }
 
 Description
 :   conditions is an array of conditions that apply to the tag event list.
@@ -183,7 +183,7 @@ Type
     `array`
     ```
 
-### .status.tags\[\].conditions\[\] { #_statustagsconditions }
+### .status.tags\[\].conditions\[\] { #_status_tags_conditions_2 }
 
 Description
 :   TagEventCondition contains condition information for a tag event.
@@ -207,7 +207,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.                                               |
 | `type`               | `string`                                                          | type of tag event condition, currently only ImportSuccess                                           |
 
-### .status.tags\[\].items { #_statustagsitems }
+### .status.tags\[\].items { #_status_tags_items }
 
 Description
 :   Standard object’s metadata.
@@ -217,7 +217,7 @@ Type
     `array`
     ```
 
-### .status.tags\[\].items\[\] { #_statustagsitems }
+### .status.tags\[\].items\[\] { #_status_tags_items_2 }
 
 Description
 :   TagEvent is used by ImageStreamStatus to keep a historical record of images associated with a tag.
@@ -279,7 +279,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified ImageStream
     - `PUT`: replace status of the specified ImageStream
 
-### /apis/image.openshift.io/v1/imagestreams { #_apisimageopenshiftiov1imagestreams }
+### /apis/image.openshift.io/v1/imagestreams { #_apisimage_openshift_iov1imagestreams }
 
 HTTP method
 :   ```
@@ -298,7 +298,7 @@ Description
 | 200 - OK           | [`ImageStreamList`](../objects.md#com-github-openshift-api-image-v1-ImageStreamList) schema |
 | 401 - Unauthorized | Empty                                                                                       |
 
-### /apis/image.openshift.io/v1/watch/imagestreams { #_apisimageopenshiftiov1watchimagestreams }
+### /apis/image.openshift.io/v1/watch/imagestreams { #_apisimage_openshift_iov1watchimagestreams }
 
 HTTP method
 :   ```
@@ -317,7 +317,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams { #_apisimageopenshiftiov1namespaces_namespace_imagestreams }
+### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams { #_apisimage_openshift_iov1namespacesnamespaceimagestreams }
 
 HTTP method
 :   ```
@@ -391,7 +391,7 @@ Description
 | 202 - Accepted     | [`ImageStream`](imagestream-image-openshift-io-v1.md#imagestream-image-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/image.openshift.io/v1/watch/namespaces/{namespace}/imagestreams { #_apisimageopenshiftiov1watchnamespaces_namespace_imagestreams }
+### /apis/image.openshift.io/v1/watch/namespaces/{namespace}/imagestreams { #_apisimage_openshift_iov1watchnamespacesnamespaceimagestreams }
 
 HTTP method
 :   ```
@@ -410,7 +410,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams/{name} { #_apisimageopenshiftiov1namespaces_namespace_imagestreams_name }
+### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams/{name} { #_apisimage_openshift_iov1namespacesnamespaceimagestreamsname }
 
 **Global path parameters**
 
@@ -515,7 +515,7 @@ Description
 | 201 - Created      | [`ImageStream`](imagestream-image-openshift-io-v1.md#imagestream-image-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                          |
 
-### /apis/image.openshift.io/v1/watch/namespaces/{namespace}/imagestreams/{name} { #_apisimageopenshiftiov1watchnamespaces_namespace_imagestreams_name }
+### /apis/image.openshift.io/v1/watch/namespaces/{namespace}/imagestreams/{name} { #_apisimage_openshift_iov1watchnamespacesnamespaceimagestreamsname }
 
 **Global path parameters**
 
@@ -540,7 +540,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams/{name}/status { #_apisimageopenshiftiov1namespaces_namespace_imagestreams_name_status }
+### /apis/image.openshift.io/v1/namespaces/{namespace}/imagestreams/{name}/status { #_apisimage_openshift_iov1namespacesnamespaceimagestreamsnamestatus }
 
 **Global path parameters**
 

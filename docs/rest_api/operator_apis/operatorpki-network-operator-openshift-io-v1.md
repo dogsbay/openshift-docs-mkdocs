@@ -59,7 +59,7 @@ Required
 | ------------ | -------- | ----------------------------------------------------------------------------------------------------------- |
 | `targetCert` | `object` | targetCert configures the certificate signed by the CA. It will have both ClientAuth and ServerAuth enabled |
 
-### .spec.targetCert { #_spectargetcert }
+### .spec.targetCert { #_spec_targetcert }
 
 Description
 :   targetCert configures the certificate signed by the CA. It will have both ClientAuth and ServerAuth enabled
@@ -107,7 +107,7 @@ The following API endpoints are available:
     - `PATCH`: partially update the specified OperatorPKI
     - `PUT`: replace the specified OperatorPKI
 
-### /apis/network.operator.openshift.io/v1/operatorpkis { #_apisnetworkoperatoropenshiftiov1operatorpkis }
+### /apis/network.operator.openshift.io/v1/operatorpkis { #_apisnetwork_operator_openshift_iov1operatorpkis }
 
 HTTP method
 :   ```
@@ -126,7 +126,7 @@ Description
 | 200 - OK           | [`OperatorPKIList`](../objects.md#io-openshift-operator-network-v1-OperatorPKIList) schema |
 | 401 - Unauthorized | Empty                                                                                      |
 
-### /apis/network.operator.openshift.io/v1/namespaces/{namespace}/operatorpkis { #_apisnetworkoperatoropenshiftiov1namespaces_namespace_operatorpkis }
+### /apis/network.operator.openshift.io/v1/namespaces/{namespace}/operatorpkis { #_apisnetwork_operator_openshift_iov1namespacesnamespaceoperatorpkis }
 
 HTTP method
 :   ```
@@ -194,7 +194,7 @@ Description
 | 202 - Accepted     | [`OperatorPKI`](operatorpki-network-operator-openshift-io-v1.md#operatorpki-network-operator-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                                |
 
-### /apis/network.operator.openshift.io/v1/namespaces/{namespace}/operatorpkis/{name} { #_apisnetworkoperatoropenshiftiov1namespaces_namespace_operatorpkis_name }
+### /apis/network.operator.openshift.io/v1/namespaces/{namespace}/operatorpkis/{name} { #_apisnetwork_operator_openshift_iov1namespacesnamespaceoperatorpkisname }
 
 **Global path parameters**
 

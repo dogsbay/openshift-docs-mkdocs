@@ -52,7 +52,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind PriorityClass. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/scheduling.k8s.io/v1/priorityclasses { #_apisschedulingk8siov1priorityclasses }
+### /apis/scheduling.k8s.io/v1/priorityclasses { #_apisscheduling_k8s_iov1priorityclasses }
 
 HTTP method
 :   ```
@@ -126,7 +126,7 @@ Description
 | 202 - Accepted     | [`PriorityClass`](priorityclass-scheduling-k8s-io-v1.md#priorityclass-scheduling-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                              |
 
-### /apis/scheduling.k8s.io/v1/watch/priorityclasses { #_apisschedulingk8siov1watchpriorityclasses }
+### /apis/scheduling.k8s.io/v1/watch/priorityclasses { #_apisscheduling_k8s_iov1watchpriorityclasses }
 
 HTTP method
 :   ```
@@ -145,7 +145,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/scheduling.k8s.io/v1/priorityclasses/{name} { #_apisschedulingk8siov1priorityclasses_name }
+### /apis/scheduling.k8s.io/v1/priorityclasses/{name} { #_apisscheduling_k8s_iov1priorityclassesname }
 
 **Global path parameters**
 
@@ -250,7 +250,7 @@ Description
 | 201 - Created      | [`PriorityClass`](priorityclass-scheduling-k8s-io-v1.md#priorityclass-scheduling-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                              |
 
-### /apis/scheduling.k8s.io/v1/watch/priorityclasses/{name} { #_apisschedulingk8siov1watchpriorityclasses_name }
+### /apis/scheduling.k8s.io/v1/watch/priorityclasses/{name} { #_apisscheduling_k8s_iov1watchpriorityclassesname }
 
 **Global path parameters**
 

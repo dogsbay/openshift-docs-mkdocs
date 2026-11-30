@@ -77,18 +77,18 @@ The Egress IP address feature that runs on a primary host network is supported o
 
 The following table shows supported platforms for egress IP on primary host networks:
 
-| Platform                                                             | Supported |
-| -------------------------------------------------------------------- | --------- |
-| Bare metal                                                           | Yes       |
-| VMware vSphere                                                       | Yes       |
-| Red Hat OpenStack Platform (RHOSP)                                   | Yes       |
-| Amazon Web Services (AWS)                                            | Yes       |
-| Google Cloud                                                         | Yes       |
-| Microsoft Azure                                                      | Yes       |
-| IBM Z(R) and IBM(R) LinuxONE                                         | Yes       |
-| IBM Z(R) and IBM(R) LinuxONE for Red Hat Enterprise Linux (RHEL) KVM | Yes       |
-| IBM Power(R)                                                         | Yes       |
-| Nutanix                                                              | Yes       |
+| Platform                                                         | Supported |
+| ---------------------------------------------------------------- | --------- |
+| Bare metal                                                       | Yes       |
+| VMware vSphere                                                   | Yes       |
+| Red Hat OpenStack Platform (RHOSP)                               | Yes       |
+| Amazon Web Services (AWS)                                        | Yes       |
+| Google Cloud                                                     | Yes       |
+| Microsoft Azure                                                  | Yes       |
+| IBM Z® and IBM® LinuxONE                                         | Yes       |
+| IBM Z® and IBM® LinuxONE for Red Hat Enterprise Linux (RHEL) KVM | Yes       |
+| IBM Power®                                                       | Yes       |
+| Nutanix                                                          | Yes       |
 
 !!! warning
 

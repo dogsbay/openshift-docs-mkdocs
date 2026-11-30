@@ -53,7 +53,7 @@ The following API endpoints are available:
 
     - `GET`: watch changes to an object of kind RangeAllocation. deprecated: use the 'watch' parameter with a list operation instead, filtered to a single item with the 'fieldSelector' parameter.
 
-### /apis/security.openshift.io/v1/rangeallocations { #_apissecurityopenshiftiov1rangeallocations }
+### /apis/security.openshift.io/v1/rangeallocations { #_apissecurity_openshift_iov1rangeallocations }
 
 HTTP method
 :   ```
@@ -127,7 +127,7 @@ Description
 | 202 - Accepted     | [`RangeAllocation`](rangeallocation-security-openshift-io-v1.md#rangeallocation-security-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                            |
 
-### /apis/security.openshift.io/v1/watch/rangeallocations { #_apissecurityopenshiftiov1watchrangeallocations }
+### /apis/security.openshift.io/v1/watch/rangeallocations { #_apissecurity_openshift_iov1watchrangeallocations }
 
 HTTP method
 :   ```
@@ -146,7 +146,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/security.openshift.io/v1/rangeallocations/{name} { #_apissecurityopenshiftiov1rangeallocations_name }
+### /apis/security.openshift.io/v1/rangeallocations/{name} { #_apissecurity_openshift_iov1rangeallocationsname }
 
 **Global path parameters**
 
@@ -251,7 +251,7 @@ Description
 | 201 - Created      | [`RangeAllocation`](rangeallocation-security-openshift-io-v1.md#rangeallocation-security-openshift-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                                            |
 
-### /apis/security.openshift.io/v1/watch/rangeallocations/{name} { #_apissecurityopenshiftiov1watchrangeallocations_name }
+### /apis/security.openshift.io/v1/watch/rangeallocations/{name} { #_apissecurity_openshift_iov1watchrangeallocationsname }
 
 **Global path parameters**
 

@@ -55,7 +55,7 @@ The following API endpoints are available:
 
     - `POST`: create a LocalSubjectAccessReview
 
-### /apis/authorization.openshift.io/v1/namespaces/{namespace}/localsubjectaccessreviews { #_apisauthorizationopenshiftiov1namespaces_namespace_localsubjectaccessreviews }
+### /apis/authorization.openshift.io/v1/namespaces/{namespace}/localsubjectaccessreviews { #_apisauthorization_openshift_iov1namespacesnamespacelocalsubjectaccessreviews }
 
 **Global query parameters**
 

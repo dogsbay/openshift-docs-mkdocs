@@ -46,7 +46,7 @@ Required
 | `version`               | `string`  | Version is the API version this server hosts.  For example, "v1"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | `versionPriority`       | `integer` | VersionPriority controls the ordering of this API version inside of its group.  Must be greater than zero. The primary sort is based on VersionPriority, ordered highest to lowest (20 before 10). Since it’s inside of a group, the number can be small, probably in the 10s. In case of equal version priorities, the version string will be used to compute the order inside a group. If the version string is "kube-like", it will sort above non "kube-like" version strings, which are ordered lexicographically. "Kube-like" versions start with a "v", then are followed by a number (the major version), then optionally the string "alpha" or "beta" and another number (the minor version). These are sorted first by GA > beta > alpha (where GA is a version with no suffix such as beta or alpha), and then by comparing major version, then minor version. An example sorted list of versions: v10, v2, v1, v11beta2, v10beta3, v3beta1, v12alpha1, v11alpha2, foo1, foo10. |
 
-### .spec.service { #_specservice }
+### .spec.service { #_spec_service }
 
 Description
 :   ServiceReference holds a reference to Service.legacy.k8s.io
@@ -77,7 +77,7 @@ Type
 | `conditions`   | `array`  | Current service state of apiService.                                           |
 | `conditions[]` | `object` | APIServiceCondition describes the state of an APIService at a particular point |
 
-### .status.conditions { #_statusconditions }
+### .status.conditions { #_status_conditions }
 
 Description
 :   Current service state of apiService.
@@ -87,7 +87,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_statusconditions }
+### .status.conditions\[\] { #_status_conditions_2 }
 
 Description
 :   APIServiceCondition describes the state of an APIService at a particular point
@@ -140,7 +140,7 @@ The following API endpoints are available:
     - `PATCH`: partially update status of the specified APIService
     - `PUT`: replace status of the specified APIService
 
-### /apis/apiregistration.k8s.io/v1/apiservices { #_apisapiregistrationk8siov1apiservices }
+### /apis/apiregistration.k8s.io/v1/apiservices { #_apisapiregistration_k8s_iov1apiservices }
 
 HTTP method
 :   ```
@@ -214,7 +214,7 @@ Description
 | 202 - Accepted     | [`APIService`](apiservice-apiregistration-k8s-io-v1.md#apiservice-apiregistration-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                               |
 
-### /apis/apiregistration.k8s.io/v1/watch/apiservices { #_apisapiregistrationk8siov1watchapiservices }
+### /apis/apiregistration.k8s.io/v1/watch/apiservices { #_apisapiregistration_k8s_iov1watchapiservices }
 
 HTTP method
 :   ```
@@ -233,7 +233,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apiregistration.k8s.io/v1/apiservices/{name} { #_apisapiregistrationk8siov1apiservices_name }
+### /apis/apiregistration.k8s.io/v1/apiservices/{name} { #_apisapiregistration_k8s_iov1apiservicesname }
 
 **Global path parameters**
 
@@ -338,7 +338,7 @@ Description
 | 201 - Created      | [`APIService`](apiservice-apiregistration-k8s-io-v1.md#apiservice-apiregistration-k8s-io-v1) schema |
 | 401 - Unauthorized | Empty                                                                                               |
 
-### /apis/apiregistration.k8s.io/v1/watch/apiservices/{name} { #_apisapiregistrationk8siov1watchapiservices_name }
+### /apis/apiregistration.k8s.io/v1/watch/apiservices/{name} { #_apisapiregistration_k8s_iov1watchapiservicesname }
 
 **Global path parameters**
 
@@ -363,7 +363,7 @@ Description
 | 200 - OK           | [`WatchEvent`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-WatchEvent) schema |
 | 401 - Unauthorized | Empty                                                                                |
 
-### /apis/apiregistration.k8s.io/v1/apiservices/{name}/status { #_apisapiregistrationk8siov1apiservices_name_status }
+### /apis/apiregistration.k8s.io/v1/apiservices/{name}/status { #_apisapiregistration_k8s_iov1apiservicesnamestatus }
 
 **Global path parameters**
 
