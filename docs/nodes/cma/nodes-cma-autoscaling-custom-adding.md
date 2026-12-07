@@ -374,3 +374,4 @@ You can create a custom metrics autoscaler for any `Job` object.
 
 - [Understanding custom metrics autoscaler triggers](nodes-cma-autoscaling-custom-trigger.md#nodes-cma-autoscaling-custom-overview-trigger)
 - [Understanding custom metrics autoscaler trigger authentications](nodes-cma-autoscaling-custom-trigger-auth.md#nodes-cma-autoscaling-custom-trigger-auth)
+- [Scaling applications based on HTTP traffic](nodes-cma-autoscaling-custom-http-add-on.md#nodes-cma-autoscaling-custom-http-add-on)

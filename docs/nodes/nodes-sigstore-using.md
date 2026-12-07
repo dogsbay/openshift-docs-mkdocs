@@ -1,8 +1,8 @@
 ---
-title: Manage secure signatures with sigstore
+title: Manage secure signatures with Sigstore
 ---
 
-# Manage secure signatures with sigstore { #nodes-sigstore-using }
+# Manage secure signatures with Sigstore { #nodes-sigstore-using }
 
 To improve supply chain security, cluster administrators or application developers can use the sigstore framework with OpenShift Container Platform.
 

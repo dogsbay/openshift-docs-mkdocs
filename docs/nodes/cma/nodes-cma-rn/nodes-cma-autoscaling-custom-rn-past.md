@@ -8,6 +8,27 @@ You can review the following release notes to learn about changes in previous ve
 
 For the current version, see [Custom Metrics Autoscaler Operator release notes](nodes-cma-autoscaling-custom-rn.md#nodes-cma-autoscaling-custom-rn).
 
+## Custom Metrics Autoscaler Operator 2.19.0-4 release notes { #nodes-pods-autoscaling-custom-rn-2190-4_nodes-cma-autoscaling-custom-rn-past }
+
+Issued: 22 September 2026
+
+You can review the following release notes to learn about the bug fixes provided in this release of the Custom Metrics Autoscaler Operator.
+
+The following advisory is available for the Custom Metrics Autoscaler Operator:
+
+- [RHBA-2026:70460](https://access.redhat.com/errata/RHBA-2026:70460)
+
+!!! warning
+
+    Before installing this version of the Custom Metrics Autoscaler Operator, remove any previously installed Technology Preview versions or the community-supported version of Kubernetes-based Event Driven Autoscaler (KEDA).
+
+Bug fixes
+:   - Before this update, the `default` scaling strategy for scaled jobs was missing. With this fix, the `default` strategy has been added back to the `scaledjobs` custom resource. As a result, you can select the default strategy with scaled jobs. ([OCPBUGS-121352](https://redhat.atlassian.net/browse/OCPBUGS-121352))
+
+    !!! note
+
+        This issue was initially addressed in the Custom Metrics Autoscaler 2.19.0-3 release through [OCPBUGS-98657](https://redhat.atlassian.net/browse/OCPBUGS-98657). However, the fix did not fully address the problem. Updating to the Custom Metrics Autoscaler 2.19.0-4 release will fix this issue.
+
 ## Custom Metrics Autoscaler Operator 2.19.0-3 release notes { #nodes-pods-autoscaling-custom-rn-2190-3_nodes-cma-autoscaling-custom-rn-past }
 
 Issued: 03 September 2026
@@ -27,7 +48,7 @@ Bug fixes
 
     !!! note
 
-        After the release of Custom Metrics Autoscaler 2.19.0-3, it was determined that this fix does not fully resolve the issue. For the full fix, update to the [Custom Metrics Autoscaler Operator 2.19.0-4 release](nodes-cma-autoscaling-custom-rn.md#nodes-pods-autoscaling-custom-rn-2190-4_nodes-cma-autoscaling-custom-rn).
+        After the release of Custom Metrics Autoscaler 2.19.0-3, it was determined that this fix does not fully resolve the issue. For the full fix, update to the [Custom Metrics Autoscaler Operator 2.19.0-4 release](nodes-cma-autoscaling-custom-rn-past.md#nodes-pods-autoscaling-custom-rn-2190-4_nodes-cma-autoscaling-custom-rn-past).
 
 - Before this update, the `installAdmissionWebhooks` function was incorrectly using `Operator.Volumes` and `Operator.VolumeMounts` parameters instead of the `AdmissionWebhooks.Volumes` and `AdmissionWebhooks.VolumeMounts` parameters. This caused user-configured volumes for admission webhooks to not be applied correctly, because the Operator’s volumes were used instead. With the fix, the Custom Metrics Autoscaler Operator correctly configures admission webhooks, ensuring the proper deployment of user-defined volumes and volume mounts. ([OCPBUGS-84045](https://redhat.atlassian.net/browse/OCPBUGS-84045))
 
