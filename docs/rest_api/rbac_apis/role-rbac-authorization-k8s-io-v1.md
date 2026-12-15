@@ -2,7 +2,7 @@
 title: "Role [rbac.authorization.k8s.io/v1]"
 ---
 
-# Role \[rbac.authorization.k8s.io/v1\] { #role-rbac-authorization-k8s-io-v1 }
+# Role &#91;rbac.authorization.k8s.io/v1&#93; { #role-rbac-authorization-k8s-io-v1 }
 
 Description
 :   Role is a namespaced, logical grouping of PolicyRules that can be referenced as a unit by a RoleBinding.
@@ -32,7 +32,7 @@ Type
     `array`
     ```
 
-### .rules\[\] { #_rules_2 }
+### .rules&#91;&#93; { #_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.

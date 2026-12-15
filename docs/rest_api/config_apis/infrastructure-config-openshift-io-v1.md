@@ -2,7 +2,7 @@
 title: "Infrastructure [config.openshift.io/v1]"
 ---
 
-# Infrastructure \[config.openshift.io/v1\] { #infrastructure-config-openshift-io-v1 }
+# Infrastructure &#91;config.openshift.io/v1&#93; { #infrastructure-config-openshift-io-v1 }
 
 Description
 :   Infrastructure holds cluster-wide information about Infrastructure.  The canonical name is `cluster`
@@ -122,7 +122,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.aws.serviceEndpoints\[\] { #_spec_platformspec_aws_serviceendpoints_2 }
+### .spec.platformSpec.aws.serviceEndpoints&#91;&#93; { #_spec_platformspec_aws_serviceendpoints_2 }
 
 Description
 :   AWSServiceEndpoint store the configuration of a custom url to override existing defaults of AWS Services.
@@ -249,7 +249,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.nutanix.failureDomains\[\] { #_spec_platformspec_nutanix_failuredomains_2 }
+### .spec.platformSpec.nutanix.failureDomains&#91;&#93; { #_spec_platformspec_nutanix_failuredomains_2 }
 
 Description
 :   NutanixFailureDomain configures failure domain information for the Nutanix platform.
@@ -271,7 +271,7 @@ Required
 | `subnets`   | `array`  | subnets holds a list of identifiers (one or more) of the cluster’s network subnets If the feature gate NutanixMultiSubnets is enabled, up to 32 subnets may be configured. for the Machine’s VM to connect to. The subnet identifiers (uuid or name) can be obtained from the Prism Central console or using the prism_central API.       |
 | `subnets[]` | `object` | NutanixResourceIdentifier holds the identity of a Nutanix PC resource (cluster, image, subnet, etc.)                                                                                                                                                                                                                                      |
 
-### .spec.platformSpec.nutanix.failureDomains\[\].cluster { #_spec_platformspec_nutanix_failuredomains_cluster }
+### .spec.platformSpec.nutanix.failureDomains&#91;&#93;.cluster { #_spec_platformspec_nutanix_failuredomains_cluster }
 
 Description
 :   cluster is to identify the cluster (the Prism Element under management of the Prism Central), in which the Machine’s VM will be created. The cluster identifier (uuid or name) can be obtained from the Prism Central console or using the prism_central API.
@@ -290,7 +290,7 @@ Required
 | `type`   | `string` | type is the identifier type to use for this resource.                               |
 | `uuid`   | `string` | uuid is the UUID of the resource in the PC. It cannot be empty if the type is UUID. |
 
-### .spec.platformSpec.nutanix.failureDomains\[\].subnets { #_spec_platformspec_nutanix_failuredomains_subnets }
+### .spec.platformSpec.nutanix.failureDomains&#91;&#93;.subnets { #_spec_platformspec_nutanix_failuredomains_subnets }
 
 Description
 :   subnets holds a list of identifiers (one or more) of the cluster’s network subnets If the feature gate NutanixMultiSubnets is enabled, up to 32 subnets may be configured. for the Machine’s VM to connect to. The subnet identifiers (uuid or name) can be obtained from the Prism Central console or using the prism_central API.
@@ -300,7 +300,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.nutanix.failureDomains\[\].subnets\[\] { #_spec_platformspec_nutanix_failuredomains_subnets_2 }
+### .spec.platformSpec.nutanix.failureDomains&#91;&#93;.subnets&#91;&#93; { #_spec_platformspec_nutanix_failuredomains_subnets_2 }
 
 Description
 :   NutanixResourceIdentifier holds the identity of a Nutanix PC resource (cluster, image, subnet, etc.)
@@ -348,7 +348,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.nutanix.prismElements\[\] { #_spec_platformspec_nutanix_prismelements_2 }
+### .spec.platformSpec.nutanix.prismElements&#91;&#93; { #_spec_platformspec_nutanix_prismelements_2 }
 
 Description
 :   NutanixPrismElementEndpoint holds the name and endpoint data for a Prism Element (cluster)
@@ -367,7 +367,7 @@ Required
 | `endpoint` | `object` | endpoint holds the endpoint address and port data of the Prism Element (cluster). When a cluster-wide proxy is installed, by default, this endpoint will be accessed via the proxy. Should you wish for communication with this endpoint not to be proxied, please add the endpoint to the proxy spec.noProxy list. |
 | `name`     | `string` | name is the name of the Prism Element (cluster). This value will correspond with the cluster field configured on other resources (eg Machines, PVCs, etc).                                                                                                                                                          |
 
-### .spec.platformSpec.nutanix.prismElements\[\].endpoint { #_spec_platformspec_nutanix_prismelements_endpoint }
+### .spec.platformSpec.nutanix.prismElements&#91;&#93;.endpoint { #_spec_platformspec_nutanix_prismelements_endpoint }
 
 Description
 :   endpoint holds the endpoint address and port data of the Prism Element (cluster). When a cluster-wide proxy is installed, by default, this endpoint will be accessed via the proxy. Should you wish for communication with this endpoint not to be proxied, please add the endpoint to the proxy spec.noProxy list.
@@ -437,7 +437,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.powervs.serviceEndpoints\[\] { #_spec_platformspec_powervs_serviceendpoints_2 }
+### .spec.platformSpec.powervs.serviceEndpoints&#91;&#93; { #_spec_platformspec_powervs_serviceendpoints_2 }
 
 Description
 :   PowervsServiceEndpoint stores the configuration of a custom url to override existing defaults of PowerVS Services.
@@ -487,7 +487,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.vsphere.failureDomains\[\] { #_spec_platformspec_vsphere_failuredomains_2 }
+### .spec.platformSpec.vsphere.failureDomains&#91;&#93; { #_spec_platformspec_vsphere_failuredomains_2 }
 
 Description
 :   VSpherePlatformFailureDomainSpec holds the region and zone failure domain and the vCenter topology of that failure domain.
@@ -514,7 +514,7 @@ Required
 | `zone`           | `string` | zone defines the name of a zone tag that will be attached to a vCenter cluster. The tag category in vCenter must be named openshift-zone.                                                                                                                              |
 | `zoneAffinity`   | `object` | zoneAffinity holds the type of the zone and the hostGroup which vmGroup and the hostGroup names in vCenter corresponds to a vm-host group of type Virtual Machine and Host respectively. Is also contains the vmHostRule which is an affinity vm-host rule in vCenter. |
 
-### .spec.platformSpec.vsphere.failureDomains\[\].regionAffinity { #_spec_platformspec_vsphere_failuredomains_regionaffinity }
+### .spec.platformSpec.vsphere.failureDomains&#91;&#93;.regionAffinity { #_spec_platformspec_vsphere_failuredomains_regionaffinity }
 
 Description
 :   regionAffinity holds the type of region, Datacenter or ComputeCluster. When set to Datacenter, this means the region is a vCenter Datacenter as defined in topology. When set to ComputeCluster, this means the region is a vCenter Cluster as defined in topology.
@@ -531,7 +531,7 @@ Required
 | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `type`   | `string` | type determines the vSphere object type for a region within this failure domain. Available types are Datacenter and ComputeCluster. When set to Datacenter, this means the vCenter Datacenter defined is the region. When set to ComputeCluster, this means the vCenter cluster defined is the region. |
 
-### .spec.platformSpec.vsphere.failureDomains\[\].topology { #_spec_platformspec_vsphere_failuredomains_topology }
+### .spec.platformSpec.vsphere.failureDomains&#91;&#93;.topology { #_spec_platformspec_vsphere_failuredomains_topology }
 
 Description
 :   topology describes a given failure domain using vSphere constructs
@@ -557,7 +557,7 @@ Required
 | `resourcePool`   | `string`         | resourcePool is the absolute path of the resource pool where virtual machines will be created. The absolute path is of the form /&lt;datacenter>/host/&lt;cluster>/Resources/&lt;resourcepool>. The maximum length of the path is 2048 characters.                                                                                                                                                                                                                                                                                                             |
 | `template`       | `string`         | template is the full inventory path of the virtual machine or template that will be cloned when creating new machines in this failure domain. The maximum length of the path is 2048 characters.<br>When omitted, the template will be calculated by the control plane machineset operator based on the region and zone defined in VSpherePlatformFailureDomainSpec. For example, for zone=zonea, region=region1, and infrastructure name=test, the template path would be calculated as /&lt;datacenter>/vm/test-rhcos-region1-zonea.                         |
 
-### .spec.platformSpec.vsphere.failureDomains\[\].zoneAffinity { #_spec_platformspec_vsphere_failuredomains_zoneaffinity }
+### .spec.platformSpec.vsphere.failureDomains&#91;&#93;.zoneAffinity { #_spec_platformspec_vsphere_failuredomains_zoneaffinity }
 
 Description
 :   zoneAffinity holds the type of the zone and the hostGroup which vmGroup and the hostGroup names in vCenter corresponds to a vm-host group of type Virtual Machine and Host respectively. Is also contains the vmHostRule which is an affinity vm-host rule in vCenter.
@@ -575,7 +575,7 @@ Required
 | `hostGroup` | `object` | hostGroup holds the vmGroup and the hostGroup names in vCenter corresponds to a vm-host group of type Virtual Machine and Host respectively. Is also contains the vmHostRule which is an affinity vm-host rule in vCenter.                                                                                                                                                      |
 | `type`      | `string` | type determines the vSphere object type for a zone within this failure domain. Available types are ComputeCluster and HostGroup. When set to ComputeCluster, this means the vCenter cluster defined is the zone. When set to HostGroup, hostGroup must be configured with hostGroup, vmGroup and vmHostRule and this means the zone is defined by the grouping of those fields. |
 
-### .spec.platformSpec.vsphere.failureDomains\[\].zoneAffinity.hostGroup { #_spec_platformspec_vsphere_failuredomains_zoneaffinity_hostgroup }
+### .spec.platformSpec.vsphere.failureDomains&#91;&#93;.zoneAffinity.hostGroup { #_spec_platformspec_vsphere_failuredomains_zoneaffinity_hostgroup }
 
 Description
 :   hostGroup holds the vmGroup and the hostGroup names in vCenter corresponds to a vm-host group of type Virtual Machine and Host respectively. Is also contains the vmHostRule which is an affinity vm-host rule in vCenter.
@@ -653,7 +653,7 @@ Type
     `array`
     ```
 
-### .spec.platformSpec.vsphere.vcenters\[\] { #_spec_platformspec_vsphere_vcenters_2 }
+### .spec.platformSpec.vsphere.vcenters&#91;&#93; { #_spec_platformspec_vsphere_vcenters_2 }
 
 Description
 :   VSpherePlatformVCenterSpec stores the vCenter connection fields. This is used by the vSphere CCM.
@@ -753,7 +753,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.alibabaCloud.resourceTags\[\] { #_status_platformstatus_alibabacloud_resourcetags_2 }
+### .status.platformStatus.alibabaCloud.resourceTags&#91;&#93; { #_status_platformstatus_alibabacloud_resourcetags_2 }
 
 Description
 :   AlibabaCloudResourceTag is the set of tags to add to apply to resources.
@@ -800,7 +800,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.aws.resourceTags\[\] { #_status_platformstatus_aws_resourcetags_2 }
+### .status.platformStatus.aws.resourceTags&#91;&#93; { #_status_platformstatus_aws_resourcetags_2 }
 
 Description
 :   AWSResourceTag is a tag to apply to AWS resources created for the cluster.
@@ -829,7 +829,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.aws.serviceEndpoints\[\] { #_status_platformstatus_aws_serviceendpoints_2 }
+### .status.platformStatus.aws.serviceEndpoints&#91;&#93; { #_status_platformstatus_aws_serviceendpoints_2 }
 
 Description
 :   AWSServiceEndpoint store the configuration of a custom url to override existing defaults of AWS Services.
@@ -905,7 +905,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.azure.resourceTags\[\] { #_status_platformstatus_azure_resourcetags_2 }
+### .status.platformStatus.azure.resourceTags&#91;&#93; { #_status_platformstatus_azure_resourcetags_2 }
 
 Description
 :   AzureResourceTag is a tag to apply to Azure resources created for the cluster.
@@ -1031,7 +1031,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.gcp.resourceLabels\[\] { #_status_platformstatus_gcp_resourcelabels_2 }
+### .status.platformStatus.gcp.resourceLabels&#91;&#93; { #_status_platformstatus_gcp_resourcelabels_2 }
 
 Description
 :   GCPResourceLabel is a label to apply to GCP resources created for the cluster.
@@ -1060,7 +1060,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.gcp.resourceTags\[\] { #_status_platformstatus_gcp_resourcetags_2 }
+### .status.platformStatus.gcp.resourceTags&#91;&#93; { #_status_platformstatus_gcp_resourcetags_2 }
 
 Description
 :   GCPResourceTag is a tag to apply to GCP resources created for the cluster.
@@ -1111,7 +1111,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.ibmcloud.serviceEndpoints\[\] { #_status_platformstatus_ibmcloud_serviceendpoints_2 }
+### .status.platformStatus.ibmcloud.serviceEndpoints&#91;&#93; { #_status_platformstatus_ibmcloud_serviceendpoints_2 }
 
 Description
 :   IBMCloudServiceEndpoint stores the configuration of a custom url to override existing defaults of IBM Cloud Services.
@@ -1128,7 +1128,7 @@ Required
 | Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `name`   | `string` | name is the name of the IBM Cloud service. Possible values are: CIS, COS, COSConfig, DNSServices, GlobalCatalog, GlobalSearch, GlobalTagging, HyperProtect, IAM, KeyProtect, ResourceController, ResourceManager, or VPC. For example, the IBM Cloud Private IAM service could be configured with the service `name` of `IAM` and `url` of `https://private.iam.cloud.ibm.com` Whereas the IBM Cloud Private VPC service for US South (Dallas) could be configured with the service `name` of `VPC` and `url` of `https://us.south.private.iaas.cloud.ibm.com` |
-| `url`    | `string` | url is fully qualified URI with scheme https, that overrides the default generated endpoint for a client. This must be provided and cannot be empty. The path must follow the pattern /v\[0,9\]+ or /api/v\[0,9\]+                                                                                                                                                                                                                                                                                                                                             |
+| `url`    | `string` | url is fully qualified URI with scheme https, that overrides the default generated endpoint for a client. This must be provided and cannot be empty. The path must follow the pattern /v&#91;0,9&#93;+ or /api/v&#91;0,9&#93;+                                                                                                                                                                                                                                                                                                                                 |
 
 ### .status.platformStatus.kubevirt { #_status_platformstatus_kubevirt }
 
@@ -1275,7 +1275,7 @@ Type
     `array`
     ```
 
-### .status.platformStatus.powervs.serviceEndpoints\[\] { #_status_platformstatus_powervs_serviceendpoints_2 }
+### .status.platformStatus.powervs.serviceEndpoints&#91;&#93; { #_status_platformstatus_powervs_serviceendpoints_2 }
 
 Description
 :   PowervsServiceEndpoint stores the configuration of a custom url to override existing defaults of PowerVS Services.

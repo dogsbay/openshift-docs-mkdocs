@@ -260,7 +260,7 @@ You can use static provisioning to create a persistent volume (PV) and persisten
 
 **Procedure**
 
-1. Create a Secret for access to the Samba server running the following command with the following example YAML file: $ oc create -f &lt;file_name>.yaml
+1. Create a Secret for access to the Samba server running the following command with the following example YAML file: &#36; oc create -f &lt;file_name>.yaml
 
     ```yaml title="Example Secret YAML file"
     apiVersion: v1

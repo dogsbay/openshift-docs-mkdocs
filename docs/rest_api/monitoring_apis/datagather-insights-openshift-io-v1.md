@@ -2,7 +2,7 @@
 title: "DataGather [insights.openshift.io/v1]"
 ---
 
-# DataGather \[insights.openshift.io/v1\] { #datagather-insights-openshift-io-v1 }
+# DataGather &#91;insights.openshift.io/v1&#93; { #datagather-insights-openshift-io-v1 }
 
 Description
 :   DataGather provides data gather configuration options and status for the particular Insights data gathering.
@@ -77,22 +77,22 @@ Type
 Required
 :   - `configs`
 
-| Property    | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| ----------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `configs`   | `array`  | configs is a required list of gatherers configurations that can be used to enable or disable specific gatherers. It may not exceed 100 items and each gatherer can be present only once. It is possible to disable an entire set of gatherers while allowing a specific function within that set. The particular gatherers IDs can be found at https://github.com/openshift/insights-operator/blob/master/docs/gathered-data.md. Run the following command to get the names of last active gatherers: "oc get insightsoperators.operator.openshift.io cluster -o json \| jq '.status.gatherStatus.gatherers\[\].name'" |
-| `configs[]` | `object` | GathererConfig allows to configure specific gatherers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Property    | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ----------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `configs`   | `array`  | configs is a required list of gatherers configurations that can be used to enable or disable specific gatherers. It may not exceed 100 items and each gatherer can be present only once. It is possible to disable an entire set of gatherers while allowing a specific function within that set. The particular gatherers IDs can be found at https://github.com/openshift/insights-operator/blob/master/docs/gathered-data.md. Run the following command to get the names of last active gatherers: "oc get insightsoperators.operator.openshift.io cluster -o json \| jq '.status.gatherStatus.gatherers&#91;&#93;.name'" |
+| `configs[]` | `object` | GathererConfig allows to configure specific gatherers                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 ### .spec.gatherers.custom.configs { #_spec_gatherers_custom_configs }
 
 Description
-:   configs is a required list of gatherers configurations that can be used to enable or disable specific gatherers. It may not exceed 100 items and each gatherer can be present only once. It is possible to disable an entire set of gatherers while allowing a specific function within that set. The particular gatherers IDs can be found at https://github.com/openshift/insights-operator/blob/master/docs/gathered-data.md. Run the following command to get the names of last active gatherers: "oc get insightsoperators.operator.openshift.io cluster -o json | jq '.status.gatherStatus.gatherers\[\].name'"
+:   configs is a required list of gatherers configurations that can be used to enable or disable specific gatherers. It may not exceed 100 items and each gatherer can be present only once. It is possible to disable an entire set of gatherers while allowing a specific function within that set. The particular gatherers IDs can be found at https://github.com/openshift/insights-operator/blob/master/docs/gathered-data.md. Run the following command to get the names of last active gatherers: "oc get insightsoperators.operator.openshift.io cluster -o json | jq '.status.gatherStatus.gatherers&#91;&#93;.name'"
 
 Type
 :   ```
     `array`
     ```
 
-### .spec.gatherers.custom.configs\[\] { #_spec_gatherers_custom_configs_2 }
+### .spec.gatherers.custom.configs&#91;&#93; { #_spec_gatherers_custom_configs_2 }
 
 Description
 :   GathererConfig allows to configure specific gatherers
@@ -106,10 +106,10 @@ Required
 :   - `name`
     - `state`
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| -------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `name`   | `string` | name is the required name of a specific gatherer. It may not exceed 256 characters. The format for a gatherer name is: {gatherer}/{function} where the function is optional. Gatherer consists of a lowercase letters only that may include underscores (*). Function consists of a lowercase letters only that may include underscores (*) and is separated from the gatherer by a forward slash (/). The particular gatherers can be found at https://github.com/openshift/insights-operator/blob/master/docs/gathered-data.md. Run the following command to get the names of last active gatherers: "oc get insightsoperators.operator.openshift.io cluster -o json \| jq '.status.gatherStatus.gatherers\[\].name'" |
-| `state`  | `string` | state is a required field that allows you to configure specific gatherer. Valid values are "Enabled" and "Disabled". When set to Enabled the gatherer will run. When set to Disabled the gatherer will not run.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| -------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`   | `string` | name is the required name of a specific gatherer. It may not exceed 256 characters. The format for a gatherer name is: {gatherer}/{function} where the function is optional. Gatherer consists of a lowercase letters only that may include underscores (*). Function consists of a lowercase letters only that may include underscores (*) and is separated from the gatherer by a forward slash (/). The particular gatherers can be found at https://github.com/openshift/insights-operator/blob/master/docs/gathered-data.md. Run the following command to get the names of last active gatherers: "oc get insightsoperators.operator.openshift.io cluster -o json \| jq '.status.gatherStatus.gatherers&#91;&#93;.name'" |
+| `state`  | `string` | state is a required field that allows you to configure specific gatherer. Valid values are "Enabled" and "Disabled". When set to Enabled the gatherer will run. When set to Disabled the gatherer will not run.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 
 ### .spec.storage { #_spec_storage }
 
@@ -211,7 +211,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -232,7 +232,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
@@ -247,7 +247,7 @@ Type
     `array`
     ```
 
-### .status.gatherers\[\] { #_status_gatherers_2 }
+### .status.gatherers&#91;&#93; { #_status_gatherers_2 }
 
 Description
 :   GathererStatus represents information about a particular data gatherer.
@@ -268,7 +268,7 @@ Required
 | `lastGatherSeconds` | `integer` | lastGatherSeconds is required field that represents the time spent gathering in seconds                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | `name`              | `string`  | name is the required name of the gatherer. It must contain at least 5 characters and may not exceed 256 characters.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .status.gatherers\[\].conditions { #_status_gatherers_conditions }
+### .status.gatherers&#91;&#93;.conditions { #_status_gatherers_conditions }
 
 Description
 :   conditions provide details on the status of each gatherer.
@@ -282,7 +282,7 @@ Type
     `array`
     ```
 
-### .status.gatherers\[\].conditions\[\] { #_status_gatherers_conditions_2 }
+### .status.gatherers&#91;&#93;.conditions&#91;&#93; { #_status_gatherers_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -303,7 +303,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
@@ -339,7 +339,7 @@ Type
     `array`
     ```
 
-### .status.insightsReport.healthChecks\[\] { #_status_insightsreport_healthchecks_2 }
+### .status.insightsReport.healthChecks&#91;&#93; { #_status_insightsreport_healthchecks_2 }
 
 Description
 :   HealthCheck represents an Insights health check attributes.
@@ -370,7 +370,7 @@ Type
     `array`
     ```
 
-### .status.relatedObjects\[\] { #_status_relatedobjects_2 }
+### .status.relatedObjects&#91;&#93; { #_status_relatedobjects_2 }
 
 Description
 :   ObjectReference contains enough information to let you inspect or modify the referred object.

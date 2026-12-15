@@ -2,7 +2,7 @@
 title: "AdminPolicyBasedExternalRoute [k8s.ovn.org/v1]"
 ---
 
-# AdminPolicyBasedExternalRoute \[k8s.ovn.org/v1\] { #adminpolicybasedexternalroute-k8s-ovn-org-v1 }
+# AdminPolicyBasedExternalRoute &#91;k8s.ovn.org/v1&#93; { #adminpolicybasedexternalroute-k8s-ovn-org-v1 }
 
 Description
 :   AdminPolicyBasedExternalRoute is a CRD allowing the cluster administrators to configure policies for external gateway IPs to be applied to all the pods contained in selected namespaces. Egress traffic from the pods that belong to the selected namespaces to outside the cluster is routed through these external gateway IPs.
@@ -87,7 +87,7 @@ Type
     `array`
     ```
 
-### .spec.from.namespaceSelector.matchExpressions\[\] { #_spec_from_namespaceselector_matchexpressions_2 }
+### .spec.from.namespaceSelector.matchExpressions&#91;&#93; { #_spec_from_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -134,7 +134,7 @@ Type
     `array`
     ```
 
-### .spec.nextHops.dynamic\[\] { #_spec_nexthops_dynamic_2 }
+### .spec.nextHops.dynamic&#91;&#93; { #_spec_nexthops_dynamic_2 }
 
 Description
 :   DynamicHop defines the configuration for a dynamic external gateway interface. These interfaces are wrapped around a pod object that resides inside the cluster. The field NetworkAttachmentName captures the name of the multus network name to use when retrieving the gateway IP to use. The PodSelector and the NamespaceSelector are mandatory fields.
@@ -155,7 +155,7 @@ Required
 | `networkAttachmentName` | `string`  | NetworkAttachmentName determines the multus network name to use when retrieving the pod IPs that will be used as the gateway IP. When this field is empty, the logic assumes that the pod is configured with HostNetwork and is using the node’s IP as gateway. |
 | `podSelector`           | `object`  | PodSelector defines the selector to filter the pods that are external gateways.                                                                                                                                                                                 |
 
-### .spec.nextHops.dynamic\[\].namespaceSelector { #_spec_nexthops_dynamic_namespaceselector }
+### .spec.nextHops.dynamic&#91;&#93;.namespaceSelector { #_spec_nexthops_dynamic_namespaceselector }
 
 Description
 :   NamespaceSelector defines a selector to filter the namespaces where the pod gateways are located.
@@ -171,7 +171,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.nextHops.dynamic\[\].namespaceSelector.matchExpressions { #_spec_nexthops_dynamic_namespaceselector_matchexpressions }
+### .spec.nextHops.dynamic&#91;&#93;.namespaceSelector.matchExpressions { #_spec_nexthops_dynamic_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -181,7 +181,7 @@ Type
     `array`
     ```
 
-### .spec.nextHops.dynamic\[\].namespaceSelector.matchExpressions\[\] { #_spec_nexthops_dynamic_namespaceselector_matchexpressions_2 }
+### .spec.nextHops.dynamic&#91;&#93;.namespaceSelector.matchExpressions&#91;&#93; { #_spec_nexthops_dynamic_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -201,7 +201,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.nextHops.dynamic\[\].podSelector { #_spec_nexthops_dynamic_podselector }
+### .spec.nextHops.dynamic&#91;&#93;.podSelector { #_spec_nexthops_dynamic_podselector }
 
 Description
 :   PodSelector defines the selector to filter the pods that are external gateways.
@@ -217,7 +217,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.nextHops.dynamic\[\].podSelector.matchExpressions { #_spec_nexthops_dynamic_podselector_matchexpressions }
+### .spec.nextHops.dynamic&#91;&#93;.podSelector.matchExpressions { #_spec_nexthops_dynamic_podselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -227,7 +227,7 @@ Type
     `array`
     ```
 
-### .spec.nextHops.dynamic\[\].podSelector.matchExpressions\[\] { #_spec_nexthops_dynamic_podselector_matchexpressions_2 }
+### .spec.nextHops.dynamic&#91;&#93;.podSelector.matchExpressions&#91;&#93; { #_spec_nexthops_dynamic_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -257,7 +257,7 @@ Type
     `array`
     ```
 
-### .spec.nextHops.static\[\] { #_spec_nexthops_static_2 }
+### .spec.nextHops.static&#91;&#93; { #_spec_nexthops_static_2 }
 
 Description
 :   StaticHop defines the configuration of a static IP that acts as an external Gateway Interface. IP field is mandatory.

@@ -2,7 +2,7 @@
 title: "Config [samples.operator.openshift.io/v1]"
 ---
 
-# Config \[samples.operator.openshift.io/v1\] { #config-samples-operator-openshift-io-v1 }
+# Config &#91;samples.operator.openshift.io/v1&#93; { #config-samples-operator-openshift-io-v1 }
 
 Description
 :   Config contains the configuration and detailed condition status for the Samples Operator.
@@ -78,7 +78,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ConfigCondition captures various conditions of the Config as entries are processed.

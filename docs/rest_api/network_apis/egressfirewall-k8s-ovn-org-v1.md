@@ -2,7 +2,7 @@
 title: "EgressFirewall [k8s.ovn.org/v1]"
 ---
 
-# EgressFirewall \[k8s.ovn.org/v1\] { #egressfirewall-k8s-ovn-org-v1 }
+# EgressFirewall &#91;k8s.ovn.org/v1&#93; { #egressfirewall-k8s-ovn-org-v1 }
 
 Description
 :   EgressFirewall describes the current egress firewall for a Namespace. Traffic from a pod to an IP address outside the cluster will be checked against each EgressFirewallRule in the pod’s namespace’s EgressFirewall, in order. If no rule matches (or no EgressFirewall is present) then the traffic will be allowed by default.
@@ -53,7 +53,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\] { #_spec_egress_2 }
+### .spec.egress&#91;&#93; { #_spec_egress_2 }
 
 Description
 :   EgressFirewallRule is a single egressfirewall rule object
@@ -74,7 +74,7 @@ Required
 | `to`      | `object` | to is the target that traffic is allowed/denied to                |
 | `type`    | `string` | type marks this as an "Allow" or "Deny" rule                      |
 
-### .spec.egress\[\].ports { #_spec_egress_ports }
+### .spec.egress&#91;&#93;.ports { #_spec_egress_ports }
 
 Description
 :   ports specify what ports and protocols the rule applies to
@@ -84,7 +84,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].ports\[\] { #_spec_egress_ports_2 }
+### .spec.egress&#91;&#93;.ports&#91;&#93; { #_spec_egress_ports_2 }
 
 Description
 :   EgressFirewallPort specifies the port to allow or deny traffic to
@@ -103,7 +103,7 @@ Required
 | `port`     | `integer` | port that the traffic must match                       |
 | `protocol` | `string`  | protocol (tcp, udp, sctp) that the traffic must match. |
 
-### .spec.egress\[\].to { #_spec_egress_to }
+### .spec.egress&#91;&#93;.to { #_spec_egress_to }
 
 Description
 :   to is the target that traffic is allowed/denied to
@@ -119,7 +119,7 @@ Type
 | `dnsName`      | `string` | dnsName is the domain name to allow/deny traffic to. If this is set, cidrSelector and nodeSelector must be unset. For a wildcard DNS name, the '**' will match only one label. Additionally, only a single '**' can be used at the beginning of the wildcard DNS name. For example, '\*.example.com' will match 'sub1.example.com' but won’t match 'sub2.sub1.example.com'. |
 | `nodeSelector` | `object` | nodeSelector will allow/deny traffic to the Kubernetes node IP of selected nodes. If this is set, cidrSelector and DNSName must be unset.                                                                                                                                                                                                                                   |
 
-### .spec.egress\[\].to.nodeSelector { #_spec_egress_to_nodeselector }
+### .spec.egress&#91;&#93;.to.nodeSelector { #_spec_egress_to_nodeselector }
 
 Description
 :   nodeSelector will allow/deny traffic to the Kubernetes node IP of selected nodes. If this is set, cidrSelector and DNSName must be unset.
@@ -135,7 +135,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.egress\[\].to.nodeSelector.matchExpressions { #_spec_egress_to_nodeselector_matchexpressions }
+### .spec.egress&#91;&#93;.to.nodeSelector.matchExpressions { #_spec_egress_to_nodeselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -145,7 +145,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to.nodeSelector.matchExpressions\[\] { #_spec_egress_to_nodeselector_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to.nodeSelector.matchExpressions&#91;&#93; { #_spec_egress_to_nodeselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.

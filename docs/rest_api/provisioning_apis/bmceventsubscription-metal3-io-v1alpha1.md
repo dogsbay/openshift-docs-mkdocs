@@ -2,7 +2,7 @@
 title: "BMCEventSubscription [metal3.io/v1alpha1]"
 ---
 
-# BMCEventSubscription \[metal3.io/v1alpha1\] { #bmceventsubscription-metal3-io-v1alpha1 }
+# BMCEventSubscription &#91;metal3.io/v1alpha1&#93; { #bmceventsubscription-metal3-io-v1alpha1 }
 
 Description
 :   BMCEventSubscription is the Schema for the fast eventing API

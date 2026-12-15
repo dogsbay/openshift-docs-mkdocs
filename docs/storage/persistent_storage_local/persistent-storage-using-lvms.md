@@ -2587,8 +2587,8 @@ openshift.io/cluster-monitoring=true
 
 **Additional resources**
 
-- https://access.redhat.com/documentation/en-us/red_hat_advanced_cluster_management_for_kubernetes/2.17/html-single/observability/index\[Observability\]
-- https://access.redhat.com/documentation/en-us/red_hat_advanced_cluster_management_for_kubernetes/2.17/html-single/observability/index#adding-custom-metrics\[Adding custom metrics\]
+- https://access.redhat.com/documentation/en-us/red_hat_advanced_cluster_management_for_kubernetes/2.17/html-single/observability/index&#91;Observability&#93;
+- https://access.redhat.com/documentation/en-us/red_hat_advanced_cluster_management_for_kubernetes/2.17/html-single/observability/index#adding-custom-metrics&#91;Adding custom metrics&#93;
 
 ## Metrics and alerts overview { #lvms-about-volume-metrics-alerts_logical-volume-manager-storage }
 

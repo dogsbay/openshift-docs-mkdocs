@@ -2,7 +2,7 @@
 title: "OAuth [config.openshift.io/v1]"
 ---
 
-# OAuth \[config.openshift.io/v1\] { #oauth-config-openshift-io-v1 }
+# OAuth &#91;config.openshift.io/v1&#93; { #oauth-config-openshift-io-v1 }
 
 Description
 :   OAuth holds cluster-wide information about OAuth.  The canonical name is `cluster`. It is used to configure the integrated OAuth server. This configuration is only honored when the top level Authentication config has type set to IntegratedOAuth.
@@ -54,7 +54,7 @@ Type
     `array`
     ```
 
-### .spec.identityProviders\[\] { #_spec_identityproviders_2 }
+### .spec.identityProviders&#91;&#93; { #_spec_identityproviders_2 }
 
 Description
 :   IdentityProvider provides identities for users authenticating using credentials
@@ -79,7 +79,7 @@ Type
 | `requestHeader` | `object` | requestHeader enables user authentication using request header credentials                                                                                                                                                                                                                                                                             |
 | `type`          | `string` | type identifies the identity provider type for this entry.                                                                                                                                                                                                                                                                                             |
 
-### .spec.identityProviders\[\].basicAuth { #_spec_identityproviders_basicauth }
+### .spec.identityProviders&#91;&#93;.basicAuth { #_spec_identityproviders_basicauth }
 
 Description
 :   basicAuth contains configuration options for the BasicAuth IdP
@@ -96,7 +96,7 @@ Type
 | `tlsClientKey`  | `object` | tlsClientKey is an optional reference to a secret by name that contains the PEM-encoded TLS private key for the client certificate referenced in tlsClientCert. The key "tls.key" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. If the specified certificate data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.                                                                   |
 | `url`           | `string` | url is the remote URL to connect to                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
-### .spec.identityProviders\[\].basicAuth.ca { #_spec_identityproviders_basicauth_ca }
+### .spec.identityProviders&#91;&#93;.basicAuth.ca { #_spec_identityproviders_basicauth_ca }
 
 Description
 :   ca is an optional reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. The key "ca.crt" is used to locate the data. If specified and the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. If empty, the default system roots are used. The namespace for this config map is openshift-config.
@@ -113,7 +113,7 @@ Required
 | -------- | -------- | ------------------------------------------------------ |
 | `name`   | `string` | name is the metadata.name of the referenced config map |
 
-### .spec.identityProviders\[\].basicAuth.tlsClientCert { #_spec_identityproviders_basicauth_tlsclientcert }
+### .spec.identityProviders&#91;&#93;.basicAuth.tlsClientCert { #_spec_identityproviders_basicauth_tlsclientcert }
 
 Description
 :   tlsClientCert is an optional reference to a secret by name that contains the PEM-encoded TLS client certificate to present when connecting to the server. The key "tls.crt" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. If the specified certificate data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -130,7 +130,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].basicAuth.tlsClientKey { #_spec_identityproviders_basicauth_tlsclientkey }
+### .spec.identityProviders&#91;&#93;.basicAuth.tlsClientKey { #_spec_identityproviders_basicauth_tlsclientkey }
 
 Description
 :   tlsClientKey is an optional reference to a secret by name that contains the PEM-encoded TLS private key for the client certificate referenced in tlsClientCert. The key "tls.key" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. If the specified certificate data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -147,7 +147,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].github { #_spec_identityproviders_github }
+### .spec.identityProviders&#91;&#93;.github { #_spec_identityproviders_github }
 
 Description
 :   github enables user authentication using GitHub credentials
@@ -166,7 +166,7 @@ Type
 | `organizations` | `array (string)` | organizations optionally restricts which organizations are allowed to log in                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | `teams`         | `array (string)` | teams optionally restricts which teams are allowed to log in. Format is &lt;org>/&lt;team>.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-### .spec.identityProviders\[\].github.ca { #_spec_identityproviders_github_ca }
+### .spec.identityProviders&#91;&#93;.github.ca { #_spec_identityproviders_github_ca }
 
 Description
 :   ca is an optional reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. The key "ca.crt" is used to locate the data. If specified and the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. If empty, the default system roots are used. This can only be configured when hostname is set to a non-empty value. The namespace for this config map is openshift-config.
@@ -183,7 +183,7 @@ Required
 | -------- | -------- | ------------------------------------------------------ |
 | `name`   | `string` | name is the metadata.name of the referenced config map |
 
-### .spec.identityProviders\[\].github.clientSecret { #_spec_identityproviders_github_clientsecret }
+### .spec.identityProviders&#91;&#93;.github.clientSecret { #_spec_identityproviders_github_clientsecret }
 
 Description
 :   clientSecret is a required reference to the secret by name containing the oauth client secret. The key "clientSecret" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -200,7 +200,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].gitlab { #_spec_identityproviders_gitlab }
+### .spec.identityProviders&#91;&#93;.gitlab { #_spec_identityproviders_gitlab }
 
 Description
 :   gitlab enables user authentication using GitLab credentials
@@ -217,7 +217,7 @@ Type
 | `clientSecret` | `object` | clientSecret is a required reference to the secret by name containing the oauth client secret. The key "clientSecret" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config.                                                                                                                                                                                                                                   |
 | `url`          | `string` | url is the oauth server base URL                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .spec.identityProviders\[\].gitlab.ca { #_spec_identityproviders_gitlab_ca }
+### .spec.identityProviders&#91;&#93;.gitlab.ca { #_spec_identityproviders_gitlab_ca }
 
 Description
 :   ca is an optional reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. The key "ca.crt" is used to locate the data. If specified and the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. If empty, the default system roots are used. The namespace for this config map is openshift-config.
@@ -234,7 +234,7 @@ Required
 | -------- | -------- | ------------------------------------------------------ |
 | `name`   | `string` | name is the metadata.name of the referenced config map |
 
-### .spec.identityProviders\[\].gitlab.clientSecret { #_spec_identityproviders_gitlab_clientsecret }
+### .spec.identityProviders&#91;&#93;.gitlab.clientSecret { #_spec_identityproviders_gitlab_clientsecret }
 
 Description
 :   clientSecret is a required reference to the secret by name containing the oauth client secret. The key "clientSecret" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -251,7 +251,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].google { #_spec_identityproviders_google }
+### .spec.identityProviders&#91;&#93;.google { #_spec_identityproviders_google }
 
 Description
 :   google enables user authentication using Google credentials
@@ -267,7 +267,7 @@ Type
 | `clientSecret` | `object` | clientSecret is a required reference to the secret by name containing the oauth client secret. The key "clientSecret" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config. |
 | `hostedDomain` | `string` | hostedDomain is the optional Google App domain (e.g. "mycompany.com") to restrict logins to                                                                                                                                                                                            |
 
-### .spec.identityProviders\[\].google.clientSecret { #_spec_identityproviders_google_clientsecret }
+### .spec.identityProviders&#91;&#93;.google.clientSecret { #_spec_identityproviders_google_clientsecret }
 
 Description
 :   clientSecret is a required reference to the secret by name containing the oauth client secret. The key "clientSecret" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -284,7 +284,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].htpasswd { #_spec_identityproviders_htpasswd }
+### .spec.identityProviders&#91;&#93;.htpasswd { #_spec_identityproviders_htpasswd }
 
 Description
 :   htpasswd enables user authentication using an HTPasswd file to validate credentials
@@ -298,7 +298,7 @@ Type
 | ---------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `fileData` | `object` | fileData is a required reference to a secret by name containing the data to use as the htpasswd file. The key "htpasswd" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. If the specified htpasswd data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config. |
 
-### .spec.identityProviders\[\].htpasswd.fileData { #_spec_identityproviders_htpasswd_filedata }
+### .spec.identityProviders&#91;&#93;.htpasswd.fileData { #_spec_identityproviders_htpasswd_filedata }
 
 Description
 :   fileData is a required reference to a secret by name containing the data to use as the htpasswd file. The key "htpasswd" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. If the specified htpasswd data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -315,7 +315,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].keystone { #_spec_identityproviders_keystone }
+### .spec.identityProviders&#91;&#93;.keystone { #_spec_identityproviders_keystone }
 
 Description
 :   keystone enables user authentication using keystone password credentials
@@ -333,7 +333,7 @@ Type
 | `tlsClientKey`  | `object` | tlsClientKey is an optional reference to a secret by name that contains the PEM-encoded TLS private key for the client certificate referenced in tlsClientCert. The key "tls.key" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. If the specified certificate data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.                                                                   |
 | `url`           | `string` | url is the remote URL to connect to                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
-### .spec.identityProviders\[\].keystone.ca { #_spec_identityproviders_keystone_ca }
+### .spec.identityProviders&#91;&#93;.keystone.ca { #_spec_identityproviders_keystone_ca }
 
 Description
 :   ca is an optional reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. The key "ca.crt" is used to locate the data. If specified and the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. If empty, the default system roots are used. The namespace for this config map is openshift-config.
@@ -350,7 +350,7 @@ Required
 | -------- | -------- | ------------------------------------------------------ |
 | `name`   | `string` | name is the metadata.name of the referenced config map |
 
-### .spec.identityProviders\[\].keystone.tlsClientCert { #_spec_identityproviders_keystone_tlsclientcert }
+### .spec.identityProviders&#91;&#93;.keystone.tlsClientCert { #_spec_identityproviders_keystone_tlsclientcert }
 
 Description
 :   tlsClientCert is an optional reference to a secret by name that contains the PEM-encoded TLS client certificate to present when connecting to the server. The key "tls.crt" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. If the specified certificate data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -367,7 +367,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].keystone.tlsClientKey { #_spec_identityproviders_keystone_tlsclientkey }
+### .spec.identityProviders&#91;&#93;.keystone.tlsClientKey { #_spec_identityproviders_keystone_tlsclientkey }
 
 Description
 :   tlsClientKey is an optional reference to a secret by name that contains the PEM-encoded TLS private key for the client certificate referenced in tlsClientCert. The key "tls.key" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. If the specified certificate data is not valid, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -384,7 +384,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].ldap { #_spec_identityproviders_ldap }
+### .spec.identityProviders&#91;&#93;.ldap { #_spec_identityproviders_ldap }
 
 Description
 :   ldap enables user authentication using LDAP credentials
@@ -403,7 +403,7 @@ Type
 | `insecure`     | `boolean` | insecure, if true, indicates the connection should not use TLS WARNING: Should not be set to `true` with the URL scheme "ldaps://" as "ldaps://" URLs always          attempt to connect using TLS, even when `insecure` is set to `true` When `true`, "ldap://" URLS connect insecurely. When `false`, "ldap://" URLs are upgraded to a TLS connection using StartTLS as specified in https://tools.ietf.org/html/rfc2830.                                                                                              |
 | `url`          | `string`  | url is an RFC 2255 URL which specifies the LDAP search parameters to use. The syntax of the URL is: ldap://host:port/basedn?attribute?scope?filter                                                                                                                                                                                                                                                                                                                                                                       |
 
-### .spec.identityProviders\[\].ldap.attributes { #_spec_identityproviders_ldap_attributes }
+### .spec.identityProviders&#91;&#93;.ldap.attributes { #_spec_identityproviders_ldap_attributes }
 
 Description
 :   attributes maps LDAP attributes to identities
@@ -420,7 +420,7 @@ Type
 | `name`              | `array (string)` | name is the list of attributes whose values should be used as the display name. Optional. If unspecified, no display name is set for the identity LDAP standard display name attribute is "cn"                                                                         |
 | `preferredUsername` | `array (string)` | preferredUsername is the list of attributes whose values should be used as the preferred username. LDAP standard login attribute is "uid"                                                                                                                              |
 
-### .spec.identityProviders\[\].ldap.bindPassword { #_spec_identityproviders_ldap_bindpassword }
+### .spec.identityProviders&#91;&#93;.ldap.bindPassword { #_spec_identityproviders_ldap_bindpassword }
 
 Description
 :   bindPassword is an optional reference to a secret by name containing a password to bind with during the search phase. The key "bindPassword" is used to locate the data. If specified and the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -437,7 +437,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].ldap.ca { #_spec_identityproviders_ldap_ca }
+### .spec.identityProviders&#91;&#93;.ldap.ca { #_spec_identityproviders_ldap_ca }
 
 Description
 :   ca is an optional reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. The key "ca.crt" is used to locate the data. If specified and the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. If empty, the default system roots are used. The namespace for this config map is openshift-config.
@@ -454,7 +454,7 @@ Required
 | -------- | -------- | ------------------------------------------------------ |
 | `name`   | `string` | name is the metadata.name of the referenced config map |
 
-### .spec.identityProviders\[\].openID { #_spec_identityproviders_openid }
+### .spec.identityProviders&#91;&#93;.openID { #_spec_identityproviders_openid }
 
 Description
 :   openID enables user authentication using OpenID credentials
@@ -474,7 +474,7 @@ Type
 | `extraScopes`              | `array (string)`  | extraScopes are any scopes to request in addition to the standard "openid" scope.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `issuer`                   | `string`          | issuer is the URL that the OpenID Provider asserts as its Issuer Identifier. It must use the https scheme with no query or fragment component.                                                                                                                                                                                                                                                                                                                                                                           |
 
-### .spec.identityProviders\[\].openID.ca { #_spec_identityproviders_openid_ca }
+### .spec.identityProviders&#91;&#93;.openID.ca { #_spec_identityproviders_openid_ca }
 
 Description
 :   ca is an optional reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. The key "ca.crt" is used to locate the data. If specified and the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. If empty, the default system roots are used. The namespace for this config map is openshift-config.
@@ -491,7 +491,7 @@ Required
 | -------- | -------- | ------------------------------------------------------ |
 | `name`   | `string` | name is the metadata.name of the referenced config map |
 
-### .spec.identityProviders\[\].openID.claims { #_spec_identityproviders_openid_claims }
+### .spec.identityProviders&#91;&#93;.openID.claims { #_spec_identityproviders_openid_claims }
 
 Description
 :   claims mappings
@@ -508,7 +508,7 @@ Type
 | `name`              | `array (string)` | name is the list of claims whose values should be used as the display name. Optional. If unspecified, no display name is set for the identity                                                                      |
 | `preferredUsername` | `array (string)` | preferredUsername is the list of claims whose values should be used as the preferred username. If unspecified, the preferred username is determined from the value of the sub claim                                |
 
-### .spec.identityProviders\[\].openID.clientSecret { #_spec_identityproviders_openid_clientsecret }
+### .spec.identityProviders&#91;&#93;.openID.clientSecret { #_spec_identityproviders_openid_clientsecret }
 
 Description
 :   clientSecret is a required reference to the secret by name containing the oauth client secret. The key "clientSecret" is used to locate the data. If the secret or expected key is not found, the identity provider is not honored. The namespace for this secret is openshift-config.
@@ -525,7 +525,7 @@ Required
 | -------- | -------- | -------------------------------------------------- |
 | `name`   | `string` | name is the metadata.name of the referenced secret |
 
-### .spec.identityProviders\[\].requestHeader { #_spec_identityproviders_requestheader }
+### .spec.identityProviders&#91;&#93;.requestHeader { #_spec_identityproviders_requestheader }
 
 Description
 :   requestHeader enables user authentication using request header credentials
@@ -546,7 +546,7 @@ Type
 | `nameHeaders`              | `array (string)` | nameHeaders is the set of headers to check for the display name                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | `preferredUsernameHeaders` | `array (string)` | preferredUsernameHeaders is the set of headers to check for the preferred username                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### .spec.identityProviders\[\].requestHeader.ca { #_spec_identityproviders_requestheader_ca }
+### .spec.identityProviders&#91;&#93;.requestHeader.ca { #_spec_identityproviders_requestheader_ca }
 
 Description
 :   ca is a required reference to a config map by name containing the PEM-encoded CA bundle. It is used as a trust anchor to validate the TLS certificate presented by the remote server. Specifically, it allows verification of incoming requests to prevent header spoofing. The key "ca.crt" is used to locate the data. If the config map or expected key is not found, the identity provider is not honored. If the specified ca data is not valid, the identity provider is not honored. The namespace for this config map is openshift-config.

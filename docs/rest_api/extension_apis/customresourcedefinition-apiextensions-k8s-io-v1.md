@@ -2,7 +2,7 @@
 title: "CustomResourceDefinition [apiextensions.k8s.io/v1]"
 ---
 
-# CustomResourceDefinition \[apiextensions.k8s.io/v1\] { #customresourcedefinition-apiextensions-k8s-io-v1 }
+# CustomResourceDefinition &#91;apiextensions.k8s.io/v1&#93; { #customresourcedefinition-apiextensions-k8s-io-v1 }
 
 Description
 :   CustomResourceDefinition represents a resource that should be exposed on the API server.  Its name MUST be in the format <.spec.name>.<.spec.group>.
@@ -157,7 +157,7 @@ Type
     `array`
     ```
 
-### .spec.versions\[\] { #_spec_versions_2 }
+### .spec.versions&#91;&#93; { #_spec_versions_2 }
 
 Description
 :   CustomResourceDefinitionVersion describes a version for CRD.
@@ -186,7 +186,7 @@ Required
 | `storage`                    | `boolean` | storage indicates this version should be used when persisting custom resources to storage. There must be exactly one version with storage=true.                                                                                                                                             |
 | `subresources`               | `object`  | CustomResourceSubresources defines the status and scale subresources for CustomResources.                                                                                                                                                                                                   |
 
-### .spec.versions\[\].additionalPrinterColumns { #_spec_versions_additionalprintercolumns }
+### .spec.versions&#91;&#93;.additionalPrinterColumns { #_spec_versions_additionalprintercolumns }
 
 Description
 :   additionalPrinterColumns specifies additional columns returned in Table output. See https://kubernetes.io/docs/reference/using-api/api-concepts/#receiving-resources-as-tables for details. If no columns are specified, a single column displaying the age of the custom resource is used.
@@ -196,7 +196,7 @@ Type
     `array`
     ```
 
-### .spec.versions\[\].additionalPrinterColumns\[\] { #_spec_versions_additionalprintercolumns_2 }
+### .spec.versions&#91;&#93;.additionalPrinterColumns&#91;&#93; { #_spec_versions_additionalprintercolumns_2 }
 
 Description
 :   CustomResourceColumnDefinition specifies a column for server side printing.
@@ -220,7 +220,7 @@ Required
 | `priority`    | `integer` | priority is an integer defining the relative importance of this column compared to others. Lower numbers are considered higher priority. Columns that may be omitted in limited space scenarios should be given a priority greater than 0.                                                      |
 | `type`        | `string`  | type is an OpenAPI type definition for this column. See https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#data-types for details.                                                                                                                                        |
 
-### .spec.versions\[\].schema { #_spec_versions_schema }
+### .spec.versions&#91;&#93;.schema { #_spec_versions_schema }
 
 Description
 :   CustomResourceValidation is a list of validation methods for CustomResources.
@@ -234,7 +234,7 @@ Type
 | ----------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | `openAPIV3Schema` | [\`\`](../objects.md#io-k8s-apiextensions-apiserver-pkg-apis-apiextensions-v1-JSONSchemaProps) | openAPIV3Schema is the OpenAPI v3 schema to use for validation and pruning. |
 
-### .spec.versions\[\].selectableFields { #_spec_versions_selectablefields }
+### .spec.versions&#91;&#93;.selectableFields { #_spec_versions_selectablefields }
 
 Description
 :   selectableFields specifies paths to fields that may be used as field selectors. A maximum of 8 selectable fields are allowed. See https://kubernetes.io/docs/concepts/overview/working-with-objects/field-selectors
@@ -244,7 +244,7 @@ Type
     `array`
     ```
 
-### .spec.versions\[\].selectableFields\[\] { #_spec_versions_selectablefields_2 }
+### .spec.versions&#91;&#93;.selectableFields&#91;&#93; { #_spec_versions_selectablefields_2 }
 
 Description
 :   SelectableField specifies the JSON path of a field that may be used with field selectors.
@@ -261,7 +261,7 @@ Required
 | ---------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `jsonPath` | `string` | jsonPath is a simple JSON path which is evaluated against each custom resource to produce a field selector value. Only JSON paths without the array notation are allowed. Must point to a field of type string, boolean or integer. Types with enum values and strings with formats are allowed. If jsonPath refers to absent field in a resource, the jsonPath evaluates to an empty string. Must not point to metdata fields. Required. |
 
-### .spec.versions\[\].subresources { #_spec_versions_subresources }
+### .spec.versions&#91;&#93;.subresources { #_spec_versions_subresources }
 
 Description
 :   CustomResourceSubresources defines the status and scale subresources for CustomResources.
@@ -276,7 +276,7 @@ Type
 | `scale`  | `object` | CustomResourceSubresourceScale defines how to serve the scale subresource for CustomResources.                                                                                                                                                                                                                                                                                                                                                                           |
 | `status` | `object` | CustomResourceSubresourceStatus defines how to serve the status subresource for CustomResources. Status is represented by the `.status` JSON path inside of a CustomResource. When set, \* exposes a /status subresource for the custom resource \* PUT requests to the /status subresource take a custom resource object, and ignore changes to anything except the status stanza \* PUT/POST/PATCH requests to the custom resource ignore changes to the status stanza |
 
-### .spec.versions\[\].subresources.scale { #_spec_versions_subresources_scale }
+### .spec.versions&#91;&#93;.subresources.scale { #_spec_versions_subresources_scale }
 
 Description
 :   CustomResourceSubresourceScale defines how to serve the scale subresource for CustomResources.
@@ -296,7 +296,7 @@ Required
 | `specReplicasPath`   | `string` | specReplicasPath defines the JSON path inside of a custom resource that corresponds to Scale `spec.replicas`. Only JSON paths without the array notation are allowed. Must be a JSON Path under `.spec`. If there is no value under the given path in the custom resource, the `/scale` subresource will return an error on GET.                                                                                                                                                                                                                                                                                                                                                                                              |
 | `statusReplicasPath` | `string` | statusReplicasPath defines the JSON path inside of a custom resource that corresponds to Scale `status.replicas`. Only JSON paths without the array notation are allowed. Must be a JSON Path under `.status`. If there is no value under the given path in the custom resource, the `status.replicas` value in the `/scale` subresource will default to 0.                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.versions\[\].subresources.status { #_spec_versions_subresources_status }
+### .spec.versions&#91;&#93;.subresources.status { #_spec_versions_subresources_status }
 
 Description
 :   CustomResourceSubresourceStatus defines how to serve the status subresource for CustomResources. Status is represented by the `.status` JSON path inside of a CustomResource. When set, \* exposes a /status subresource for the custom resource \* PUT requests to the /status subresource take a custom resource object, and ignore changes to anything except the status stanza \* PUT/POST/PATCH requests to the custom resource ignore changes to the status stanza
@@ -357,7 +357,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   CustomResourceDefinitionCondition contains details for the current condition of this pod.
@@ -371,14 +371,14 @@ Required
 :   - `type`
     - `status`
 
-| Property             | Type                                                              | Description                                                                                                                                                                                                                                                                                   |
-| -------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `lastTransitionTime` | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time) | lastTransitionTime last time the condition transitioned from one status to another.                                                                                                                                                                                                           |
-| `message`            | `string`                                                          | message is a human-readable message indicating details about last transition.                                                                                                                                                                                                                 |
-| `observedGeneration` | `integer`                                                         | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance. |
-| `reason`             | `string`                                                          | reason is a unique, one-word, CamelCase reason for the condition’s last transition.                                                                                                                                                                                                           |
-| `status`             | `string`                                                          | status is the status of the condition. Can be True, False, Unknown.                                                                                                                                                                                                                           |
-| `type`               | `string`                                                          | type is the type of the condition. Types include Established, NamesAccepted and Terminating.                                                                                                                                                                                                  |
+| Property             | Type                                                              | Description                                                                                                                                                                                                                                                                                         |
+| -------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `lastTransitionTime` | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time) | lastTransitionTime last time the condition transitioned from one status to another.                                                                                                                                                                                                                 |
+| `message`            | `string`                                                          | message is a human-readable message indicating details about last transition.                                                                                                                                                                                                                       |
+| `observedGeneration` | `integer`                                                         | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance. |
+| `reason`             | `string`                                                          | reason is a unique, one-word, CamelCase reason for the condition’s last transition.                                                                                                                                                                                                                 |
+| `status`             | `string`                                                          | status is the status of the condition. Can be True, False, Unknown.                                                                                                                                                                                                                                 |
+| `type`               | `string`                                                          | type is the type of the condition. Types include Established, NamesAccepted and Terminating.                                                                                                                                                                                                        |
 
 ## API endpoints { #_api_endpoints }
 

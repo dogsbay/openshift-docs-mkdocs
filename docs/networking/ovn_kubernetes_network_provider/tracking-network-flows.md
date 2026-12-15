@@ -192,4 +192,4 @@ As a cluster administrator, you can configure the Cluster Network Operator (CNO)
 
 **Additional resources**
 
-- \[Network [operator.openshift.io/v1\]](../../rest_api/operator_apis/network-operator-openshift-io-v1.md#network-operator-openshift-io-v1)
+- &#91;Network [operator.openshift.io/v1&#93;](../../rest_api/operator_apis/network-operator-openshift-io-v1.md#network-operator-openshift-io-v1)

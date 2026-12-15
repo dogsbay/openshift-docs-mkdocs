@@ -2,7 +2,7 @@
 title: "ClusterAutoscaler [autoscaling.openshift.io/v1]"
 ---
 
-# ClusterAutoscaler \[autoscaling.openshift.io/v1\] { #clusterautoscaler-autoscaling-openshift-io-v1 }
+# ClusterAutoscaler &#91;autoscaling.openshift.io/v1&#93; { #clusterautoscaler-autoscaling-openshift-io-v1 }
 
 Description
 :   ClusterAutoscaler is the Schema for the clusterautoscalers API
@@ -94,7 +94,7 @@ Type
     `array`
     ```
 
-### .spec.resourceLimits.gpus\[\] { #_spec_resourcelimits_gpus_2 }
+### .spec.resourceLimits.gpus&#91;&#93; { #_spec_resourcelimits_gpus_2 }
 
 Description
 

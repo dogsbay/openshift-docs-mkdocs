@@ -2,7 +2,7 @@
 title: "APIRequestCount [apiserver.openshift.io/v1]"
 ---
 
-# APIRequestCount \[apiserver.openshift.io/v1\] { #apirequestcount-apiserver-openshift-io-v1 }
+# APIRequestCount &#91;apiserver.openshift.io/v1&#93; { #apirequestcount-apiserver-openshift-io-v1 }
 
 Description
 :   APIRequestCount tracks requests made to an API. The instance name must be of the form `resource.version.group`, matching the resource. Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer).
@@ -49,15 +49,15 @@ Type
     `object`
     ```
 
-| Property           | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| ------------------ | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `conditions`       | `array`   | conditions contains details of the current status of this API Resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| `conditions[]`     | `object`  | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example,  type FooStatus struct{ // Represents the observations of a foo’s current state. // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" // +patchMergeKey=type // +patchStrategy=merge // +listType=map // +listMapKey=type Conditions \[\]metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`  // other fields } |
-| `currentHour`      | `object`  | currentHour contains request history for the current hour. This is porcelain to make the API easier to read by humans seeing if they addressed a problem. This field is reset on the hour.                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| `last24h`          | `array`   | last24h contains request history for the last 24 hours, indexed by the hour, so 12:00AM-12:59 is in index 0, 6am-6:59am is index 6, etc. The index of the current hour is updated live and then duplicated into the requestsLastHour field.                                                                                                                                                                                                                                                                                                                                                                              |
-| `last24h[]`        | `object`  | PerResourceAPIRequestLog logs request for various nodes.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| `removedInRelease` | `string`  | removedInRelease is when the API will be removed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| `requestCount`     | `integer` | requestCount is a sum of all requestCounts across all current hours, nodes, and users.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Property           | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ------------------ | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `conditions`       | `array`   | conditions contains details of the current status of this API Resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| `conditions[]`     | `object`  | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example,  type FooStatus struct{ // Represents the observations of a foo’s current state. // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" // +patchMergeKey=type // +patchStrategy=merge // +listType=map // +listMapKey=type Conditions &#91;&#93;metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`  // other fields } |
+| `currentHour`      | `object`  | currentHour contains request history for the current hour. This is porcelain to make the API easier to read by humans seeing if they addressed a problem. This field is reset on the hour.                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| `last24h`          | `array`   | last24h contains request history for the last 24 hours, indexed by the hour, so 12:00AM-12:59 is in index 0, 6am-6:59am is index 6, etc. The index of the current hour is updated live and then duplicated into the requestsLastHour field.                                                                                                                                                                                                                                                                                                                                                                                    |
+| `last24h[]`        | `object`  | PerResourceAPIRequestLog logs request for various nodes.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `removedInRelease` | `string`  | removedInRelease is when the API will be removed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| `requestCount`     | `integer` | requestCount is a sum of all requestCounts across all current hours, nodes, and users.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 ### .status.conditions { #_status_conditions }
 
@@ -69,10 +69,10 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
-:   Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example, type FooStatus struct{ // Represents the observations of a foo’s current state. // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" // +patchMergeKey=type // +patchStrategy=merge // +listType=map // +listMapKey=type Conditions \[\]metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"` // other fields }
+:   Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example, type FooStatus struct{ // Represents the observations of a foo’s current state. // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" // +patchMergeKey=type // +patchStrategy=merge // +listType=map // +listMapKey=type Conditions &#91;&#93;metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"` // other fields }
 
 Type
 :   ```
@@ -90,7 +90,7 @@ Required
 | -------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                                   |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                               |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                           |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                     |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty.         |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                                   |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase. --- Many .condition.type values are consistent across resources like Available, but because arbitrary conditions can be useful (see .node.status.conditions), the ability to deconflict is important. The regex it matches is (dns1123SubdomainFmt/)?(qualifiedNameFmt) |
@@ -121,7 +121,7 @@ Type
     `array`
     ```
 
-### .status.currentHour.byNode\[\] { #_status_currenthour_bynode_2 }
+### .status.currentHour.byNode&#91;&#93; { #_status_currenthour_bynode_2 }
 
 Description
 :   PerNodeAPIRequestLog contains logs of requests to a certain node.
@@ -138,7 +138,7 @@ Type
 | `nodeName`     | `string`  | nodeName where the request are being handled.                                                                                                                                                                                                                                                    |
 | `requestCount` | `integer` | requestCount is a sum of all requestCounts across all users, even those outside of the top 10 users.                                                                                                                                                                                             |
 
-### .status.currentHour.byNode\[\].byUser { #_status_currenthour_bynode_byuser }
+### .status.currentHour.byNode&#91;&#93;.byUser { #_status_currenthour_bynode_byuser }
 
 Description
 :   byUser contains request details by top .spec.numberOfUsersToReport users. Note that because in the case of an apiserver, restart the list of top users is determined on a best-effort basis, the list might be imprecise. In addition, some system users may be explicitly included in the list.
@@ -148,7 +148,7 @@ Type
     `array`
     ```
 
-### .status.currentHour.byNode\[\].byUser\[\] { #_status_currenthour_bynode_byuser_2 }
+### .status.currentHour.byNode&#91;&#93;.byUser&#91;&#93; { #_status_currenthour_bynode_byuser_2 }
 
 Description
 :   PerUserAPIRequestCount contains logs of a user’s requests.
@@ -166,7 +166,7 @@ Type
 | `userAgent`    | `string`  | userAgent that made the request. The same user often has multiple binaries which connect (pods with many containers).  The different binaries will have different userAgents, but the same user.  In addition, we have userAgents with version information embedded and the userName isn’t likely to change. |
 | `username`     | `string`  | userName that made the request.                                                                                                                                                                                                                                                                              |
 
-### .status.currentHour.byNode\[\].byUser\[\].byVerb { #_status_currenthour_bynode_byuser_byverb }
+### .status.currentHour.byNode&#91;&#93;.byUser&#91;&#93;.byVerb { #_status_currenthour_bynode_byuser_byverb }
 
 Description
 :   byVerb details by verb.
@@ -176,7 +176,7 @@ Type
     `array`
     ```
 
-### .status.currentHour.byNode\[\].byUser\[\].byVerb\[\] { #_status_currenthour_bynode_byuser_byverb_2 }
+### .status.currentHour.byNode&#91;&#93;.byUser&#91;&#93;.byVerb&#91;&#93; { #_status_currenthour_bynode_byuser_byverb_2 }
 
 Description
 :   PerVerbAPIRequestCount requestCounts requests by API request verb.
@@ -201,7 +201,7 @@ Type
     `array`
     ```
 
-### .status.last24h\[\] { #_status_last24h_2 }
+### .status.last24h&#91;&#93; { #_status_last24h_2 }
 
 Description
 :   PerResourceAPIRequestLog logs request for various nodes.
@@ -217,7 +217,7 @@ Type
 | `byNode[]`     | `object`  | PerNodeAPIRequestLog contains logs of requests to a certain node. |
 | `requestCount` | `integer` | requestCount is a sum of all requestCounts across nodes.          |
 
-### .status.last24h\[\].byNode { #_status_last24h_bynode }
+### .status.last24h&#91;&#93;.byNode { #_status_last24h_bynode }
 
 Description
 :   byNode contains logs of requests per node.
@@ -227,7 +227,7 @@ Type
     `array`
     ```
 
-### .status.last24h\[\].byNode\[\] { #_status_last24h_bynode_2 }
+### .status.last24h&#91;&#93;.byNode&#91;&#93; { #_status_last24h_bynode_2 }
 
 Description
 :   PerNodeAPIRequestLog contains logs of requests to a certain node.
@@ -244,7 +244,7 @@ Type
 | `nodeName`     | `string`  | nodeName where the request are being handled.                                                                                                                                                                                                                                                    |
 | `requestCount` | `integer` | requestCount is a sum of all requestCounts across all users, even those outside of the top 10 users.                                                                                                                                                                                             |
 
-### .status.last24h\[\].byNode\[\].byUser { #_status_last24h_bynode_byuser }
+### .status.last24h&#91;&#93;.byNode&#91;&#93;.byUser { #_status_last24h_bynode_byuser }
 
 Description
 :   byUser contains request details by top .spec.numberOfUsersToReport users. Note that because in the case of an apiserver, restart the list of top users is determined on a best-effort basis, the list might be imprecise. In addition, some system users may be explicitly included in the list.
@@ -254,7 +254,7 @@ Type
     `array`
     ```
 
-### .status.last24h\[\].byNode\[\].byUser\[\] { #_status_last24h_bynode_byuser_2 }
+### .status.last24h&#91;&#93;.byNode&#91;&#93;.byUser&#91;&#93; { #_status_last24h_bynode_byuser_2 }
 
 Description
 :   PerUserAPIRequestCount contains logs of a user’s requests.
@@ -272,7 +272,7 @@ Type
 | `userAgent`    | `string`  | userAgent that made the request. The same user often has multiple binaries which connect (pods with many containers).  The different binaries will have different userAgents, but the same user.  In addition, we have userAgents with version information embedded and the userName isn’t likely to change. |
 | `username`     | `string`  | userName that made the request.                                                                                                                                                                                                                                                                              |
 
-### .status.last24h\[\].byNode\[\].byUser\[\].byVerb { #_status_last24h_bynode_byuser_byverb }
+### .status.last24h&#91;&#93;.byNode&#91;&#93;.byUser&#91;&#93;.byVerb { #_status_last24h_bynode_byuser_byverb }
 
 Description
 :   byVerb details by verb.
@@ -282,7 +282,7 @@ Type
     `array`
     ```
 
-### .status.last24h\[\].byNode\[\].byUser\[\].byVerb\[\] { #_status_last24h_bynode_byuser_byverb_2 }
+### .status.last24h&#91;&#93;.byNode&#91;&#93;.byUser&#91;&#93;.byVerb&#91;&#93; { #_status_last24h_bynode_byuser_byverb_2 }
 
 Description
 :   PerVerbAPIRequestCount requestCounts requests by API request verb.

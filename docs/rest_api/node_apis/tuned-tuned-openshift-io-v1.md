@@ -2,7 +2,7 @@
 title: "Tuned [tuned.openshift.io/v1]"
 ---
 
-# Tuned \[tuned.openshift.io/v1\] { #tuned-tuned-openshift-io-v1 }
+# Tuned &#91;tuned.openshift.io/v1&#93; { #tuned-tuned-openshift-io-v1 }
 
 Description
 :   Tuned is a collection of rules that allows cluster-wide deployment of node-level sysctls and more flexibility to add custom tuning specified by user needs.  These rules are translated and passed to all containerized Tuned daemons running in the cluster in the format that the daemons understand. The responsibility for applying the node-level tuning then lies with the containerized Tuned daemons. More info: https://github.com/openshift/cluster-node-tuning-operator
@@ -50,7 +50,7 @@ Type
     `array`
     ```
 
-### .spec.profile\[\] { #_spec_profile_2 }
+### .spec.profile&#91;&#93; { #_spec_profile_2 }
 
 Description
 :   A Tuned profile.
@@ -79,7 +79,7 @@ Type
     `array`
     ```
 
-### .spec.recommend\[\] { #_spec_recommend_2 }
+### .spec.recommend&#91;&#93; { #_spec_recommend_2 }
 
 Description
 :   Selection logic for a single Tuned profile.
@@ -102,7 +102,7 @@ Required
 | `priority`            | `integer`         | Tuned profile priority. Highest priority is 0.                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | `profile`             | `string`          | Name of the Tuned profile to recommend.                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .spec.recommend\[\].match { #_spec_recommend_match }
+### .spec.recommend&#91;&#93;.match { #_spec_recommend_match }
 
 Description
 :   Rules governing application of a Tuned profile connected by logical OR operator.
@@ -112,7 +112,7 @@ Type
     `array`
     ```
 
-### .spec.recommend\[\].match\[\] { #_spec_recommend_match_2 }
+### .spec.recommend&#91;&#93;.match&#91;&#93; { #_spec_recommend_match_2 }
 
 Description
 :   Rules governing application of a Tuned profile.
@@ -129,10 +129,10 @@ Required
 | -------- | ------------------- | ---------------------------------------------------------------------------------------------- |
 | `label`  | `string`            | Node or Pod label name.                                                                        |
 | `match`  | `array (undefined)` | Additional rules governing application of the tuned profile connected by logical AND operator. |
-| `type`   | `string`            | Match type: \[node/pod\]. If omitted, "node" is assumed.                                       |
+| `type`   | `string`            | Match type: &#91;node/pod&#93;. If omitted, "node" is assumed.                                 |
 | `value`  | `string`            | Node or Pod label value. If omitted, the presence of label name is enough to match.            |
 
-### .spec.recommend\[\].operand { #_spec_recommend_operand }
+### .spec.recommend&#91;&#93;.operand { #_spec_recommend_operand }
 
 Description
 :   Optional operand configuration.
@@ -148,7 +148,7 @@ Type
 | `tunedConfig` | `object`  | Global configuration for the TuneD daemon as defined in tuned-main.conf   |
 | `verbosity`   | `integer` | klog logging verbosity                                                    |
 
-### .spec.recommend\[\].operand.tunedConfig { #_spec_recommend_operand_tunedconfig }
+### .spec.recommend&#91;&#93;.operand.tunedConfig { #_spec_recommend_operand_tunedconfig }
 
 Description
 :   Global configuration for the TuneD daemon as defined in tuned-main.conf
@@ -187,7 +187,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   StatusCondition represents a partial state of the per-node Profile application.

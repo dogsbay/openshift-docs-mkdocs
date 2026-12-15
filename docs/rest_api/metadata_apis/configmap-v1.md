@@ -2,7 +2,7 @@
 title: "ConfigMap [v1]"
 ---
 
-# ConfigMap \[v1\] { #configmap-v1 }
+# ConfigMap &#91;v1&#93; { #configmap-v1 }
 
 Description
 :   ConfigMap holds configuration data for pods to consume.

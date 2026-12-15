@@ -2,7 +2,7 @@
 title: "InsightsOperator [operator.openshift.io/v1]"
 ---
 
-# InsightsOperator \[operator.openshift.io/v1\] { #insightsoperator-operator-openshift-io-v1 }
+# InsightsOperator &#91;operator.openshift.io/v1&#93; { #insightsoperator-operator-openshift-io-v1 }
 
 Description
 :   InsightsOperator holds cluster-wide information about the Insights Operator. Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer).
@@ -75,7 +75,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -120,7 +120,7 @@ Type
     `array`
     ```
 
-### .status.gatherStatus.gatherers\[\] { #_status_gatherstatus_gatherers_2 }
+### .status.gatherStatus.gatherers&#91;&#93; { #_status_gatherstatus_gatherers_2 }
 
 Description
 :   gathererStatus represents information about a particular data gatherer.
@@ -135,14 +135,14 @@ Required
     - `lastGatherDuration`
     - `name`
 
-| Property             | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `conditions`         | `array`  | conditions provide details on the status of each gatherer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| `conditions[]`       | `object` | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example, type FooStatus struct{     // Represents the observations of a foo’s current state.     // Known .status.conditions.type are: "Available", "Progressing", and "Degraded"     // +patchMergeKey=type     // +patchStrategy=merge     // +listType=map     // +listMapKey=type     Conditions \[\]metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`      // other fields } |
-| `lastGatherDuration` | `string` | lastGatherDuration represents the time spent gathering.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| `name`               | `string` | name is the name of the gatherer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Property             | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `conditions`         | `array`  | conditions provide details on the status of each gatherer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `conditions[]`       | `object` | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example, type FooStatus struct{     // Represents the observations of a foo’s current state.     // Known .status.conditions.type are: "Available", "Progressing", and "Degraded"     // +patchMergeKey=type     // +patchStrategy=merge     // +listType=map     // +listMapKey=type     Conditions &#91;&#93;metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`      // other fields } |
+| `lastGatherDuration` | `string` | lastGatherDuration represents the time spent gathering.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `name`               | `string` | name is the name of the gatherer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-### .status.gatherStatus.gatherers\[\].conditions { #_status_gatherstatus_gatherers_conditions }
+### .status.gatherStatus.gatherers&#91;&#93;.conditions { #_status_gatherstatus_gatherers_conditions }
 
 Description
 :   conditions provide details on the status of each gatherer.
@@ -152,10 +152,10 @@ Type
     `array`
     ```
 
-### .status.gatherStatus.gatherers\[\].conditions\[\] { #_status_gatherstatus_gatherers_conditions_2 }
+### .status.gatherStatus.gatherers&#91;&#93;.conditions&#91;&#93; { #_status_gatherstatus_gatherers_conditions_2 }
 
 Description
-:   Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example, type FooStatus struct{     // Represents the observations of a foo’s current state.     // Known .status.conditions.type are: "Available", "Progressing", and "Degraded"     // +patchMergeKey=type     // +patchStrategy=merge     // +listType=map     // +listMapKey=type     Conditions \[\]metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"` // other fields }
+:   Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example, type FooStatus struct{     // Represents the observations of a foo’s current state.     // Known .status.conditions.type are: "Available", "Progressing", and "Degraded"     // +patchMergeKey=type     // +patchStrategy=merge     // +listType=map     // +listMapKey=type     Conditions &#91;&#93;metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"` // other fields }
 
 Type
 :   ```
@@ -173,7 +173,7 @@ Required
 | -------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                                   |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                               |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                           |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                     |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty.         |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                                   |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase. --- Many .condition.type values are consistent across resources like Available, but because arbitrary conditions can be useful (see .node.status.conditions), the ability to deconflict is important. The regex it matches is (dns1123SubdomainFmt/)?(qualifiedNameFmt) |
@@ -188,7 +188,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.
@@ -233,7 +233,7 @@ Type
     `array`
     ```
 
-### .status.insightsReport.healthChecks\[\] { #_status_insightsreport_healthchecks_2 }
+### .status.insightsReport.healthChecks&#91;&#93; { #_status_insightsreport_healthchecks_2 }
 
 Description
 :   healthCheck represents an Insights health check attributes.

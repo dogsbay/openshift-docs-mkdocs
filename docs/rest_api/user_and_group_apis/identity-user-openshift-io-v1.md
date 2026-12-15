@@ -2,7 +2,7 @@
 title: "Identity [user.openshift.io/v1]"
 ---
 
-# Identity \[user.openshift.io/v1\] { #identity-user-openshift-io-v1 }
+# Identity &#91;user.openshift.io/v1&#93; { #identity-user-openshift-io-v1 }
 
 Description
 :   Identity records a successful authentication of a user with an identity provider. The information about the source of authentication is stored on the identity, and the identity is then associated with a single user object. Multiple identities can reference a single user. Information retrieved from the authentication provider is stored in the extra field using a schema determined by the provider.

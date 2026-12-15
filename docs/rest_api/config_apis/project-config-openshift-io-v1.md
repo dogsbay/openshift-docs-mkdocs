@@ -2,7 +2,7 @@
 title: "Project [config.openshift.io/v1]"
 ---
 
-# Project \[config.openshift.io/v1\] { #project-config-openshift-io-v1 }
+# Project &#91;config.openshift.io/v1&#93; { #project-config-openshift-io-v1 }
 
 Description
 :   Project holds cluster-wide information about Project.  The canonical name is `cluster`

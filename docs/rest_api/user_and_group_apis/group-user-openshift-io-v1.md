@@ -2,7 +2,7 @@
 title: "Group [user.openshift.io/v1]"
 ---
 
-# Group \[user.openshift.io/v1\] { #group-user-openshift-io-v1 }
+# Group &#91;user.openshift.io/v1&#93; { #group-user-openshift-io-v1 }
 
 Description
 :   Group represents a referenceable set of Users

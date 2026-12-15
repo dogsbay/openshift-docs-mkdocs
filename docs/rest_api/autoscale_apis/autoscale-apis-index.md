@@ -4,7 +4,7 @@ title: Autoscale APIs
 
 # Autoscale APIs { #autoscale-apis }
 
-## ClusterAutoscaler \[autoscaling.openshift.io/v1\] { #_clusterautoscaler_autoscaling_openshift_iov1 }
+## ClusterAutoscaler &#91;autoscaling.openshift.io/v1&#93; { #_clusterautoscaler_autoscaling_openshift_iov1 }
 
 Description
 :   ClusterAutoscaler is the Schema for the clusterautoscalers API
@@ -14,7 +14,7 @@ Type
     `object`
     ```
 
-## MachineAutoscaler \[autoscaling.openshift.io/v1beta1\] { #_machineautoscaler_autoscaling_openshift_iov1beta1 }
+## MachineAutoscaler &#91;autoscaling.openshift.io/v1beta1&#93; { #_machineautoscaler_autoscaling_openshift_iov1beta1 }
 
 Description
 :   MachineAutoscaler is the Schema for the machineautoscalers API
@@ -24,7 +24,7 @@ Type
     `object`
     ```
 
-## HorizontalPodAutoscaler \[autoscaling/v2\] { #_horizontalpodautoscaler_autoscalingv2 }
+## HorizontalPodAutoscaler &#91;autoscaling/v2&#93; { #_horizontalpodautoscaler_autoscalingv2 }
 
 Description
 :   HorizontalPodAutoscaler is the configuration for a horizontal pod autoscaler, which automatically manages the replica count of any resource implementing the scale subresource based on the metrics specified.
@@ -34,7 +34,7 @@ Type
     `object`
     ```
 
-## Scale \[autoscaling/v1\] { #_scale_autoscalingv1 }
+## Scale &#91;autoscaling/v1&#93; { #_scale_autoscalingv1 }
 
 Description
 :   Scale represents a scaling request for a resource.

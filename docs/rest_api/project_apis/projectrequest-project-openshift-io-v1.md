@@ -2,7 +2,7 @@
 title: "ProjectRequest [project.openshift.io/v1]"
 ---
 
-# ProjectRequest \[project.openshift.io/v1\] { #projectrequest-project-openshift-io-v1 }
+# ProjectRequest &#91;project.openshift.io/v1&#93; { #projectrequest-project-openshift-io-v1 }
 
 Description
 :   ProjectRequest is the set of options necessary to fully qualify a project request

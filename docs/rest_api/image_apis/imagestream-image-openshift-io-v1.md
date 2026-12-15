@@ -2,7 +2,7 @@
 title: "ImageStream [image.openshift.io/v1]"
 ---
 
-# ImageStream \[image.openshift.io/v1\] { #imagestream-image-openshift-io-v1 }
+# ImageStream &#91;image.openshift.io/v1&#93; { #imagestream-image-openshift-io-v1 }
 
 Description
 :   An ImageStream stores a mapping of tags to images, metadata overrides that are applied when images are tagged in a stream, and an optional reference to a container image repository on a registry. Users typically update the spec.tags field to point to external images which are imported from container registries using credentials in your namespace with the pull secret type, or to existing image stream tags and images which are immediately accessible for tagging or pulling. The history of images applied to a tag is visible in the status.tags field and any user who can view an image stream is allowed to tag that image into their own image streams. Access to pull images from the integrated registry is granted by having the "get imagestreams/layers" permission on a given image stream. Users may remove a tag by deleting the imagestreamtag resource, which causes both spec and status for that tag to be removed. Image stream history is retained until an administrator runs the prune operation, which removes references that are no longer in use. To preserve a historical image, ensure there is a tag in spec pointing to that image by its digest.
@@ -68,7 +68,7 @@ Type
     `array`
     ```
 
-### .spec.tags\[\] { #_spec_tags_2 }
+### .spec.tags&#91;&#93; { #_spec_tags_2 }
 
 Description
 :   TagReference specifies optional annotations for images using this tag and an optional reference to an ImageStreamTag, ImageStreamImage, or DockerImage this tag should track.
@@ -91,7 +91,7 @@ Required
 | `reference`       | `boolean`                                                             | reference states if the tag will be imported. Default value is false, which means the tag will be imported.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | `referencePolicy` | `object`                                                              | TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.tags\[\].importPolicy { #_spec_tags_importpolicy }
+### .spec.tags&#91;&#93;.importPolicy { #_spec_tags_importpolicy }
 
 Description
 :   TagImportPolicy controls how images related to this tag will be imported.
@@ -107,7 +107,7 @@ Type
 | `insecure`   | `boolean` | insecure is true if the server may bypass certificate verification or connect directly over HTTP during image import.   |
 | `scheduled`  | `boolean` | scheduled indicates to the server that this tag should be periodically checked to ensure it is up to date, and imported |
 
-### .spec.tags\[\].referencePolicy { #_spec_tags_referencepolicy }
+### .spec.tags&#91;&#93;.referencePolicy { #_spec_tags_referencepolicy }
 
 Description
 :   TagReferencePolicy describes how pull-specs for images in this image stream tag are generated when image change triggers in deployment configs or builds are resolved. This allows the image stream author to control how images are accessed.
@@ -151,7 +151,7 @@ Type
     `array`
     ```
 
-### .status.tags\[\] { #_status_tags_2 }
+### .status.tags&#91;&#93; { #_status_tags_2 }
 
 Description
 :   NamedTagEventList relates a tag to its image history.
@@ -173,7 +173,7 @@ Required
 | `items[]`      | `object` | TagEvent is used by ImageStreamStatus to keep a historical record of images associated with a tag. |
 | `tag`          | `string` | tag is the tag for which the history is recorded                                                   |
 
-### .status.tags\[\].conditions { #_status_tags_conditions }
+### .status.tags&#91;&#93;.conditions { #_status_tags_conditions }
 
 Description
 :   conditions is an array of conditions that apply to the tag event list.
@@ -183,7 +183,7 @@ Type
     `array`
     ```
 
-### .status.tags\[\].conditions\[\] { #_status_tags_conditions_2 }
+### .status.tags&#91;&#93;.conditions&#91;&#93; { #_status_tags_conditions_2 }
 
 Description
 :   TagEventCondition contains condition information for a tag event.
@@ -207,7 +207,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.                                               |
 | `type`               | `string`                                                          | type of tag event condition, currently only ImportSuccess                                           |
 
-### .status.tags\[\].items { #_status_tags_items }
+### .status.tags&#91;&#93;.items { #_status_tags_items }
 
 Description
 :   Standard object’s metadata.
@@ -217,7 +217,7 @@ Type
     `array`
     ```
 
-### .status.tags\[\].items\[\] { #_status_tags_items_2 }
+### .status.tags&#91;&#93;.items&#91;&#93; { #_status_tags_items_2 }
 
 Description
 :   TagEvent is used by ImageStreamStatus to keep a historical record of images associated with a tag.

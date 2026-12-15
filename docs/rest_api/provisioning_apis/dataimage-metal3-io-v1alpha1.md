@@ -2,7 +2,7 @@
 title: "DataImage [metal3.io/v1alpha1]"
 ---
 
-# DataImage \[metal3.io/v1alpha1\] { #dataimage-metal3-io-v1alpha1 }
+# DataImage &#91;metal3.io/v1alpha1&#93; { #dataimage-metal3-io-v1alpha1 }
 
 Description
 :   DataImage is the Schema for the dataimages API.

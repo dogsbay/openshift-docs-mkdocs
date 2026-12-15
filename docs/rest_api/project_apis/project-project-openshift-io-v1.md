@@ -2,7 +2,7 @@
 title: "Project [project.openshift.io/v1]"
 ---
 
-# Project \[project.openshift.io/v1\] { #project-project-openshift-io-v1 }
+# Project &#91;project.openshift.io/v1&#93; { #project-project-openshift-io-v1 }
 
 Description
 :   Projects are the unit of isolation and collaboration in OpenShift. A project has one or more members, a quota on the resources that the project may consume, and the security controls on the resources in the project. Within a project, members may have different roles - project administrators can set membership, editors can create and manage the resources, and viewers can see but not access running containers. In a normal cluster project administrators are not able to alter their quotas - that is restricted to cluster administrators.

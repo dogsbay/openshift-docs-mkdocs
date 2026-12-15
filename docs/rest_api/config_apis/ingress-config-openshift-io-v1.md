@@ -2,7 +2,7 @@
 title: "Ingress [config.openshift.io/v1]"
 ---
 
-# Ingress \[config.openshift.io/v1\] { #ingress-config-openshift-io-v1 }
+# Ingress &#91;config.openshift.io/v1&#93; { #ingress-config-openshift-io-v1 }
 
 Description
 :   Ingress holds cluster-wide information about ingress, including the default ingress domain used for routes. The canonical name is `cluster`.
@@ -59,7 +59,7 @@ Type
     `array`
     ```
 
-### .spec.componentRoutes\[\] { #_spec_componentroutes_2 }
+### .spec.componentRoutes&#91;&#93; { #_spec_componentroutes_2 }
 
 Description
 :   ComponentRouteSpec allows for configuration of a route’s hostname and serving certificate.
@@ -81,7 +81,7 @@ Required
 | `namespace`                | `string` | namespace is the namespace of the route to customize.<br>The namespace and name of this componentRoute must match a corresponding entry in the list of status.componentRoutes if the route is to be customized.                                                                                                                                                                         |
 | `servingCertKeyPairSecret` | `object` | servingCertKeyPairSecret is a reference to a secret of type `kubernetes.io/tls` in the openshift-config namespace. The serving cert/key pair must match and will be used by the operator to fulfill the intent of serving with this name. If the custom hostname uses the default routing suffix of the cluster, the Secret specification for a serving certificate will not be needed. |
 
-### .spec.componentRoutes\[\].servingCertKeyPairSecret { #_spec_componentroutes_servingcertkeypairsecret }
+### .spec.componentRoutes&#91;&#93;.servingCertKeyPairSecret { #_spec_componentroutes_servingcertkeypairsecret }
 
 Description
 :   servingCertKeyPairSecret is a reference to a secret of type `kubernetes.io/tls` in the openshift-config namespace. The serving cert/key pair must match and will be used by the operator to fulfill the intent of serving with this name. If the custom hostname uses the default routing suffix of the cluster, the Secret specification for a serving certificate will not be needed.
@@ -164,7 +164,7 @@ Type
     `array`
     ```
 
-### .spec.requiredHSTSPolicies\[\] { #_spec_requiredhstspolicies_2 }
+### .spec.requiredHSTSPolicies&#91;&#93; { #_spec_requiredhstspolicies_2 }
 
 Description
 
@@ -184,7 +184,7 @@ Required
 | `namespaceSelector`       | `object`         | namespaceSelector specifies a label selector such that the policy applies only to those routes that are in namespaces with labels that match the selector, and are in one of the DomainPatterns. Defaults to the empty LabelSelector, which matches everything.                                                                                                                                                                                                                                  |
 | `preloadPolicy`           | `string`         | preloadPolicy directs the client to include hosts in its host preload list so that it never needs to do an initial load to get the HSTS header (note that this is not defined in RFC 6797 and is therefore client implementation-dependent).                                                                                                                                                                                                                                                     |
 
-### .spec.requiredHSTSPolicies\[\].maxAge { #_spec_requiredhstspolicies_maxage }
+### .spec.requiredHSTSPolicies&#91;&#93;.maxAge { #_spec_requiredhstspolicies_maxage }
 
 Description
 :   maxAge is the delta time range in seconds during which hosts are regarded as HSTS hosts. If set to 0, it negates the effect, and hosts are removed as HSTS hosts. If set to 0 and includeSubdomains is specified, all subdomains of the host are also removed as HSTS hosts. maxAge is a time-to-live value, and if this policy is not refreshed on a client, the HSTS policy will eventually expire on that client.
@@ -199,7 +199,7 @@ Type
 | `largestMaxAge`  | `integer` | The largest allowed value (in seconds) of the RequiredHSTSPolicy max-age This value can be left unspecified, in which case no upper limit is enforced.                                                                                                                                                          |
 | `smallestMaxAge` | `integer` | The smallest allowed value (in seconds) of the RequiredHSTSPolicy max-age Setting max-age=0 allows the deletion of an existing HSTS header from a host.  This is a necessary tool for administrators to quickly correct mistakes. This value can be left unspecified, in which case no lower limit is enforced. |
 
-### .spec.requiredHSTSPolicies\[\].namespaceSelector { #_spec_requiredhstspolicies_namespaceselector }
+### .spec.requiredHSTSPolicies&#91;&#93;.namespaceSelector { #_spec_requiredhstspolicies_namespaceselector }
 
 Description
 :   namespaceSelector specifies a label selector such that the policy applies only to those routes that are in namespaces with labels that match the selector, and are in one of the DomainPatterns. Defaults to the empty LabelSelector, which matches everything.
@@ -215,7 +215,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.requiredHSTSPolicies\[\].namespaceSelector.matchExpressions { #_spec_requiredhstspolicies_namespaceselector_matchexpressions }
+### .spec.requiredHSTSPolicies&#91;&#93;.namespaceSelector.matchExpressions { #_spec_requiredhstspolicies_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -225,7 +225,7 @@ Type
     `array`
     ```
 
-### .spec.requiredHSTSPolicies\[\].namespaceSelector.matchExpressions\[\] { #_spec_requiredhstspolicies_namespaceselector_matchexpressions_2 }
+### .spec.requiredHSTSPolicies&#91;&#93;.namespaceSelector.matchExpressions&#91;&#93; { #_spec_requiredhstspolicies_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -271,7 +271,7 @@ Type
     `array`
     ```
 
-### .status.componentRoutes\[\] { #_status_componentroutes_2 }
+### .status.componentRoutes&#91;&#93; { #_status_componentroutes_2 }
 
 Description
 :   ComponentRouteStatus contains information allowing configuration of a route’s hostname and serving certificate.
@@ -299,7 +299,7 @@ Required
 | `relatedObjects`   | `array`          | relatedObjects is a list of resources which are useful when debugging or inspecting how spec.componentRoutes is applied.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `relatedObjects[]` | `object`         | ObjectReference contains enough information to let you inspect or modify the referred object.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-### .status.componentRoutes\[\].conditions { #_status_componentroutes_conditions }
+### .status.componentRoutes&#91;&#93;.conditions { #_status_componentroutes_conditions }
 
 Description
 :   conditions are used to communicate the state of the componentRoutes entry.
@@ -317,7 +317,7 @@ Type
     `array`
     ```
 
-### .status.componentRoutes\[\].conditions\[\] { #_status_componentroutes_conditions_2 }
+### .status.componentRoutes&#91;&#93;.conditions&#91;&#93; { #_status_componentroutes_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -338,12 +338,12 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.componentRoutes\[\].relatedObjects { #_status_componentroutes_relatedobjects }
+### .status.componentRoutes&#91;&#93;.relatedObjects { #_status_componentroutes_relatedobjects }
 
 Description
 :   relatedObjects is a list of resources which are useful when debugging or inspecting how spec.componentRoutes is applied.
@@ -353,7 +353,7 @@ Type
     `array`
     ```
 
-### .status.componentRoutes\[\].relatedObjects\[\] { #_status_componentroutes_relatedobjects_2 }
+### .status.componentRoutes&#91;&#93;.relatedObjects&#91;&#93; { #_status_componentroutes_relatedobjects_2 }
 
 Description
 :   ObjectReference contains enough information to let you inspect or modify the referred object.

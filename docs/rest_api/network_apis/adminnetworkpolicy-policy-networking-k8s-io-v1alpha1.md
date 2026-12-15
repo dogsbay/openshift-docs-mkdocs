@@ -2,7 +2,7 @@
 title: "AdminNetworkPolicy [policy.networking.k8s.io/v1alpha1]"
 ---
 
-# AdminNetworkPolicy \[policy.networking.k8s.io/v1alpha1\] { #adminnetworkpolicy-policy-networking-k8s-io-v1alpha1 }
+# AdminNetworkPolicy &#91;policy.networking.k8s.io/v1alpha1&#93; { #adminnetworkpolicy-policy-networking-k8s-io-v1alpha1 }
 
 Description
 :   AdminNetworkPolicy is  a cluster level resource that is part of the AdminNetworkPolicy API.
@@ -61,7 +61,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\] { #_spec_egress_2 }
+### .spec.egress&#91;&#93; { #_spec_egress_2 }
 
 Description
 :   AdminNetworkPolicyEgressRule describes an action to take on a particular set of traffic originating from pods selected by a AdminNetworkPolicy’s Subject field. &lt;network-policy-api:experimental:validation>
@@ -84,7 +84,7 @@ Required
 | `to`      | `array`  | To is the List of destinations whose traffic this rule applies to. If any AdminNetworkPolicyEgressPeer matches the destination of outgoing traffic then the specified action is applied. This field must be defined and contain at least one item.<br>Support: Core                                                                                                                                                                                                                                                                                    |
 | `to[]`    | `object` | AdminNetworkPolicyEgressPeer defines a peer to allow traffic to. Exactly one of the selector pointers must be set for a given peer. If a consumer observes none of its fields are set, they must assume an unknown option has been specified and fail closed.                                                                                                                                                                                                                                                                                          |
 
-### .spec.egress\[\].ports { #_spec_egress_ports }
+### .spec.egress&#91;&#93;.ports { #_spec_egress_ports }
 
 Description
 :   Ports allows for matching traffic based on port and protocols. This field is a list of destination ports for the outgoing egress traffic. If Ports is not set then the rule does not filter traffic via port.
@@ -96,7 +96,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].ports\[\] { #_spec_egress_ports_2 }
+### .spec.egress&#91;&#93;.ports&#91;&#93; { #_spec_egress_ports_2 }
 
 Description
 :   AdminNetworkPolicyPort describes how to select network ports on pod(s). Exactly one field must be set.
@@ -112,7 +112,7 @@ Type
 | `portNumber` | `object` | Port selects a port on a pod(s) based on number.<br>Support: Core                                                |
 | `portRange`  | `object` | PortRange selects a port range on a pod(s) based on provided start and end values.<br>Support: Core              |
 
-### .spec.egress\[\].ports\[\].portNumber { #_spec_egress_ports_portnumber }
+### .spec.egress&#91;&#93;.ports&#91;&#93;.portNumber { #_spec_egress_ports_portnumber }
 
 Description
 :   Port selects a port on a pod(s) based on number.
@@ -133,7 +133,7 @@ Required
 | `port`     | `integer` | Number defines a network port value.<br>Support: Core                                                                                         |
 | `protocol` | `string`  | Protocol is the network protocol (TCP, UDP, or SCTP) which traffic must match. If not specified, this field defaults to TCP.<br>Support: Core |
 
-### .spec.egress\[\].ports\[\].portRange { #_spec_egress_ports_portrange }
+### .spec.egress&#91;&#93;.ports&#91;&#93;.portRange { #_spec_egress_ports_portrange }
 
 Description
 :   PortRange selects a port range on a pod(s) based on provided start and end values.
@@ -155,7 +155,7 @@ Required
 | `protocol` | `string`  | Protocol is the network protocol (TCP, UDP, or SCTP) which traffic must match. If not specified, this field defaults to TCP.<br>Support: Core |
 | `start`    | `integer` | Start defines a network port that is the start of a port range, the Start value must be less than End.<br>Support: Core                       |
 
-### .spec.egress\[\].to { #_spec_egress_to }
+### .spec.egress&#91;&#93;.to { #_spec_egress_to }
 
 Description
 :   To is the List of destinations whose traffic this rule applies to. If any AdminNetworkPolicyEgressPeer matches the destination of outgoing traffic then the specified action is applied. This field must be defined and contain at least one item.
@@ -167,7 +167,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\] { #_spec_egress_to_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93; { #_spec_egress_to_2 }
 
 Description
 :   AdminNetworkPolicyEgressPeer defines a peer to allow traffic to. Exactly one of the selector pointers must be set for a given peer. If a consumer observes none of its fields are set, they must assume an unknown option has been specified and fail closed.
@@ -184,7 +184,7 @@ Type
 | `nodes`      | `object`         | Nodes defines a way to select a set of nodes in the cluster. This field follows standard label selector semantics; if present but empty, it selects all Nodes.<br>Support: Extended<br>&lt;network-policy-api:experimental>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | `pods`       | `object`         | Pods defines a way to select a set of pods in a set of namespaces. Note that host-networked pods are not included in this type of peer.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
-### .spec.egress\[\].to\[\].namespaces { #_spec_egress_to_namespaces }
+### .spec.egress&#91;&#93;.to&#91;&#93;.namespaces { #_spec_egress_to_namespaces }
 
 Description
 :   Namespaces defines a way to select all pods within a set of Namespaces. Note that host-networked pods are not included in this type of peer.
@@ -202,7 +202,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.egress\[\].to\[\].namespaces.matchExpressions { #_spec_egress_to_namespaces_matchexpressions }
+### .spec.egress&#91;&#93;.to&#91;&#93;.namespaces.matchExpressions { #_spec_egress_to_namespaces_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -212,7 +212,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\].namespaces.matchExpressions\[\] { #_spec_egress_to_namespaces_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93;.namespaces.matchExpressions&#91;&#93; { #_spec_egress_to_namespaces_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -232,7 +232,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.egress\[\].to\[\].nodes { #_spec_egress_to_nodes }
+### .spec.egress&#91;&#93;.to&#91;&#93;.nodes { #_spec_egress_to_nodes }
 
 Description
 :   Nodes defines a way to select a set of nodes in the cluster. This field follows standard label selector semantics; if present but empty, it selects all Nodes.
@@ -252,7 +252,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.egress\[\].to\[\].nodes.matchExpressions { #_spec_egress_to_nodes_matchexpressions }
+### .spec.egress&#91;&#93;.to&#91;&#93;.nodes.matchExpressions { #_spec_egress_to_nodes_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -262,7 +262,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\].nodes.matchExpressions\[\] { #_spec_egress_to_nodes_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93;.nodes.matchExpressions&#91;&#93; { #_spec_egress_to_nodes_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -282,7 +282,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.egress\[\].to\[\].pods { #_spec_egress_to_pods }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods { #_spec_egress_to_pods }
 
 Description
 :   Pods defines a way to select a set of pods in a set of namespaces. Note that host-networked pods are not included in this type of peer.
@@ -303,7 +303,7 @@ Required
 | `namespaceSelector` | `object` | NamespaceSelector follows standard label selector semantics; if empty, it selects all Namespaces. |
 | `podSelector`       | `object` | PodSelector is used to explicitly select pods within a namespace; if empty, it selects all Pods.  |
 
-### .spec.egress\[\].to\[\].pods.namespaceSelector { #_spec_egress_to_pods_namespaceselector }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods.namespaceSelector { #_spec_egress_to_pods_namespaceselector }
 
 Description
 :   NamespaceSelector follows standard label selector semantics; if empty, it selects all Namespaces.
@@ -319,7 +319,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.egress\[\].to\[\].pods.namespaceSelector.matchExpressions { #_spec_egress_to_pods_namespaceselector_matchexpressions }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods.namespaceSelector.matchExpressions { #_spec_egress_to_pods_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -329,7 +329,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\].pods.namespaceSelector.matchExpressions\[\] { #_spec_egress_to_pods_namespaceselector_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods.namespaceSelector.matchExpressions&#91;&#93; { #_spec_egress_to_pods_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -349,7 +349,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.egress\[\].to\[\].pods.podSelector { #_spec_egress_to_pods_podselector }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods.podSelector { #_spec_egress_to_pods_podselector }
 
 Description
 :   PodSelector is used to explicitly select pods within a namespace; if empty, it selects all Pods.
@@ -365,7 +365,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.egress\[\].to\[\].pods.podSelector.matchExpressions { #_spec_egress_to_pods_podselector_matchexpressions }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods.podSelector.matchExpressions { #_spec_egress_to_pods_podselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -375,7 +375,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\].pods.podSelector.matchExpressions\[\] { #_spec_egress_to_pods_podselector_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93;.pods.podSelector.matchExpressions&#91;&#93; { #_spec_egress_to_pods_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -407,7 +407,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\] { #_spec_ingress_2 }
+### .spec.ingress&#91;&#93; { #_spec_ingress_2 }
 
 Description
 :   AdminNetworkPolicyIngressRule describes an action to take on a particular set of traffic destined for pods selected by an AdminNetworkPolicy’s Subject field.
@@ -430,7 +430,7 @@ Required
 | `ports`   | `array`  | Ports allows for matching traffic based on port and protocols. This field is a list of ports which should be matched on the pods selected for this policy i.e the subject of the policy. So it matches on the destination port for the ingress traffic. If Ports is not set then the rule does not filter traffic via port.<br>Support: Core                                                                                                                                                                                                           |
 | `ports[]` | `object` | AdminNetworkPolicyPort describes how to select network ports on pod(s). Exactly one field must be set.                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
-### .spec.ingress\[\].from { #_spec_ingress_from }
+### .spec.ingress&#91;&#93;.from { #_spec_ingress_from }
 
 Description
 :   From is the list of sources whose traffic this rule applies to. If any AdminNetworkPolicyIngressPeer matches the source of incoming traffic then the specified action is applied. This field must be defined and contain at least one item.
@@ -442,7 +442,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\] { #_spec_ingress_from_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93; { #_spec_ingress_from_2 }
 
 Description
 :   AdminNetworkPolicyIngressPeer defines an in-cluster peer to allow traffic from. Exactly one of the selector pointers must be set for a given peer. If a consumer observes none of its fields are set, they must assume an unknown option has been specified and fail closed.
@@ -457,7 +457,7 @@ Type
 | `namespaces` | `object` | Namespaces defines a way to select all pods within a set of Namespaces. Note that host-networked pods are not included in this type of peer.<br>Support: Core |
 | `pods`       | `object` | Pods defines a way to select a set of pods in a set of namespaces. Note that host-networked pods are not included in this type of peer.<br>Support: Core      |
 
-### .spec.ingress\[\].from\[\].namespaces { #_spec_ingress_from_namespaces }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.namespaces { #_spec_ingress_from_namespaces }
 
 Description
 :   Namespaces defines a way to select all pods within a set of Namespaces. Note that host-networked pods are not included in this type of peer.
@@ -475,7 +475,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.ingress\[\].from\[\].namespaces.matchExpressions { #_spec_ingress_from_namespaces_matchexpressions }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.namespaces.matchExpressions { #_spec_ingress_from_namespaces_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -485,7 +485,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\].namespaces.matchExpressions\[\] { #_spec_ingress_from_namespaces_matchexpressions_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.namespaces.matchExpressions&#91;&#93; { #_spec_ingress_from_namespaces_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -505,7 +505,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.ingress\[\].from\[\].pods { #_spec_ingress_from_pods }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods { #_spec_ingress_from_pods }
 
 Description
 :   Pods defines a way to select a set of pods in a set of namespaces. Note that host-networked pods are not included in this type of peer.
@@ -526,7 +526,7 @@ Required
 | `namespaceSelector` | `object` | NamespaceSelector follows standard label selector semantics; if empty, it selects all Namespaces. |
 | `podSelector`       | `object` | PodSelector is used to explicitly select pods within a namespace; if empty, it selects all Pods.  |
 
-### .spec.ingress\[\].from\[\].pods.namespaceSelector { #_spec_ingress_from_pods_namespaceselector }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods.namespaceSelector { #_spec_ingress_from_pods_namespaceselector }
 
 Description
 :   NamespaceSelector follows standard label selector semantics; if empty, it selects all Namespaces.
@@ -542,7 +542,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.ingress\[\].from\[\].pods.namespaceSelector.matchExpressions { #_spec_ingress_from_pods_namespaceselector_matchexpressions }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods.namespaceSelector.matchExpressions { #_spec_ingress_from_pods_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -552,7 +552,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\].pods.namespaceSelector.matchExpressions\[\] { #_spec_ingress_from_pods_namespaceselector_matchexpressions_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods.namespaceSelector.matchExpressions&#91;&#93; { #_spec_ingress_from_pods_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -572,7 +572,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.ingress\[\].from\[\].pods.podSelector { #_spec_ingress_from_pods_podselector }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods.podSelector { #_spec_ingress_from_pods_podselector }
 
 Description
 :   PodSelector is used to explicitly select pods within a namespace; if empty, it selects all Pods.
@@ -588,7 +588,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.ingress\[\].from\[\].pods.podSelector.matchExpressions { #_spec_ingress_from_pods_podselector_matchexpressions }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods.podSelector.matchExpressions { #_spec_ingress_from_pods_podselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -598,7 +598,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\].pods.podSelector.matchExpressions\[\] { #_spec_ingress_from_pods_podselector_matchexpressions_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.pods.podSelector.matchExpressions&#91;&#93; { #_spec_ingress_from_pods_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -618,7 +618,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.ingress\[\].ports { #_spec_ingress_ports }
+### .spec.ingress&#91;&#93;.ports { #_spec_ingress_ports }
 
 Description
 :   Ports allows for matching traffic based on port and protocols. This field is a list of ports which should be matched on the pods selected for this policy i.e the subject of the policy. So it matches on the destination port for the ingress traffic. If Ports is not set then the rule does not filter traffic via port.
@@ -630,7 +630,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].ports\[\] { #_spec_ingress_ports_2 }
+### .spec.ingress&#91;&#93;.ports&#91;&#93; { #_spec_ingress_ports_2 }
 
 Description
 :   AdminNetworkPolicyPort describes how to select network ports on pod(s). Exactly one field must be set.
@@ -646,7 +646,7 @@ Type
 | `portNumber` | `object` | Port selects a port on a pod(s) based on number.<br>Support: Core                                                |
 | `portRange`  | `object` | PortRange selects a port range on a pod(s) based on provided start and end values.<br>Support: Core              |
 
-### .spec.ingress\[\].ports\[\].portNumber { #_spec_ingress_ports_portnumber }
+### .spec.ingress&#91;&#93;.ports&#91;&#93;.portNumber { #_spec_ingress_ports_portnumber }
 
 Description
 :   Port selects a port on a pod(s) based on number.
@@ -667,7 +667,7 @@ Required
 | `port`     | `integer` | Number defines a network port value.<br>Support: Core                                                                                         |
 | `protocol` | `string`  | Protocol is the network protocol (TCP, UDP, or SCTP) which traffic must match. If not specified, this field defaults to TCP.<br>Support: Core |
 
-### .spec.ingress\[\].ports\[\].portRange { #_spec_ingress_ports_portrange }
+### .spec.ingress&#91;&#93;.ports&#91;&#93;.portRange { #_spec_ingress_ports_portrange }
 
 Description
 :   PortRange selects a port range on a pod(s) based on provided start and end values.
@@ -732,7 +732,7 @@ Type
     `array`
     ```
 
-### .spec.subject.namespaces.matchExpressions\[\] { #_spec_subject_namespaces_matchexpressions_2 }
+### .spec.subject.namespaces.matchExpressions&#91;&#93; { #_spec_subject_namespaces_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -797,7 +797,7 @@ Type
     `array`
     ```
 
-### .spec.subject.pods.namespaceSelector.matchExpressions\[\] { #_spec_subject_pods_namespaceselector_matchexpressions_2 }
+### .spec.subject.pods.namespaceSelector.matchExpressions&#91;&#93; { #_spec_subject_pods_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -843,7 +843,7 @@ Type
     `array`
     ```
 
-### .spec.subject.pods.podSelector.matchExpressions\[\] { #_spec_subject_pods_podselector_matchexpressions_2 }
+### .spec.subject.pods.podSelector.matchExpressions&#91;&#93; { #_spec_subject_pods_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -876,10 +876,10 @@ Type
 Required
 :   - `conditions`
 
-| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| -------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `conditions`   | `array`  |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example,<br>	type FooStatus struct{ 	    // Represents the observations of a foo’s current state. 	    // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" 	    // +patchMergeKey=type 	    // +patchStrategy=merge 	    // +listType=map 	    // +listMapKey=type 	    Conditions \[\]metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`<br>	    // other fields 	} |
+| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| -------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `conditions`   | `array`  |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example,<br>	type FooStatus struct{ 	    // Represents the observations of a foo’s current state. 	    // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" 	    // +patchMergeKey=type 	    // +patchStrategy=merge 	    // +listType=map 	    // +listMapKey=type 	    Conditions &#91;&#93;metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`<br>	    // other fields 	} |
 
 ### .status.conditions { #_status_conditions }
 
@@ -890,7 +890,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ## Condition contains details for one aspect of the current state of this API Resource. { #condition-contains-details-for-one-aspect-of-the-current-state-of-this-api-resource }
@@ -928,7 +928,7 @@ Required
 | -------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                                   |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                               |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                           |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                     |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty.         |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                                   |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase. --- Many .condition.type values are consistent across resources like Available, but because arbitrary conditions can be useful (see .node.status.conditions), the ability to deconflict is important. The regex it matches is (dns1123SubdomainFmt/)?(qualifiedNameFmt) |

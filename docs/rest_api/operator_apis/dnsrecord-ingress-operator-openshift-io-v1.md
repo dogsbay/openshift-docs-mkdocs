@@ -2,7 +2,7 @@
 title: "DNSRecord [ingress.operator.openshift.io/v1]"
 ---
 
-# DNSRecord \[ingress.operator.openshift.io/v1\] { #dnsrecord-ingress-operator-openshift-io-v1 }
+# DNSRecord &#91;ingress.operator.openshift.io/v1&#93; { #dnsrecord-ingress-operator-openshift-io-v1 }
 
 Description
 :   DNSRecord is a DNS record managed in the zones defined by dns.config.openshift.io/cluster .spec.publicZone and .spec.privateZone.
@@ -79,7 +79,7 @@ Type
     `array`
     ```
 
-### .status.zones\[\] { #_status_zones_2 }
+### .status.zones&#91;&#93; { #_status_zones_2 }
 
 Description
 :   DNSZoneStatus is the status of a record within a specific zone.
@@ -95,7 +95,7 @@ Type
 | `conditions[]` | `object` | DNSZoneCondition is just the standard condition fields.                                                                                                                                                                                                                                |
 | `dnsZone`      | `object` | dnsZone is the zone where the record is published.                                                                                                                                                                                                                                     |
 
-### .status.zones\[\].conditions { #_status_zones_conditions }
+### .status.zones&#91;&#93;.conditions { #_status_zones_conditions }
 
 Description
 :   conditions are any conditions associated with the record in the zone.
@@ -107,7 +107,7 @@ Type
     `array`
     ```
 
-### .status.zones\[\].conditions\[\] { #_status_zones_conditions_2 }
+### .status.zones&#91;&#93;.conditions&#91;&#93; { #_status_zones_conditions_2 }
 
 Description
 :   DNSZoneCondition is just the standard condition fields.
@@ -129,7 +129,7 @@ Required
 | `status`             | `string` |             |
 | `type`               | `string` |             |
 
-### .status.zones\[\].dnsZone { #_status_zones_dnszone }
+### .status.zones&#91;&#93;.dnsZone { #_status_zones_dnszone }
 
 Description
 :   dnsZone is the zone where the record is published.
@@ -139,10 +139,10 @@ Type
     `object`
     ```
 
-| Property | Type              | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| -------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `id`     | `string`          | id is the identifier that can be used to find the DNS hosted zone.<br>on AWS zone can be fetched using `ID` as id in \[1\] on Azure zone can be fetched using `ID` as a pre-determined name in \[2\], on GCP zone can be fetched using `ID` as a pre-determined name in \[3\].<br>\[1\]: https://docs.aws.amazon.com/cli/latest/reference/route53/get-hosted-zone.html#options \[2\]: https://docs.microsoft.com/en-us/cli/azure/network/dns/zone?view=azure-cli-latest#az-network-dns-zone-show \[3\]: https://cloud.google.com/dns/docs/reference/v1/managedZones/get |
-| `tags`   | `object (string)` | tags can be used to query the DNS hosted zone.<br>on AWS, resourcegroupstaggingapi \[1\] can be used to fetch a zone using `Tags` as tag-filters,<br>\[1\]: https://docs.aws.amazon.com/cli/latest/reference/resourcegroupstaggingapi/get-resources.html#options                                                                                                                                                                                                                                                                                                        |
+| Property | Type              | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| -------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`     | `string`          | id is the identifier that can be used to find the DNS hosted zone.<br>on AWS zone can be fetched using `ID` as id in &#91;1&#93; on Azure zone can be fetched using `ID` as a pre-determined name in &#91;2&#93;, on GCP zone can be fetched using `ID` as a pre-determined name in &#91;3&#93;.<br>&#91;1&#93;: https://docs.aws.amazon.com/cli/latest/reference/route53/get-hosted-zone.html#options &#91;2&#93;: https://docs.microsoft.com/en-us/cli/azure/network/dns/zone?view=azure-cli-latest#az-network-dns-zone-show &#91;3&#93;: https://cloud.google.com/dns/docs/reference/v1/managedZones/get |
+| `tags`   | `object (string)` | tags can be used to query the DNS hosted zone.<br>on AWS, resourcegroupstaggingapi &#91;1&#93; can be used to fetch a zone using `Tags` as tag-filters,<br>&#91;1&#93;: https://docs.aws.amazon.com/cli/latest/reference/resourcegroupstaggingapi/get-resources.html#options                                                                                                                                                                                                                                                                                                                                |
 
 ## API endpoints { #_api_endpoints }
 

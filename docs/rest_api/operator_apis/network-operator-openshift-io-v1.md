@@ -2,7 +2,7 @@
 title: "Network [operator.openshift.io/v1]"
 ---
 
-# Network \[operator.openshift.io/v1\] { #network-operator-openshift-io-v1 }
+# Network &#91;operator.openshift.io/v1&#93; { #network-operator-openshift-io-v1 }
 
 Description
 :   Network describes the cluster’s desired network configuration. It is consumed by the cluster-network-operator.
@@ -66,7 +66,7 @@ Type
     `array`
     ```
 
-### .spec.additionalNetworks\[\] { #_spec_additionalnetworks_2 }
+### .spec.additionalNetworks&#91;&#93; { #_spec_additionalnetworks_2 }
 
 Description
 :   AdditionalNetworkDefinition configures an extra network that is available but not created by default. Instead, pods must request them by name. type must be specified, along with exactly one "Config" that matches the type.
@@ -87,7 +87,7 @@ Required
 | `simpleMacvlanConfig` | `object` | simpleMacvlanConfig configures the macvlan interface in case of type:NetworkTypeSimpleMacvlan                                                             |
 | `type`                | `string` | type is the type of network The supported values are NetworkTypeRaw, NetworkTypeSimpleMacvlan                                                             |
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig { #_spec_additionalnetworks_simplemacvlanconfig }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig { #_spec_additionalnetworks_simplemacvlanconfig }
 
 Description
 :   simpleMacvlanConfig configures the macvlan interface in case of type:NetworkTypeSimpleMacvlan
@@ -104,7 +104,7 @@ Type
 | `mode`       | `string`  | mode is the macvlan mode: bridge, private, vepa, passthru. The default is bridge                                        |
 | `mtu`        | `integer` | mtu is the mtu to use for the macvlan interface. if unset, host’s kernel will select the value.                         |
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig }
 
 Description
 :   ipamConfig configures IPAM module will be used for IP Address Management (IPAM).
@@ -119,7 +119,7 @@ Type
 | `staticIPAMConfig` | `object` | staticIPAMConfig configures the static IP address in case of type:IPAMTypeStatic                                                    |
 | `type`             | `string` | type is the type of IPAM module will be used for IP Address Management(IPAM). The supported values are IPAMTypeDHCP, IPAMTypeStatic |
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig.staticIPAMConfig { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig.staticIPAMConfig { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig }
 
 Description
 :   staticIPAMConfig configures the static IP address in case of type:IPAMTypeStatic
@@ -137,7 +137,7 @@ Type
 | `routes`      | `array`  | routes configures IP routes for the interface                                 |
 | `routes[]`    | `object` | StaticIPAMRoutes provides Destination/Gateway pairs for static IPAM routes    |
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig.staticIPAMConfig.addresses { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_addresses }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig.staticIPAMConfig.addresses { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_addresses }
 
 Description
 :   addresses configures IP address for the interface
@@ -147,7 +147,7 @@ Type
     `array`
     ```
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig.staticIPAMConfig.addresses\[\] { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_addresses_2 }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig.staticIPAMConfig.addresses&#91;&#93; { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_addresses_2 }
 
 Description
 :   StaticIPAMAddresses provides IP address and Gateway for static IPAM addresses
@@ -162,7 +162,7 @@ Type
 | `address` | `string` | address is the IP address in CIDR format                   |
 | `gateway` | `string` | gateway is IP inside of subnet to designate as the gateway |
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig.staticIPAMConfig.dns { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_dns }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig.staticIPAMConfig.dns { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_dns }
 
 Description
 :   dns configures DNS for the interface
@@ -178,7 +178,7 @@ Type
 | `nameservers` | `array (string)` | nameservers points DNS servers for IP lookup                                      |
 | `search`      | `array (string)` | search configures priority ordered search domains for short hostname lookups      |
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig.staticIPAMConfig.routes { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_routes }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig.staticIPAMConfig.routes { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_routes }
 
 Description
 :   routes configures IP routes for the interface
@@ -188,7 +188,7 @@ Type
     `array`
     ```
 
-### .spec.additionalNetworks\[\].simpleMacvlanConfig.ipamConfig.staticIPAMConfig.routes\[\] { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_routes_2 }
+### .spec.additionalNetworks&#91;&#93;.simpleMacvlanConfig.ipamConfig.staticIPAMConfig.routes&#91;&#93; { #_spec_additionalnetworks_simplemacvlanconfig_ipamconfig_staticipamconfig_routes_2 }
 
 Description
 :   StaticIPAMRoutes provides Destination/Gateway pairs for static IPAM routes
@@ -230,7 +230,7 @@ Type
     `array`
     ```
 
-### .spec.clusterNetwork\[\] { #_spec_clusternetwork_2 }
+### .spec.clusterNetwork&#91;&#93; { #_spec_clusternetwork_2 }
 
 Description
 :   ClusterNetworkEntry is a subnet from which to allocate PodIPs. A network of size HostPrefix (in CIDR notation) will be allocated when nodes join the cluster. If the HostPrefix field is not used by the plugin, it can be left unset. Not all network providers support multiple ClusterNetworks
@@ -389,7 +389,7 @@ Type
     `array`
     ```
 
-### .spec.defaultNetwork.ovnKubernetesConfig.hybridOverlayConfig.hybridClusterNetwork\[\] { #_spec_defaultnetwork_ovnkubernetesconfig_hybridoverlayconfig_hybridclusternetwork_2 }
+### .spec.defaultNetwork.ovnKubernetesConfig.hybridOverlayConfig.hybridClusterNetwork&#91;&#93; { #_spec_defaultnetwork_ovnkubernetesconfig_hybridoverlayconfig_hybridclusternetwork_2 }
 
 Description
 :   ClusterNetworkEntry is a subnet from which to allocate PodIPs. A network of size HostPrefix (in CIDR notation) will be allocated when nodes join the cluster. If the HostPrefix field is not used by the plugin, it can be left unset. Not all network providers support multiple ClusterNetworks
@@ -675,7 +675,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -708,7 +708,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

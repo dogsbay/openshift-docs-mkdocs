@@ -2,7 +2,7 @@
 title: "ControlPlaneMachineSet [machine.openshift.io/v1]"
 ---
 
-# ControlPlaneMachineSet \[machine.openshift.io/v1\] { #controlplanemachineset-machine-openshift-io-v1 }
+# ControlPlaneMachineSet &#91;machine.openshift.io/v1&#93; { #controlplanemachineset-machine-openshift-io-v1 }
 
 Description
 :   ControlPlaneMachineSet ensures that a specified number of control plane machine replicas are running at any given time. Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer).
@@ -72,7 +72,7 @@ Type
     `array`
     ```
 
-### .spec.selector.matchExpressions\[\] { #_spec_selector_matchexpressions_2 }
+### .spec.selector.matchExpressions&#91;&#93; { #_spec_selector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -183,7 +183,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_2 }
 
 Description
 :   AWSFailureDomain configures failure domain information for the AWS platform.
@@ -198,7 +198,7 @@ Type
 | `placement` | `object` | placement configures the placement information for this instance. |
 | `subnet`    | `object` | subnet is a reference to the subnet to use for this instance.     |
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws\[\].placement { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_placement }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws&#91;&#93;.placement { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_placement }
 
 Description
 :   placement configures the placement information for this instance.
@@ -215,7 +215,7 @@ Required
 | ------------------ | -------- | ---------------------------------------------------------- |
 | `availabilityZone` | `string` | availabilityZone is the availability zone of the instance. |
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws\[\].subnet { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_subnet }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws&#91;&#93;.subnet { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_subnet }
 
 Description
 :   subnet is a reference to the subnet to use for this instance.
@@ -236,7 +236,7 @@ Required
 | `id`        | `string` | id of resource.                                                |
 | `type`      | `string` | type determines how the reference will fetch the AWS resource. |
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws\[\].subnet.filters { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_subnet_filters }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws&#91;&#93;.subnet.filters { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_subnet_filters }
 
 Description
 :   filters is a set of filters used to identify a resource.
@@ -246,7 +246,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws\[\].subnet.filters\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_subnet_filters_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.aws&#91;&#93;.subnet.filters&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_aws_subnet_filters_2 }
 
 Description
 :   AWSResourceFilter is a filter used to identify an AWS resource
@@ -274,7 +274,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.azure\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_azure_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.azure&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_azure_2 }
 
 Description
 :   AzureFailureDomain configures failure domain information for the Azure platform.
@@ -302,7 +302,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.gcp\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_gcp_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.gcp&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_gcp_2 }
 
 Description
 :   GCPFailureDomain configures failure domain information for the GCP platform
@@ -329,7 +329,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.nutanix\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_nutanix_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.nutanix&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_nutanix_2 }
 
 Description
 :   NutanixFailureDomainReference refers to the failure domain of the Nutanix platform.
@@ -356,7 +356,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.openstack\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_openstack_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.openstack&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_openstack_2 }
 
 Description
 :   OpenStackFailureDomain configures failure domain information for the OpenStack platform.
@@ -371,7 +371,7 @@ Type
 | `availabilityZone` | `string` | availabilityZone is the nova availability zone in which the OpenStack machine provider will create the VM. If not specified, the VM will be created in the default availability zone specified in the nova configuration. Availability zone names must NOT contain : since it is used by admin users to specify hosts where instances are launched in server creation. Also, it must not contain spaces otherwise it will lead to node that belongs to this availability zone register failure, see kubernetes/cloud-provider-openstack#1379 for further information. The maximum length of availability zone name is 63 as per labels limits. |
 | `rootVolume`       | `object` | rootVolume contains settings that will be used by the OpenStack machine provider to create the root volume attached to the VM. If not specified, no root volume will be created.                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.openstack\[\].rootVolume { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_openstack_rootvolume }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.openstack&#91;&#93;.rootVolume { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_openstack_rootvolume }
 
 Description
 :   rootVolume contains settings that will be used by the OpenStack machine provider to create the root volume attached to the VM. If not specified, no root volume will be created.
@@ -399,7 +399,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.vsphere\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_vsphere_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.failureDomains.vsphere&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_failuredomains_vsphere_2 }
 
 Description
 :   VSphereFailureDomain configures failure domain information for the vSphere platform
@@ -480,7 +480,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.spec.lifecycleHooks.preDrain\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_spec_lifecyclehooks_predrain_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.spec.lifecycleHooks.preDrain&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_spec_lifecyclehooks_predrain_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -509,7 +509,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.spec.lifecycleHooks.preTerminate\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_spec_lifecyclehooks_preterminate_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.spec.lifecycleHooks.preTerminate&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_spec_lifecyclehooks_preterminate_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -558,7 +558,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.spec.metadata.ownerReferences\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_spec_metadata_ownerreferences_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.spec.metadata.ownerReferences&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_spec_metadata_ownerreferences_2 }
 
 Description
 :   OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.
@@ -607,7 +607,7 @@ Type
     `array`
     ```
 
-### .spec.template.machines_v1beta1_machine_openshift_io.spec.taints\[\] { #_spec_template_machines_v1beta1_machine_openshift_io_spec_taints_2 }
+### .spec.template.machines_v1beta1_machine_openshift_io.spec.taints&#91;&#93; { #_spec_template_machines_v1beta1_machine_openshift_io_spec_taints_2 }
 
 Description
 :   The node this Taint is attached to has the "effect" on any pod that does not tolerate the Taint.
@@ -658,7 +658,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -679,7 +679,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |

@@ -2,7 +2,7 @@
 title: "Deployment [apps/v1]"
 ---
 
-# Deployment \[apps/v1\] { #deployment-apps-v1 }
+# Deployment &#91;apps/v1&#93; { #deployment-apps-v1 }
 
 Description
 :   Deployment enables declarative updates for Pods and ReplicaSets.
@@ -110,7 +110,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   DeploymentCondition describes the state of a deployment at a certain point.

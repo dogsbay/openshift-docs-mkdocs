@@ -2,7 +2,7 @@
 title: "PodSecurityPolicyReview [security.openshift.io/v1]"
 ---
 
-# PodSecurityPolicyReview \[security.openshift.io/v1\] { #podsecuritypolicyreview-security-openshift-io-v1 }
+# PodSecurityPolicyReview &#91;security.openshift.io/v1&#93; { #podsecuritypolicyreview-security-openshift-io-v1 }
 
 Description
 :   PodSecurityPolicyReview checks which service accounts (not users, since that would be cluster-wide) can create the `PodTemplateSpec` in question.
@@ -70,7 +70,7 @@ Type
     `array`
     ```
 
-### .status.allowedServiceAccounts\[\] { #_status_allowedserviceaccounts_2 }
+### .status.allowedServiceAccounts&#91;&#93; { #_status_allowedserviceaccounts_2 }
 
 Description
 :   ServiceAccountPodSecurityPolicyReviewStatus represents ServiceAccount name and related review status

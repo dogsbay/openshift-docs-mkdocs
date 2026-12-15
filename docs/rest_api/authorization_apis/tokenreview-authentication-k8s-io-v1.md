@@ -2,7 +2,7 @@
 title: "TokenReview [authentication.k8s.io/v1]"
 ---
 
-# TokenReview \[authentication.k8s.io/v1\] { #tokenreview-authentication-k8s-io-v1 }
+# TokenReview &#91;authentication.k8s.io/v1&#93; { #tokenreview-authentication-k8s-io-v1 }
 
 Description
 :   TokenReview attempts to authenticate a token to a known user. Note: TokenReview requests may be cached by the webhook token authenticator plugin in the kube-apiserver.

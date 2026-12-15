@@ -2,7 +2,7 @@
 title: "PodMetrics [metrics.k8s.io/v1beta1]"
 ---
 
-# PodMetrics \[metrics.k8s.io/v1beta1\] { #podmetrics-metrics-k8s-io-v1beta1 }
+# PodMetrics &#91;metrics.k8s.io/v1beta1&#93; { #podmetrics-metrics-k8s-io-v1beta1 }
 
 Description
 :   PodMetrics sets resource usage metrics of a pod.
@@ -26,7 +26,7 @@ Required
 | `containers[]` | `object`                                                                      | ContainerMetrics sets resource usage metrics of a container.                                                                                                                                                                                                                                       |
 | `kind`         | `string`                                                                      | Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds |
 | `metadata`     | [`ObjectMeta`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-ObjectMeta) | Standard object’s metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata                                                                                                                                                                |
-| `timestamp`    | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time)             | The following fields define time interval from which metrics were collected from the interval \[Timestamp-Window, Timestamp\].                                                                                                                                                                     |
+| `timestamp`    | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time)             | The following fields define time interval from which metrics were collected from the interval &#91;Timestamp-Window, Timestamp&#93;.                                                                                                                                                               |
 | `window`       | [`Duration`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Duration)     |                                                                                                                                                                                                                                                                                                    |
 
 ### .containers { #_containers }
@@ -39,7 +39,7 @@ Type
     `array`
     ```
 
-### .containers\[\] { #_containers_2 }
+### .containers&#91;&#93; { #_containers_2 }
 
 Description
 :   ContainerMetrics sets resource usage metrics of a container.

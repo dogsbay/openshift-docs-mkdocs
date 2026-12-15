@@ -2,7 +2,7 @@
 title: "ImageContentPolicy [config.openshift.io/v1]"
 ---
 
-# ImageContentPolicy \[config.openshift.io/v1\] { #imagecontentpolicy-config-openshift-io-v1 }
+# ImageContentPolicy &#91;config.openshift.io/v1&#93; { #imagecontentpolicy-config-openshift-io-v1 }
 
 Description
 :   ImageContentPolicy holds cluster-wide information about how to handle registry mirror rules. When multiple policies are defined, the outcome of the behavior is defined on each field.
@@ -57,7 +57,7 @@ Type
     `array`
     ```
 
-### .spec.repositoryDigestMirrors\[\] { #_spec_repositorydigestmirrors_2 }
+### .spec.repositoryDigestMirrors&#91;&#93; { #_spec_repositorydigestmirrors_2 }
 
 Description
 :   RepositoryDigestMirrors holds cluster-wide information about how to handle mirrors in the registries config.

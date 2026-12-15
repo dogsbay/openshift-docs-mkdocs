@@ -2,7 +2,7 @@
 title: "ClusterRoleBinding [rbac.authorization.k8s.io/v1]"
 ---
 
-# ClusterRoleBinding \[rbac.authorization.k8s.io/v1\] { #clusterrolebinding-rbac-authorization-k8s-io-v1 }
+# ClusterRoleBinding &#91;rbac.authorization.k8s.io/v1&#93; { #clusterrolebinding-rbac-authorization-k8s-io-v1 }
 
 Description
 :   ClusterRoleBinding references a ClusterRole, but not contain it.  It can reference a ClusterRole in the global namespace, and adds who information via Subject.
@@ -57,7 +57,7 @@ Type
     `array`
     ```
 
-### .subjects\[\] { #_subjects_2 }
+### .subjects&#91;&#93; { #_subjects_2 }
 
 Description
 :   Subject contains a reference to the object or user identities a role binding applies to.  This can either hold a direct API object reference, or a value for non-objects such as user and group names.

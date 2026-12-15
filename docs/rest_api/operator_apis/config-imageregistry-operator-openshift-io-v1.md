@@ -2,7 +2,7 @@
 title: "Config [imageregistry.operator.openshift.io/v1]"
 ---
 
-# Config \[imageregistry.operator.openshift.io/v1\] { #config-imageregistry-operator-openshift-io-v1 }
+# Config &#91;imageregistry.operator.openshift.io/v1&#93; { #config-imageregistry-operator-openshift-io-v1 }
 
 Description
 :   Config is the configuration object for a registry instance managed by the registry operator
@@ -110,7 +110,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\] { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_2 }
+### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93; { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_2 }
 
 Description
 :   An empty preferred scheduling term matches all objects with implicit weight 0 (i.e. it’s a no-op). A null preferred scheduling term matches no objects (i.e. is also a no-op).
@@ -129,7 +129,7 @@ Required
 | `preference` | `object`  | A node selector term, associated with the corresponding weight.                         |
 | `weight`     | `integer` | Weight associated with matching the corresponding nodeSelectorTerm, in the range 1-100. |
 
-### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].preference { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference }
+### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.preference { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference }
 
 Description
 :   A node selector term, associated with the corresponding weight.
@@ -146,7 +146,7 @@ Type
 | `matchFields`        | `array`  | A list of node selector requirements by node’s fields.                                                                  |
 | `matchFields[]`      | `object` | A node selector requirement is a selector that contains values, a key, and an operator that relates the key and values. |
 
-### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].preference.matchExpressions { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchexpressions }
+### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.preference.matchExpressions { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchexpressions }
 
 Description
 :   A list of node selector requirements by node’s labels.
@@ -156,7 +156,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].preference.matchExpressions\[\] { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchexpressions_2 }
+### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.preference.matchExpressions&#91;&#93; { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchexpressions_2 }
 
 Description
 :   A node selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -176,7 +176,7 @@ Required
 | `operator` | `string`         | Represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.                                                                                                                                                                                                                                |
 | `values`   | `array (string)` | An array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch. |
 
-### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].preference.matchFields { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchfields }
+### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.preference.matchFields { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchfields }
 
 Description
 :   A list of node selector requirements by node’s fields.
@@ -186,7 +186,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].preference.matchFields\[\] { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchfields_2 }
+### .spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.preference.matchFields&#91;&#93; { #_spec_affinity_nodeaffinity_preferredduringschedulingignoredduringexecution_preference_matchfields_2 }
 
 Description
 :   A node selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -234,7 +234,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms\[\] { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_2 }
+### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms&#91;&#93; { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_2 }
 
 Description
 :   A null or empty node selector term matches no objects. The requirements of them are ANDed. The TopologySelectorTerm type implements a subset of the NodeSelectorTerm.
@@ -251,7 +251,7 @@ Type
 | `matchFields`        | `array`  | A list of node selector requirements by node’s fields.                                                                  |
 | `matchFields[]`      | `object` | A node selector requirement is a selector that contains values, a key, and an operator that relates the key and values. |
 
-### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms\[\].matchExpressions { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchexpressions }
+### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms&#91;&#93;.matchExpressions { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchexpressions }
 
 Description
 :   A list of node selector requirements by node’s labels.
@@ -261,7 +261,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms\[\].matchExpressions\[\] { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchexpressions_2 }
+### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms&#91;&#93;.matchExpressions&#91;&#93; { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchexpressions_2 }
 
 Description
 :   A node selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -281,7 +281,7 @@ Required
 | `operator` | `string`         | Represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.                                                                                                                                                                                                                                |
 | `values`   | `array (string)` | An array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch. |
 
-### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms\[\].matchFields { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchfields }
+### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms&#91;&#93;.matchFields { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchfields }
 
 Description
 :   A list of node selector requirements by node’s fields.
@@ -291,7 +291,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms\[\].matchFields\[\] { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchfields_2 }
+### .spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms&#91;&#93;.matchFields&#91;&#93; { #_spec_affinity_nodeaffinity_requiredduringschedulingignoredduringexecution_nodeselectorterms_matchfields_2 }
 
 Description
 :   A node selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -338,7 +338,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\] { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_2 }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93; { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_2 }
 
 Description
 :   The weights of all of the matched WeightedPodAffinityTerm fields are added per-node to find the most preferred node(s)
@@ -357,7 +357,7 @@ Required
 | `podAffinityTerm` | `object`  | Required. A pod affinity term, associated with the corresponding weight.               |
 | `weight`          | `integer` | weight associated with matching the corresponding podAffinityTerm, in the range 1-100. |
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm }
 
 Description
 :   Required. A pod affinity term, associated with the corresponding weight.
@@ -379,7 +379,7 @@ Required
 | `namespaces`        | `array (string)` | namespaces specifies a static list of namespace names that the term applies to. The term is applied to the union of the namespaces listed in this field and the ones selected by namespaceSelector. null or empty namespaces list and null namespaceSelector means "this pod’s namespace".                                                                                                                                                                                                                                                                                                                                        |
 | `topologyKey`       | `string`         | This pod should be co-located (affinity) or not co-located (anti-affinity) with the pods matching the labelSelector in the specified namespaces, where co-located is defined as running on a node whose value of the label with key topologyKey matches that of any node on which any of the selected pods is running. Empty topologyKey is not allowed.                                                                                                                                                                                                                                                                          |
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.labelSelector { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.labelSelector { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector }
 
 Description
 :   A label query over a set of resources, in this case pods. If it’s null, this PodAffinityTerm matches with no Pods.
@@ -395,7 +395,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.labelSelector.matchExpressions { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.labelSelector.matchExpressions { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -405,7 +405,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.labelSelector.matchExpressions\[\] { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions_2 }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.labelSelector.matchExpressions&#91;&#93; { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -425,7 +425,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.namespaceSelector { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.namespaceSelector { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector }
 
 Description
 :   A label query over the set of namespaces that the term applies to. The term is applied to the union of the namespaces selected by this field and the ones listed in the namespaces field. null selector and null or empty namespaces list means "this pod’s namespace". An empty selector ({}) matches all namespaces.
@@ -441,7 +441,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.namespaceSelector.matchExpressions { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.namespaceSelector.matchExpressions { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -451,7 +451,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.namespaceSelector.matchExpressions\[\] { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions_2 }
+### .spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.namespaceSelector.matchExpressions&#91;&#93; { #_spec_affinity_podaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -481,7 +481,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\] { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_2 }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93; { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_2 }
 
 Description
 :   Defines a set of pods (namely those matching the labelSelector relative to the given namespace(s)) that this pod should be co-located (affinity) or not co-located (anti-affinity) with, where co-located is defined as running on a node whose value of the label with key &lt;topologyKey> matches that of any node on which a pod of the set of pods is running
@@ -503,7 +503,7 @@ Required
 | `namespaces`        | `array (string)` | namespaces specifies a static list of namespace names that the term applies to. The term is applied to the union of the namespaces listed in this field and the ones selected by namespaceSelector. null or empty namespaces list and null namespaceSelector means "this pod’s namespace".                                                                                                                                                                                                                                                                                                                                        |
 | `topologyKey`       | `string`         | This pod should be co-located (affinity) or not co-located (anti-affinity) with the pods matching the labelSelector in the specified namespaces, where co-located is defined as running on a node whose value of the label with key topologyKey matches that of any node on which any of the selected pods is running. Empty topologyKey is not allowed.                                                                                                                                                                                                                                                                          |
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].labelSelector { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_labelselector }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.labelSelector { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_labelselector }
 
 Description
 :   A label query over a set of resources, in this case pods. If it’s null, this PodAffinityTerm matches with no Pods.
@@ -519,7 +519,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].labelSelector.matchExpressions { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.labelSelector.matchExpressions { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -529,7 +529,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].labelSelector.matchExpressions\[\] { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions_2 }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.labelSelector.matchExpressions&#91;&#93; { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -549,7 +549,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].namespaceSelector { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_namespaceselector }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.namespaceSelector { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_namespaceselector }
 
 Description
 :   A label query over the set of namespaces that the term applies to. The term is applied to the union of the namespaces selected by this field and the ones listed in the namespaces field. null selector and null or empty namespaces list means "this pod’s namespace". An empty selector ({}) matches all namespaces.
@@ -565,7 +565,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].namespaceSelector.matchExpressions { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.namespaceSelector.matchExpressions { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -575,7 +575,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].namespaceSelector.matchExpressions\[\] { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions_2 }
+### .spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.namespaceSelector.matchExpressions&#91;&#93; { #_spec_affinity_podaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -622,7 +622,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\] { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_2 }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93; { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_2 }
 
 Description
 :   The weights of all of the matched WeightedPodAffinityTerm fields are added per-node to find the most preferred node(s)
@@ -641,7 +641,7 @@ Required
 | `podAffinityTerm` | `object`  | Required. A pod affinity term, associated with the corresponding weight.               |
 | `weight`          | `integer` | weight associated with matching the corresponding podAffinityTerm, in the range 1-100. |
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm }
 
 Description
 :   Required. A pod affinity term, associated with the corresponding weight.
@@ -663,7 +663,7 @@ Required
 | `namespaces`        | `array (string)` | namespaces specifies a static list of namespace names that the term applies to. The term is applied to the union of the namespaces listed in this field and the ones selected by namespaceSelector. null or empty namespaces list and null namespaceSelector means "this pod’s namespace".                                                                                                                                                                                                                                                                                                                                        |
 | `topologyKey`       | `string`         | This pod should be co-located (affinity) or not co-located (anti-affinity) with the pods matching the labelSelector in the specified namespaces, where co-located is defined as running on a node whose value of the label with key topologyKey matches that of any node on which any of the selected pods is running. Empty topologyKey is not allowed.                                                                                                                                                                                                                                                                          |
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.labelSelector { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.labelSelector { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector }
 
 Description
 :   A label query over a set of resources, in this case pods. If it’s null, this PodAffinityTerm matches with no Pods.
@@ -679,7 +679,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.labelSelector.matchExpressions { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.labelSelector.matchExpressions { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -689,7 +689,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.labelSelector.matchExpressions\[\] { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions_2 }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.labelSelector.matchExpressions&#91;&#93; { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_labelselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -709,7 +709,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.namespaceSelector { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.namespaceSelector { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector }
 
 Description
 :   A label query over the set of namespaces that the term applies to. The term is applied to the union of the namespaces selected by this field and the ones listed in the namespaces field. null selector and null or empty namespaces list means "this pod’s namespace". An empty selector ({}) matches all namespaces.
@@ -725,7 +725,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.namespaceSelector.matchExpressions { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.namespaceSelector.matchExpressions { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -735,7 +735,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution\[\].podAffinityTerm.namespaceSelector.matchExpressions\[\] { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions_2 }
+### .spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution&#91;&#93;.podAffinityTerm.namespaceSelector.matchExpressions&#91;&#93; { #_spec_affinity_podantiaffinity_preferredduringschedulingignoredduringexecution_podaffinityterm_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -765,7 +765,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\] { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_2 }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93; { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_2 }
 
 Description
 :   Defines a set of pods (namely those matching the labelSelector relative to the given namespace(s)) that this pod should be co-located (affinity) or not co-located (anti-affinity) with, where co-located is defined as running on a node whose value of the label with key &lt;topologyKey> matches that of any node on which a pod of the set of pods is running
@@ -787,7 +787,7 @@ Required
 | `namespaces`        | `array (string)` | namespaces specifies a static list of namespace names that the term applies to. The term is applied to the union of the namespaces listed in this field and the ones selected by namespaceSelector. null or empty namespaces list and null namespaceSelector means "this pod’s namespace".                                                                                                                                                                                                                                                                                                                                        |
 | `topologyKey`       | `string`         | This pod should be co-located (affinity) or not co-located (anti-affinity) with the pods matching the labelSelector in the specified namespaces, where co-located is defined as running on a node whose value of the label with key topologyKey matches that of any node on which any of the selected pods is running. Empty topologyKey is not allowed.                                                                                                                                                                                                                                                                          |
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].labelSelector { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_labelselector }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.labelSelector { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_labelselector }
 
 Description
 :   A label query over a set of resources, in this case pods. If it’s null, this PodAffinityTerm matches with no Pods.
@@ -803,7 +803,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].labelSelector.matchExpressions { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.labelSelector.matchExpressions { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -813,7 +813,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].labelSelector.matchExpressions\[\] { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions_2 }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.labelSelector.matchExpressions&#91;&#93; { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_labelselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -833,7 +833,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].namespaceSelector { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_namespaceselector }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.namespaceSelector { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_namespaceselector }
 
 Description
 :   A label query over the set of namespaces that the term applies to. The term is applied to the union of the namespaces selected by this field and the ones listed in the namespaces field. null selector and null or empty namespaces list means "this pod’s namespace". An empty selector ({}) matches all namespaces.
@@ -849,7 +849,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].namespaceSelector.matchExpressions { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.namespaceSelector.matchExpressions { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -859,7 +859,7 @@ Type
     `array`
     ```
 
-### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution\[\].namespaceSelector.matchExpressions\[\] { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions_2 }
+### .spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution&#91;&#93;.namespaceSelector.matchExpressions&#91;&#93; { #_spec_affinity_podantiaffinity_requiredduringschedulingignoredduringexecution_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -973,7 +973,7 @@ Type
     `array`
     ```
 
-### .spec.resources.claims\[\] { #_spec_resources_claims_2 }
+### .spec.resources.claims&#91;&#93; { #_spec_resources_claims_2 }
 
 Description
 :   ResourceClaim references one entry in PodSpec.ResourceClaims.
@@ -1001,7 +1001,7 @@ Type
     `array`
     ```
 
-### .spec.routes\[\] { #_spec_routes_2 }
+### .spec.routes&#91;&#93; { #_spec_routes_2 }
 
 Description
 :   ImageRegistryConfigRoute holds information on external route access to image registry.
@@ -1236,12 +1236,12 @@ Required
     - `keypairID`
     - `privateKey`
 
-| Property     | Type     | Description                                                                |
-| ------------ | -------- | -------------------------------------------------------------------------- |
-| `baseURL`    | `string` | baseURL contains the SCHEME://HOST\[/PATH\] at which Cloudfront is served. |
-| `duration`   | `string` | duration is the duration of the Cloudfront session.                        |
-| `keypairID`  | `string` | keypairID is key pair ID provided by AWS.                                  |
-| `privateKey` | `object` | privateKey points to secret containing the private key, provided by AWS.   |
+| Property     | Type     | Description                                                                      |
+| ------------ | -------- | -------------------------------------------------------------------------------- |
+| `baseURL`    | `string` | baseURL contains the SCHEME://HOST&#91;/PATH&#93; at which Cloudfront is served. |
+| `duration`   | `string` | duration is the duration of the Cloudfront session.                              |
+| `keypairID`  | `string` | keypairID is key pair ID provided by AWS.                                        |
+| `privateKey` | `object` | privateKey points to secret containing the private key, provided by AWS.         |
 
 ### .spec.storage.s3.cloudFront.privateKey { #_spec_storage_s3_cloudfront_privatekey }
 
@@ -1309,7 +1309,7 @@ Type
     `array`
     ```
 
-### .spec.tolerations\[\] { #_spec_tolerations_2 }
+### .spec.tolerations&#91;&#93; { #_spec_tolerations_2 }
 
 Description
 :   The pod this Toleration is attached to tolerates any taint that matches the triple &lt;key,value,effect> using the matching operator &lt;operator>.
@@ -1337,7 +1337,7 @@ Type
     `array`
     ```
 
-### .spec.topologySpreadConstraints\[\] { #_spec_topologyspreadconstraints_2 }
+### .spec.topologySpreadConstraints&#91;&#93; { #_spec_topologyspreadconstraints_2 }
 
 Description
 :   TopologySpreadConstraint specifies how to spread matching pods among the given topology.
@@ -1363,7 +1363,7 @@ Required
 | `topologyKey`        | `string`         | TopologyKey is the key of node labels. Nodes that have a label with this key and identical values are considered to be in the same topology. We consider each &lt;key, value> as a "bucket", and try to put balanced number of pods into each bucket. We define a domain as a particular instance of a topology. Also, we define an eligible domain as a domain whose nodes meet the requirements of nodeAffinityPolicy and nodeTaintsPolicy. e.g. If TopologyKey is "kubernetes.io/hostname", each Node is a domain of that topology. And, if TopologyKey is "topology.kubernetes.io/zone", each zone is a domain of that topology. It’s a required field.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | `whenUnsatisfiable`  | `string`         | WhenUnsatisfiable indicates how to deal with a pod if it doesn’t satisfy the spread constraint. - DoNotSchedule (default) tells the scheduler not to schedule it. - ScheduleAnyway tells the scheduler to schedule the pod in any location,   but giving higher precedence to topologies that would help reduce the   skew. A constraint is considered "Unsatisfiable" for an incoming pod if and only if every possible node assignment for that pod would violate "MaxSkew" on some topology. For example, in a 3-zone cluster, MaxSkew is set to 1, and pods with the same labelSelector spread as 3/1/1: \| zone1 \| zone2 \| zone3 \| \| P P P \|   P   \|   P   \| If WhenUnsatisfiable is set to DoNotSchedule, incoming pod can only be scheduled to zone2(zone3) to become 3/2/1(3/1/2) as ActualSkew(2-1) on zone2(zone3) satisfies MaxSkew(1). In other words, the cluster can still be imbalanced, but scheduler won’t make it **more** imbalanced. It’s a required field.                                                                                                                                                                                                                                     |
 
-### .spec.topologySpreadConstraints\[\].labelSelector { #_spec_topologyspreadconstraints_labelselector }
+### .spec.topologySpreadConstraints&#91;&#93;.labelSelector { #_spec_topologyspreadconstraints_labelselector }
 
 Description
 :   LabelSelector is used to find matching pods. Pods that match this label selector are counted to determine the number of pods in their corresponding topology domain.
@@ -1379,7 +1379,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.topologySpreadConstraints\[\].labelSelector.matchExpressions { #_spec_topologyspreadconstraints_labelselector_matchexpressions }
+### .spec.topologySpreadConstraints&#91;&#93;.labelSelector.matchExpressions { #_spec_topologyspreadconstraints_labelselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -1389,7 +1389,7 @@ Type
     `array`
     ```
 
-### .spec.topologySpreadConstraints\[\].labelSelector.matchExpressions\[\] { #_spec_topologyspreadconstraints_labelselector_matchexpressions_2 }
+### .spec.topologySpreadConstraints&#91;&#93;.labelSelector.matchExpressions&#91;&#93; { #_spec_topologyspreadconstraints_labelselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -1446,7 +1446,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -1479,7 +1479,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.
@@ -1720,12 +1720,12 @@ Required
     - `keypairID`
     - `privateKey`
 
-| Property     | Type     | Description                                                                |
-| ------------ | -------- | -------------------------------------------------------------------------- |
-| `baseURL`    | `string` | baseURL contains the SCHEME://HOST\[/PATH\] at which Cloudfront is served. |
-| `duration`   | `string` | duration is the duration of the Cloudfront session.                        |
-| `keypairID`  | `string` | keypairID is key pair ID provided by AWS.                                  |
-| `privateKey` | `object` | privateKey points to secret containing the private key, provided by AWS.   |
+| Property     | Type     | Description                                                                      |
+| ------------ | -------- | -------------------------------------------------------------------------------- |
+| `baseURL`    | `string` | baseURL contains the SCHEME://HOST&#91;/PATH&#93; at which Cloudfront is served. |
+| `duration`   | `string` | duration is the duration of the Cloudfront session.                              |
+| `keypairID`  | `string` | keypairID is key pair ID provided by AWS.                                        |
+| `privateKey` | `object` | privateKey points to secret containing the private key, provided by AWS.         |
 
 ### .status.storage.s3.cloudFront.privateKey { #_status_storage_s3_cloudfront_privatekey }
 

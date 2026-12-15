@@ -2,7 +2,7 @@
 title: "DeploymentConfig [apps.openshift.io/v1]"
 ---
 
-# DeploymentConfig \[apps.openshift.io/v1\] { #deploymentconfig-apps-openshift-io-v1 }
+# DeploymentConfig &#91;apps.openshift.io/v1&#93; { #deploymentconfig-apps-openshift-io-v1 }
 
 Description
 :   Deployment Configs define the template for a pod and manages deploying new images or configuration changes. A single deployment configuration is usually analogous to a single micro-service. Can support many different deployment patterns, including full restart, customizable rolling updates, and  fully custom behaviors, as well as pre- and post- deployment hooks. Each individual deployment is represented as a replication controller.
@@ -157,7 +157,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.recreateParams.mid.tagImages\[\] { #_spec_strategy_recreateparams_mid_tagimages_2 }
+### .spec.strategy.recreateParams.mid.tagImages&#91;&#93; { #_spec_strategy_recreateparams_mid_tagimages_2 }
 
 Description
 :   TagImageHook is a request to tag the image in a particular container onto an ImageStreamTag.
@@ -227,7 +227,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.recreateParams.post.tagImages\[\] { #_spec_strategy_recreateparams_post_tagimages_2 }
+### .spec.strategy.recreateParams.post.tagImages&#91;&#93; { #_spec_strategy_recreateparams_post_tagimages_2 }
 
 Description
 :   TagImageHook is a request to tag the image in a particular container onto an ImageStreamTag.
@@ -297,7 +297,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.recreateParams.pre.tagImages\[\] { #_spec_strategy_recreateparams_pre_tagimages_2 }
+### .spec.strategy.recreateParams.pre.tagImages&#91;&#93; { #_spec_strategy_recreateparams_pre_tagimages_2 }
 
 Description
 :   TagImageHook is a request to tag the image in a particular container onto an ImageStreamTag.
@@ -387,7 +387,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.rollingParams.post.tagImages\[\] { #_spec_strategy_rollingparams_post_tagimages_2 }
+### .spec.strategy.rollingParams.post.tagImages&#91;&#93; { #_spec_strategy_rollingparams_post_tagimages_2 }
 
 Description
 :   TagImageHook is a request to tag the image in a particular container onto an ImageStreamTag.
@@ -457,7 +457,7 @@ Type
     `array`
     ```
 
-### .spec.strategy.rollingParams.pre.tagImages\[\] { #_spec_strategy_rollingparams_pre_tagimages_2 }
+### .spec.strategy.rollingParams.pre.tagImages&#91;&#93; { #_spec_strategy_rollingparams_pre_tagimages_2 }
 
 Description
 :   TagImageHook is a request to tag the image in a particular container onto an ImageStreamTag.
@@ -486,7 +486,7 @@ Type
     `array`
     ```
 
-### .spec.triggers\[\] { #_spec_triggers_2 }
+### .spec.triggers&#91;&#93; { #_spec_triggers_2 }
 
 Description
 :   DeploymentTriggerPolicy describes a policy for a single trigger that results in a new deployment.
@@ -501,7 +501,7 @@ Type
 | `imageChangeParams` | `object` | DeploymentTriggerImageChangeParams represents the parameters to the ImageChange trigger. |
 | `type`              | `string` | type of the trigger                                                                      |
 
-### .spec.triggers\[\].imageChangeParams { #_spec_triggers_imagechangeparams }
+### .spec.triggers&#91;&#93;.imageChangeParams { #_spec_triggers_imagechangeparams }
 
 Description
 :   DeploymentTriggerImageChangeParams represents the parameters to the ImageChange trigger.
@@ -554,7 +554,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   DeploymentCondition describes the state of a deployment config at a certain point.
@@ -606,7 +606,7 @@ Type
     `array`
     ```
 
-### .status.details.causes\[\] { #_status_details_causes_2 }
+### .status.details.causes&#91;&#93; { #_status_details_causes_2 }
 
 Description
 :   DeploymentCause captures information about a particular cause of a deployment.
@@ -624,7 +624,7 @@ Required
 | `imageTrigger` | `object` | DeploymentCauseImageTrigger represents details about the cause of a deployment originating from an image change trigger |
 | `type`         | `string` | type of the trigger that resulted in the creation of a new deployment                                                   |
 
-### .status.details.causes\[\].imageTrigger { #_status_details_causes_imagetrigger }
+### .status.details.causes&#91;&#93;.imageTrigger { #_status_details_causes_imagetrigger }
 
 Description
 :   DeploymentCauseImageTrigger represents details about the cause of a deployment originating from an image change trigger

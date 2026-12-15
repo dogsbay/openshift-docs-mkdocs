@@ -2,7 +2,7 @@
 title: "GRPCRoute [gateway.networking.k8s.io/v1]"
 ---
 
-# GRPCRoute \[gateway.networking.k8s.io/v1\] { #grpcroute-gateway-networking-k8s-io-v1 }
+# GRPCRoute &#91;gateway.networking.k8s.io/v1&#93; { #grpcroute-gateway-networking-k8s-io-v1 }
 
 Description
 :   GRPCRoute provides a way to route gRPC requests. This includes the capability to match requests by hostname, gRPC service, gRPC method, or HTTP/2 header. Filters can be used to specify additional processing steps. Backends specify where matching requests will be routed.
@@ -81,7 +81,7 @@ Type
     `array`
     ```
 
-### .spec.parentRefs\[\] { #_spec_parentrefs_2 }
+### .spec.parentRefs&#91;&#93; { #_spec_parentrefs_2 }
 
 Description
 :   ParentReference identifies an API object (usually a Gateway) that can be considered a parent of this resource (usually a route). There are two kinds of parent resources with "Core" support:
@@ -120,7 +120,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\] { #_spec_rules_2 }
+### .spec.rules&#91;&#93; { #_spec_rules_2 }
 
 Description
 :   GRPCRouteRule defines the semantics for matching a gRPC request based on conditions (matches), processing it (filters), and forwarding the request to an API object (backendRefs).
@@ -140,7 +140,7 @@ Type
 | `matches[]`     | `object` | GRPCRouteMatch defines the predicate used to match requests to a given action. Multiple match types are ANDed together, i.e. the match will evaluate to true only if all conditions are satisfied.<br>For example, the match below will match a gRPC request only if its service is `foo` AND it contains the `version: v1` header:<br>matches:   - method:     type: Exact     service: "foo"     headers:   - name: "version"     value "v1"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | `name`          | `string` | Name is the name of the route rule. This name MUST be unique within a Route if it is set.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-### .spec.rules\[\].backendRefs { #_spec_rules_backendrefs }
+### .spec.rules&#91;&#93;.backendRefs { #_spec_rules_backendrefs }
 
 Description
 :   BackendRefs defines the backend(s) where matching requests should be sent.
@@ -166,7 +166,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\] { #_spec_rules_backendrefs_2 }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93; { #_spec_rules_backendrefs_2 }
 
 Description
 :   GRPCBackendRef defines how a GRPCRoute forwards a gRPC request.
@@ -192,7 +192,7 @@ Required
 | `port`      | `integer` | Port specifies the destination port number to use for this resource. Port is required when the referent is a Kubernetes Service. In this case, the port number is the service port number, not the target port. For other resources, destination port might be derived from the referent resource or this field.                                                                                                                                                                                                                                                                                                                                                                              |
 | `weight`    | `integer` | Weight specifies the proportion of requests forwarded to the referenced backend. This is computed as weight/(sum of all weights in this BackendRefs list). For non-zero values, there may be some epsilon from the exact proportion defined here depending on the precision an implementation supports. Weight is not a percentage and the sum of weights does not need to equal 100.<br>If only one backend is specified and it has a weight greater than 0, 100% of the traffic is forwarded to that backend. If weight is set to 0, no traffic should be forwarded for this entry. If unspecified, weight defaults to 1.<br>Support for this field varies based on the context where used. |
 
-### .spec.rules\[\].backendRefs\[\].filters { #_spec_rules_backendrefs_filters }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters { #_spec_rules_backendrefs_filters }
 
 Description
 :   Filters defined at this level MUST be executed if and only if the request is being forwarded to the backend defined here.
@@ -204,7 +204,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\] { #_spec_rules_backendrefs_filters_2 }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93; { #_spec_rules_backendrefs_filters_2 }
 
 Description
 :   GRPCRouteFilter defines processing steps that must be completed during the request or response lifecycle. GRPCRouteFilters are meant as an extension point to express processing that may be done in Gateway implementations. Some examples include request or response modification, implementing authentication strategies, rate-limiting, and traffic shaping. API guarantee/conformance is defined based on the type of the filter.
@@ -225,7 +225,7 @@ Required
 | `responseHeaderModifier` | `object` | ResponseHeaderModifier defines a schema for a filter that modifies response headers.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `type`                   | `string` | Type identifies the type of filter to apply. As with other API fields, types are classified into three conformance levels:<br>- Core: Filter types and their corresponding configuration defined by   "Support: Core" in this package, e.g. "RequestHeaderModifier". All   implementations supporting GRPCRoute MUST support core filters.<br>- Extended: Filter types and their corresponding configuration defined by   "Support: Extended" in this package, e.g. "RequestMirror". Implementers   are encouraged to support extended filters.<br>- Implementation-specific: Filters that are defined and supported by specific vendors.   In the future, filters showing convergence in behavior across multiple   implementations will be considered for inclusion in extended or core   conformance levels. Filter-specific configuration for such filters   is specified using the ExtensionRef field. `Type` MUST be set to   "ExtensionRef" for custom filters.<br>Implementers are encouraged to define custom implementation types to extend the core API with implementation-specific behavior.<br>If a reference to a custom filter type cannot be resolved, the filter MUST NOT be skipped. Instead, requests that would have been processed by that filter MUST receive a HTTP error response. |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].extensionRef { #_spec_rules_backendrefs_filters_extensionref }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.extensionRef { #_spec_rules_backendrefs_filters_extensionref }
 
 Description
 :   ExtensionRef is an optional, implementation-specific extension to the "filter" behavior.  For example, resource "myroutefilter" in group "networking.example.net"). ExtensionRef MUST NOT be used for core and extended filters.
@@ -250,7 +250,7 @@ Required
 | `kind`   | `string` | Kind is kind of the referent. For example "HTTPRoute" or "Service".                                                                         |
 | `name`   | `string` | Name is the name of the referent.                                                                                                           |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier { #_spec_rules_backendrefs_filters_requestheadermodifier }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestHeaderModifier { #_spec_rules_backendrefs_filters_requestheadermodifier }
 
 Description
 :   RequestHeaderModifier defines a schema for a filter that modifies request headers.
@@ -262,15 +262,15 @@ Type
     `object`
     ```
 
-| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                               |
-| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
-| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: \["my-header1", "my-header3"\]<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
-| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
-| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
+| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                                     |
+| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
+| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: &#91;"my-header1", "my-header3"&#93;<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
+| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                               |
+| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.add { #_spec_rules_backendrefs_filters_requestheadermodifier_add }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.add { #_spec_rules_backendrefs_filters_requestheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -288,7 +288,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.add\[\] { #_spec_rules_backendrefs_filters_requestheadermodifier_add_2 }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.add&#91;&#93; { #_spec_rules_backendrefs_filters_requestheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -307,7 +307,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.set { #_spec_rules_backendrefs_filters_requestheadermodifier_set }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.set { #_spec_rules_backendrefs_filters_requestheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -325,7 +325,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestHeaderModifier.set\[\] { #_spec_rules_backendrefs_filters_requestheadermodifier_set_2 }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.set&#91;&#93; { #_spec_rules_backendrefs_filters_requestheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -344,7 +344,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror { #_spec_rules_backendrefs_filters_requestmirror }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestMirror { #_spec_rules_backendrefs_filters_requestmirror }
 
 Description
 :   RequestMirror defines a schema for a filter that mirrors requests. Requests are sent to the specified destination, but responses from that destination are ignored.
@@ -367,7 +367,7 @@ Required
 | `fraction`   | `object`  | Fraction represents the fraction of requests that should be mirrored to BackendRef.<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `percent`    | `integer` | Percent represents the percentage of requests that should be mirrored to BackendRef. Its minimum value is 0 (indicating 0% of requests) and its maximum value is 100 (indicating 100% of requests).<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror.backendRef { #_spec_rules_backendrefs_filters_requestmirror_backendref }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestMirror.backendRef { #_spec_rules_backendrefs_filters_requestmirror_backendref }
 
 Description
 :   BackendRef references a resource where mirrored requests are sent.
@@ -400,7 +400,7 @@ Required
 | `namespace` | `string`  | Namespace is the namespace of the backend. When unspecified, the local namespace is inferred.<br>Note that when a namespace different than the local namespace is specified, a ReferenceGrant object is required in the referent namespace to allow that namespace’s owner to accept the reference. See the ReferenceGrant documentation for details.<br>Support: Core                                                                                                                                                                                                       |
 | `port`      | `integer` | Port specifies the destination port number to use for this resource. Port is required when the referent is a Kubernetes Service. In this case, the port number is the service port number, not the target port. For other resources, destination port might be derived from the referent resource or this field.                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].requestMirror.fraction { #_spec_rules_backendrefs_filters_requestmirror_fraction }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.requestMirror.fraction { #_spec_rules_backendrefs_filters_requestmirror_fraction }
 
 Description
 :   Fraction represents the fraction of requests that should be mirrored to BackendRef.
@@ -420,7 +420,7 @@ Required
 | `denominator` | `integer` |             |
 | `numerator`   | `integer` |             |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier { #_spec_rules_backendrefs_filters_responseheadermodifier }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.responseHeaderModifier { #_spec_rules_backendrefs_filters_responseheadermodifier }
 
 Description
 :   ResponseHeaderModifier defines a schema for a filter that modifies response headers.
@@ -432,15 +432,15 @@ Type
     `object`
     ```
 
-| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                               |
-| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
-| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: \["my-header1", "my-header3"\]<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
-| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
-| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
+| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                                     |
+| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
+| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: &#91;"my-header1", "my-header3"&#93;<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
+| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                               |
+| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.add { #_spec_rules_backendrefs_filters_responseheadermodifier_add }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.add { #_spec_rules_backendrefs_filters_responseheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -458,7 +458,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.add\[\] { #_spec_rules_backendrefs_filters_responseheadermodifier_add_2 }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.add&#91;&#93; { #_spec_rules_backendrefs_filters_responseheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -477,7 +477,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.set { #_spec_rules_backendrefs_filters_responseheadermodifier_set }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.set { #_spec_rules_backendrefs_filters_responseheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -495,7 +495,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].backendRefs\[\].filters\[\].responseHeaderModifier.set\[\] { #_spec_rules_backendrefs_filters_responseheadermodifier_set_2 }
+### .spec.rules&#91;&#93;.backendRefs&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.set&#91;&#93; { #_spec_rules_backendrefs_filters_responseheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -514,7 +514,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters { #_spec_rules_filters }
+### .spec.rules&#91;&#93;.filters { #_spec_rules_filters }
 
 Description
 :   Filters define the filters that are applied to requests that match this rule.
@@ -538,7 +538,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\] { #_spec_rules_filters_2 }
+### .spec.rules&#91;&#93;.filters&#91;&#93; { #_spec_rules_filters_2 }
 
 Description
 :   GRPCRouteFilter defines processing steps that must be completed during the request or response lifecycle. GRPCRouteFilters are meant as an extension point to express processing that may be done in Gateway implementations. Some examples include request or response modification, implementing authentication strategies, rate-limiting, and traffic shaping. API guarantee/conformance is defined based on the type of the filter.
@@ -559,7 +559,7 @@ Required
 | `responseHeaderModifier` | `object` | ResponseHeaderModifier defines a schema for a filter that modifies response headers.<br>Support: Extended                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `type`                   | `string` | Type identifies the type of filter to apply. As with other API fields, types are classified into three conformance levels:<br>- Core: Filter types and their corresponding configuration defined by   "Support: Core" in this package, e.g. "RequestHeaderModifier". All   implementations supporting GRPCRoute MUST support core filters.<br>- Extended: Filter types and their corresponding configuration defined by   "Support: Extended" in this package, e.g. "RequestMirror". Implementers   are encouraged to support extended filters.<br>- Implementation-specific: Filters that are defined and supported by specific vendors.   In the future, filters showing convergence in behavior across multiple   implementations will be considered for inclusion in extended or core   conformance levels. Filter-specific configuration for such filters   is specified using the ExtensionRef field. `Type` MUST be set to   "ExtensionRef" for custom filters.<br>Implementers are encouraged to define custom implementation types to extend the core API with implementation-specific behavior.<br>If a reference to a custom filter type cannot be resolved, the filter MUST NOT be skipped. Instead, requests that would have been processed by that filter MUST receive a HTTP error response. |
 
-### .spec.rules\[\].filters\[\].extensionRef { #_spec_rules_filters_extensionref }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.extensionRef { #_spec_rules_filters_extensionref }
 
 Description
 :   ExtensionRef is an optional, implementation-specific extension to the "filter" behavior.  For example, resource "myroutefilter" in group "networking.example.net"). ExtensionRef MUST NOT be used for core and extended filters.
@@ -584,7 +584,7 @@ Required
 | `kind`   | `string` | Kind is kind of the referent. For example "HTTPRoute" or "Service".                                                                         |
 | `name`   | `string` | Name is the name of the referent.                                                                                                           |
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier { #_spec_rules_filters_requestheadermodifier }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestHeaderModifier { #_spec_rules_filters_requestheadermodifier }
 
 Description
 :   RequestHeaderModifier defines a schema for a filter that modifies request headers.
@@ -596,15 +596,15 @@ Type
     `object`
     ```
 
-| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                               |
-| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
-| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: \["my-header1", "my-header3"\]<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
-| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
-| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
+| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                                     |
+| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
+| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: &#91;"my-header1", "my-header3"&#93;<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
+| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                               |
+| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.add { #_spec_rules_filters_requestheadermodifier_add }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.add { #_spec_rules_filters_requestheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -622,7 +622,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.add\[\] { #_spec_rules_filters_requestheadermodifier_add_2 }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.add&#91;&#93; { #_spec_rules_filters_requestheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -641,7 +641,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.set { #_spec_rules_filters_requestheadermodifier_set }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.set { #_spec_rules_filters_requestheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -659,7 +659,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].requestHeaderModifier.set\[\] { #_spec_rules_filters_requestheadermodifier_set_2 }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestHeaderModifier.set&#91;&#93; { #_spec_rules_filters_requestheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -678,7 +678,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].requestMirror { #_spec_rules_filters_requestmirror }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestMirror { #_spec_rules_filters_requestmirror }
 
 Description
 :   RequestMirror defines a schema for a filter that mirrors requests. Requests are sent to the specified destination, but responses from that destination are ignored.
@@ -701,7 +701,7 @@ Required
 | `fraction`   | `object`  | Fraction represents the fraction of requests that should be mirrored to BackendRef.<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `percent`    | `integer` | Percent represents the percentage of requests that should be mirrored to BackendRef. Its minimum value is 0 (indicating 0% of requests) and its maximum value is 100 (indicating 100% of requests).<br>Only one of Fraction or Percent may be specified. If neither field is specified, 100% of requests will be mirrored.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-### .spec.rules\[\].filters\[\].requestMirror.backendRef { #_spec_rules_filters_requestmirror_backendref }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestMirror.backendRef { #_spec_rules_filters_requestmirror_backendref }
 
 Description
 :   BackendRef references a resource where mirrored requests are sent.
@@ -734,7 +734,7 @@ Required
 | `namespace` | `string`  | Namespace is the namespace of the backend. When unspecified, the local namespace is inferred.<br>Note that when a namespace different than the local namespace is specified, a ReferenceGrant object is required in the referent namespace to allow that namespace’s owner to accept the reference. See the ReferenceGrant documentation for details.<br>Support: Core                                                                                                                                                                                                       |
 | `port`      | `integer` | Port specifies the destination port number to use for this resource. Port is required when the referent is a Kubernetes Service. In this case, the port number is the service port number, not the target port. For other resources, destination port might be derived from the referent resource or this field.                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].filters\[\].requestMirror.fraction { #_spec_rules_filters_requestmirror_fraction }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.requestMirror.fraction { #_spec_rules_filters_requestmirror_fraction }
 
 Description
 :   Fraction represents the fraction of requests that should be mirrored to BackendRef.
@@ -754,7 +754,7 @@ Required
 | `denominator` | `integer` |             |
 | `numerator`   | `integer` |             |
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier { #_spec_rules_filters_responseheadermodifier }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.responseHeaderModifier { #_spec_rules_filters_responseheadermodifier }
 
 Description
 :   ResponseHeaderModifier defines a schema for a filter that modifies response headers.
@@ -766,15 +766,15 @@ Type
     `object`
     ```
 
-| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                               |
-| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
-| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: \["my-header1", "my-header3"\]<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
-| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                         |
-| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                       |
+| Property | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `add`    | `array`          | Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   add:   - name: "my-header"     value: "bar,baz"<br>Output:   GET /foo HTTP/1.1   my-header: foo,bar,baz                                                                                                                     |
+| `add[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
+| `remove` | `array (string)` | Remove the given header(s) from the HTTP request before the action. The value of Remove is a list of HTTP header names. Note that the header names are case-insensitive (see https://datatracker.ietf.org/doc/html/rfc2616#section-4.2).<br>Input:   GET /foo HTTP/1.1   my-header1: foo   my-header2: bar   my-header3: baz<br>Config:   remove: &#91;"my-header1", "my-header3"&#93;<br>Output:   GET /foo HTTP/1.1   my-header2: bar |
+| `set`    | `array`          | Set overwrites the request with the given header (name, value) before the action.<br>Input:   GET /foo HTTP/1.1   my-header: foo<br>Config:   set:   - name: "my-header"     value: "bar"<br>Output:   GET /foo HTTP/1.1   my-header: bar                                                                                                                                                                                               |
+| `set[]`  | `object`         | HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.                                                                                                                                                                                                                                                                                                                                                             |
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.add { #_spec_rules_filters_responseheadermodifier_add }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.add { #_spec_rules_filters_responseheadermodifier_add }
 
 Description
 :   Add adds the given header(s) (name, value) to the request before the action. It appends to any existing values associated with the header name.
@@ -792,7 +792,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.add\[\] { #_spec_rules_filters_responseheadermodifier_add_2 }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.add&#91;&#93; { #_spec_rules_filters_responseheadermodifier_add_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -811,7 +811,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.set { #_spec_rules_filters_responseheadermodifier_set }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.set { #_spec_rules_filters_responseheadermodifier_set }
 
 Description
 :   Set overwrites the request with the given header (name, value) before the action.
@@ -829,7 +829,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].filters\[\].responseHeaderModifier.set\[\] { #_spec_rules_filters_responseheadermodifier_set_2 }
+### .spec.rules&#91;&#93;.filters&#91;&#93;.responseHeaderModifier.set&#91;&#93; { #_spec_rules_filters_responseheadermodifier_set_2 }
 
 Description
 :   HTTPHeader represents an HTTP Header name and value as defined by RFC 7230.
@@ -848,7 +848,7 @@ Required
 | `name`   | `string` | Name is the name of the HTTP Header to be matched. Name matching MUST be case-insensitive. (See https://tools.ietf.org/html/rfc7230#section-3.2).<br>If multiple entries specify equivalent header names, the first entry with an equivalent name MUST be considered for a match. Subsequent entries with an equivalent header name MUST be ignored. Due to the case-insensitivity of header names, "foo" and "Foo" are considered equivalent. |
 | `value`  | `string` | Value is the value of HTTP Header to be matched.                                                                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.rules\[\].matches { #_spec_rules_matches }
+### .spec.rules&#91;&#93;.matches { #_spec_rules_matches }
 
 Description
 :   Matches define conditions used for matching the rule against incoming gRPC requests. Each match is independent, i.e. this rule will be matched if **any** one of the matches is satisfied.
@@ -889,7 +889,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].matches\[\] { #_spec_rules_matches_2 }
+### .spec.rules&#91;&#93;.matches&#91;&#93; { #_spec_rules_matches_2 }
 
 Description
 :   GRPCRouteMatch defines the predicate used to match requests to a given action. Multiple match types are ANDed together, i.e. the match will evaluate to true only if all conditions are satisfied.
@@ -912,7 +912,7 @@ Type
 | `headers[]` | `object` | GRPCHeaderMatch describes how to select a gRPC route by matching gRPC request headers.                                                                                 |
 | `method`    | `object` | Method specifies a gRPC request service/method matcher. If this field is not specified, all services and methods will match.                                           |
 
-### .spec.rules\[\].matches\[\].headers { #_spec_rules_matches_headers }
+### .spec.rules&#91;&#93;.matches&#91;&#93;.headers { #_spec_rules_matches_headers }
 
 Description
 :   Headers specifies gRPC request header matchers. Multiple match values are ANDed together, meaning, a request MUST match all the specified headers to select the route.
@@ -922,7 +922,7 @@ Type
     `array`
     ```
 
-### .spec.rules\[\].matches\[\].headers\[\] { #_spec_rules_matches_headers_2 }
+### .spec.rules&#91;&#93;.matches&#91;&#93;.headers&#91;&#93; { #_spec_rules_matches_headers_2 }
 
 Description
 :   GRPCHeaderMatch describes how to select a gRPC route by matching gRPC request headers.
@@ -942,7 +942,7 @@ Required
 | `type`   | `string` | Type specifies how to match against the value of the header.                                                                                                                                                                                                                                                                                         |
 | `value`  | `string` | Value is the value of the gRPC Header to be matched.                                                                                                                                                                                                                                                                                                 |
 
-### .spec.rules\[\].matches\[\].method { #_spec_rules_matches_method }
+### .spec.rules&#91;&#93;.matches&#91;&#93;.method { #_spec_rules_matches_method }
 
 Description
 :   Method specifies a gRPC request service/method matcher. If this field is not specified, all services and methods will match.
@@ -990,7 +990,7 @@ Type
     `array`
     ```
 
-### .status.parents\[\] { #_status_parents_2 }
+### .status.parents&#91;&#93; { #_status_parents_2 }
 
 Description
 :   RouteParentStatus describes the status of a route with respect to an associated Parent.
@@ -1012,7 +1012,7 @@ Required
 | `controllerName` | `string` | ControllerName is a domain/path string that indicates the name of the controller that wrote this status. This corresponds with the controllerName field on GatewayClass.<br>Example: "example.net/gateway-controller".<br>The format of this field is DOMAIN "/" PATH, where DOMAIN and PATH are valid Kubernetes names (https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names).<br>Controllers MUST populate this field when writing status. Controllers should ensure that entries to status populated with their ControllerName are cleaned up when they are no longer necessary.                                                                                                                                                                                                                                                                                                                                            |
 | `parentRef`      | `object` | ParentRef corresponds with a ParentRef in the spec that this RouteParentStatus struct describes the status of.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-### .status.parents\[\].conditions { #_status_parents_conditions }
+### .status.parents&#91;&#93;.conditions { #_status_parents_conditions }
 
 Description
 :   Conditions describes the status of the route with respect to the Gateway. Note that the route’s availability is also subject to the Gateway’s own status conditions and listener status.
@@ -1032,7 +1032,7 @@ Type
     `array`
     ```
 
-### .status.parents\[\].conditions\[\] { #_status_parents_conditions_2 }
+### .status.parents&#91;&#93;.conditions&#91;&#93; { #_status_parents_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -1053,12 +1053,12 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.parents\[\].parentRef { #_status_parents_parentref }
+### .status.parents&#91;&#93;.parentRef { #_status_parents_parentref }
 
 Description
 :   ParentRef corresponds with a ParentRef in the spec that this RouteParentStatus struct describes the status of.

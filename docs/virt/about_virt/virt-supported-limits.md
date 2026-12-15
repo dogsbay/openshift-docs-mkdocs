@@ -42,12 +42,12 @@ The following maximums apply to the OpenShift Container Platform hosts used for 
 
 The following maximums apply to objects defined in OpenShift Virtualization.
 
-| Objective (per cluster)         | Tested limit                                          | Theoretical limit                    |
-| ------------------------------- | ----------------------------------------------------- | ------------------------------------ |
-| Number of attached PVs per node | N/A                                                   | CSI storage provider dependent       |
-| Maximum PV size                 | N/A                                                   | CSI storage provider dependent       |
-| Hosts                           | 500 hosts (100 or fewer recommended) <sup>\[1\]</sup> | Same as OpenShift Container Platform |
-| Defined VMs                     | 10,000 VMs <sup>\[2\]</sup>                           | Same as OpenShift Container Platform |
+| Objective (per cluster)         | Tested limit                                                | Theoretical limit                    |
+| ------------------------------- | ----------------------------------------------------------- | ------------------------------------ |
+| Number of attached PVs per node | N/A                                                         | CSI storage provider dependent       |
+| Maximum PV size                 | N/A                                                         | CSI storage provider dependent       |
+| Hosts                           | 500 hosts (100 or fewer recommended) <sup>&#91;1&#93;</sup> | Same as OpenShift Container Platform |
+| Defined VMs                     | 10,000 VMs <sup>&#91;2&#93;</sup>                           | Same as OpenShift Container Platform |
 
 1. If you use more than 100 nodes, consider using Red Hat Advanced Cluster Management (RHACM) to manage multiple clusters instead of scaling out a single control plane. Larger clusters add complexity, require longer updates, and depending on node size and total object density, they can increase control plane stress.
 

@@ -2,7 +2,7 @@
 title: "OAuthClient [oauth.openshift.io/v1]"
 ---
 
-# OAuthClient \[oauth.openshift.io/v1\] { #oauthclient-oauth-openshift-io-v1 }
+# OAuthClient &#91;oauth.openshift.io/v1&#93; { #oauthclient-oauth-openshift-io-v1 }
 
 Description
 :   OAuthClient describes an OAuth client
@@ -41,7 +41,7 @@ Type
     `array`
     ```
 
-### .scopeRestrictions\[\] { #_scoperestrictions_2 }
+### .scopeRestrictions&#91;&#93; { #_scoperestrictions_2 }
 
 Description
 :   ScopeRestriction describe one restriction on scopes.  Exactly one option must be non-nil.
@@ -56,7 +56,7 @@ Type
 | `clusterRole` | `object`         | ClusterRoleScopeRestriction describes restrictions on cluster role scopes    |
 | `literals`    | `array (string)` | ExactValues means the scope has to match a particular set of strings exactly |
 
-### .scopeRestrictions\[\].clusterRole { #_scoperestrictions_clusterrole }
+### .scopeRestrictions&#91;&#93;.clusterRole { #_scoperestrictions_clusterrole }
 
 Description
 :   ClusterRoleScopeRestriction describes restrictions on cluster role scopes

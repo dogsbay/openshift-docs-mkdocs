@@ -239,23 +239,23 @@ Review the platform support matrix to choose the installation method that meets 
 
 **Supported platforms**
 
-| Platform                                            | Installer-provisioned infrastructure <sup>\[1\]</sup> | User-provisioned infrastructure <sup>\[2\]</sup> | Agent-based Installer | Assisted Installer |
-| --------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------ | --------------------- | ------------------ |
-| Amazon Web Services (AWS)                           | X                                                     | X                                                |                       |                    |
-| Bare metal                                          | X                                                     | X                                                | X                     | X                  |
-| External                                            |                                                       |                                                  | X                     | X                  |
-| Google Cloud                                        | X                                                     | X                                                |                       |                    |
-| IBM Cloud® Classic                                  | X                                                     |                                                  |                       |                    |
-| IBM Cloud® Virtual Private Cloud (VPC)              | X                                                     |                                                  |                       |                    |
-| IBM Power®                                          |                                                       | X                                                | X                     | X                  |
-| IBM Z® or IBM® LinuxONE                             |                                                       | X                                                | X                     | X                  |
-| Microsoft Azure                                     | X                                                     | X                                                |                       |                    |
-| Microsoft Azure Stack Hub                           | X                                                     | X                                                |                       |                    |
-| None                                                |                                                       |                                                  | X                     | X                  |
-| Nutanix                                             | X                                                     |                                                  |                       | X                  |
-| Oracle Cloud Infrastructure (OCI)                   |                                                       |                                                  | X                     | X                  |
-| Red Hat OpenStack Platform (RHOSP) <sup>\[3\]</sup> | X                                                     | X                                                |                       |                    |
-| VMware vSphere                                      | X                                                     | X                                                | X                     | X                  |
+| Platform                                                  | Installer-provisioned infrastructure <sup>&#91;1&#93;</sup> | User-provisioned infrastructure <sup>&#91;2&#93;</sup> | Agent-based Installer | Assisted Installer |
+| --------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------ | --------------------- | ------------------ |
+| Amazon Web Services (AWS)                                 | X                                                           | X                                                      |                       |                    |
+| Bare metal                                                | X                                                           | X                                                      | X                     | X                  |
+| External                                                  |                                                             |                                                        | X                     | X                  |
+| Google Cloud                                              | X                                                           | X                                                      |                       |                    |
+| IBM Cloud® Classic                                        | X                                                           |                                                        |                       |                    |
+| IBM Cloud® Virtual Private Cloud (VPC)                    | X                                                           |                                                        |                       |                    |
+| IBM Power®                                                |                                                             | X                                                      | X                     | X                  |
+| IBM Z® or IBM® LinuxONE                                   |                                                             | X                                                      | X                     | X                  |
+| Microsoft Azure                                           | X                                                           | X                                                      |                       |                    |
+| Microsoft Azure Stack Hub                                 | X                                                           | X                                                      |                       |                    |
+| None                                                      |                                                             |                                                        | X                     | X                  |
+| Nutanix                                                   | X                                                           |                                                        |                       | X                  |
+| Oracle Cloud Infrastructure (OCI)                         |                                                             |                                                        | X                     | X                  |
+| Red Hat OpenStack Platform (RHOSP) <sup>&#91;3&#93;</sup> | X                                                           | X                                                      |                       |                    |
+| VMware vSphere                                            | X                                                           | X                                                      | X                     | X                  |
 
 The following list describes three different deployment pathways and their prerequisites:
 

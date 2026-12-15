@@ -2,7 +2,7 @@
 title: "HostUpdatePolicy [metal3.io/v1alpha1]"
 ---
 
-# HostUpdatePolicy \[metal3.io/v1alpha1\] { #hostupdatepolicy-metal3-io-v1alpha1 }
+# HostUpdatePolicy &#91;metal3.io/v1alpha1&#93; { #hostupdatepolicy-metal3-io-v1alpha1 }
 
 Description
 :   HostUpdatePolicy is the Schema for the hostupdatepolicy API.

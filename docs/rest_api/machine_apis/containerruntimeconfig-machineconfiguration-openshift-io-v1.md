@@ -2,7 +2,7 @@
 title: "ContainerRuntimeConfig [machineconfiguration.openshift.io/v1]"
 ---
 
-# ContainerRuntimeConfig \[machineconfiguration.openshift.io/v1\] { #containerruntimeconfig-machineconfiguration-openshift-io-v1 }
+# ContainerRuntimeConfig &#91;machineconfiguration.openshift.io/v1&#93; { #containerruntimeconfig-machineconfiguration-openshift-io-v1 }
 
 Description
 :   ContainerRuntimeConfig describes a customized Container Runtime configuration.
@@ -89,7 +89,7 @@ Type
     `array`
     ```
 
-### .spec.machineConfigPoolSelector.matchExpressions\[\] { #_spec_machineconfigpoolselector_matchexpressions_2 }
+### .spec.machineConfigPoolSelector.matchExpressions&#91;&#93; { #_spec_machineconfigpoolselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ContainerRuntimeConfigCondition defines the state of the ContainerRuntimeConfig

@@ -4,7 +4,7 @@ title: Hot swapping a virtual machine secondary network
 
 # Hot swapping a virtual machine secondary network { #virt-hot-swap-vm-secondary-network }
 
-toc::\[\]
+toc::&#91;&#93;
 
 You can change the secondary network of a virtual machine (VM) without rebooting your VM. The change is transparent to the guest operating system, preserving properties like the MAC address. 
 

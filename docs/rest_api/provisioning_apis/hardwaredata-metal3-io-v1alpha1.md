@@ -2,7 +2,7 @@
 title: "HardwareData [metal3.io/v1alpha1]"
 ---
 
-# HardwareData \[metal3.io/v1alpha1\] { #hardwaredata-metal3-io-v1alpha1 }
+# HardwareData &#91;metal3.io/v1alpha1&#93; { #hardwaredata-metal3-io-v1alpha1 }
 
 Description
 :   HardwareData is the Schema for the hardwaredata API.
@@ -115,7 +115,7 @@ Type
     `array`
     ```
 
-### .spec.hardware.nics\[\] { #_spec_hardware_nics_2 }
+### .spec.hardware.nics&#91;&#93; { #_spec_hardware_nics_2 }
 
 Description
 :   NIC describes one network interface on the host.
@@ -139,7 +139,7 @@ Type
 | `vlans`      | `array`   | The VLANs available                                                                                                                                                                                           |
 | `vlans[]`    | `object`  | VLAN represents the name and ID of a VLAN.                                                                                                                                                                    |
 
-### .spec.hardware.nics\[\].lldp { #_spec_hardware_nics_lldp }
+### .spec.hardware.nics&#91;&#93;.lldp { #_spec_hardware_nics_lldp }
 
 Description
 :   LLDP data for this interface
@@ -155,7 +155,7 @@ Type
 | `switchID`         | `string` | The switch chassis ID from LLDP  |
 | `switchSystemName` | `string` | The switch system name from LLDP |
 
-### .spec.hardware.nics\[\].vlans { #_spec_hardware_nics_vlans }
+### .spec.hardware.nics&#91;&#93;.vlans { #_spec_hardware_nics_vlans }
 
 Description
 :   The VLANs available
@@ -165,7 +165,7 @@ Type
     `array`
     ```
 
-### .spec.hardware.nics\[\].vlans\[\] { #_spec_hardware_nics_vlans_2 }
+### .spec.hardware.nics&#91;&#93;.vlans&#91;&#93; { #_spec_hardware_nics_vlans_2 }
 
 Description
 :   VLAN represents the name and ID of a VLAN.
@@ -190,7 +190,7 @@ Type
     `array`
     ```
 
-### .spec.hardware.storage\[\] { #_spec_hardware_storage_2 }
+### .spec.hardware.storage&#91;&#93; { #_spec_hardware_storage_2 }
 
 Description
 :   Storage describes one storage device (disk, SSD, etc.) on the host.

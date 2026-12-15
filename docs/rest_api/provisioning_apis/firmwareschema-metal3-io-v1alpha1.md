@@ -2,7 +2,7 @@
 title: "FirmwareSchema [metal3.io/v1alpha1]"
 ---
 
-# FirmwareSchema \[metal3.io/v1alpha1\] { #firmwareschema-metal3-io-v1alpha1 }
+# FirmwareSchema &#91;metal3.io/v1alpha1&#93; { #firmwareschema-metal3-io-v1alpha1 }
 
 Description
 :   FirmwareSchema is the Schema for the firmwareschemas API.

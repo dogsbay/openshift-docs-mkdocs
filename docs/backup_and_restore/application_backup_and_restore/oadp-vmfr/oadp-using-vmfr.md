@@ -288,7 +288,7 @@ After you create a VMFR CR, the CR undergoes the following phases:
 
 **Procedure**
 
-1. \[Optional\] Create a secret containing the credentials for accessing the file browser:
+1. &#91;Optional&#93; Create a secret containing the credentials for accessing the file browser:
 
     If you do not create a secret, the VMFR controller creates a secret for you and references it in the VMFR CR.
 

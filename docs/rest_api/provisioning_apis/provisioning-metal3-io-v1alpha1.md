@@ -2,7 +2,7 @@
 title: "Provisioning [metal3.io/v1alpha1]"
 ---
 
-# Provisioning \[metal3.io/v1alpha1\] { #provisioning-metal3-io-v1alpha1 }
+# Provisioning &#91;metal3.io/v1alpha1&#93; { #provisioning-metal3-io-v1alpha1 }
 
 Description
 :   Provisioning contains configuration used by the Provisioning service (Ironic) to provision baremetal hosts. Provisioning is created by the OpenShift installer using admin or user provided information about the provisioning network and the NIC on the server that can be used to PXE boot it. This CR is a singleton, created by the installer and currently only consumed by the cluster-baremetal-operator to bring up and update containers in a metal3 cluster.
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -168,7 +168,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

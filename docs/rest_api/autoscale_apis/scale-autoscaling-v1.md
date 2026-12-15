@@ -2,7 +2,7 @@
 title: "Scale [autoscaling/v1]"
 ---
 
-# Scale \[autoscaling/v1\] { #scale-autoscaling-v1 }
+# Scale &#91;autoscaling/v1&#93; { #scale-autoscaling-v1 }
 
 Description
 :   Scale represents a scaling request for a resource.

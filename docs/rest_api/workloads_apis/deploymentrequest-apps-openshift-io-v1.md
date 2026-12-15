@@ -2,7 +2,7 @@
 title: "DeploymentRequest [apps.openshift.io/v1]"
 ---
 
-# DeploymentRequest \[apps.openshift.io/v1\] { #deploymentrequest-apps-openshift-io-v1 }
+# DeploymentRequest &#91;apps.openshift.io/v1&#93; { #deploymentrequest-apps-openshift-io-v1 }
 
 Description
 :   DeploymentRequest is a request to a deployment config for a new deployment.

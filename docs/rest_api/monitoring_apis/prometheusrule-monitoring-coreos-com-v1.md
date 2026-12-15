@@ -2,7 +2,7 @@
 title: "PrometheusRule [monitoring.coreos.com/v1]"
 ---
 
-# PrometheusRule \[monitoring.coreos.com/v1\] { #prometheusrule-monitoring-coreos-com-v1 }
+# PrometheusRule &#91;monitoring.coreos.com/v1&#93; { #prometheusrule-monitoring-coreos-com-v1 }
 
 Description
 :   The `PrometheusRule` custom resource definition (CRD) defines [alerting](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) and [recording](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/) rules to be evaluated by `Prometheus` or `ThanosRuler` objects.
@@ -52,7 +52,7 @@ Type
     `array`
     ```
 
-### .spec.groups\[\] { #_spec_groups_2 }
+### .spec.groups&#91;&#93; { #_spec_groups_2 }
 
 Description
 :   RuleGroup is a list of sequentially evaluated recording and alerting rules.
@@ -76,7 +76,7 @@ Required
 | `rules`                     | `array`           | rules defines the list of alerting and recording rules.                                                                                                                                                                                                                                    |
 | `rules[]`                   | `object`          | Rule describes an alerting or recording rule See Prometheus documentation: [alerting](https://www.prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) or [recording](https://www.prometheus.io/docs/prometheus/latest/configuration/recording_rules/#recording-rules) rule |
 
-### .spec.groups\[\].rules { #_spec_groups_rules }
+### .spec.groups&#91;&#93;.rules { #_spec_groups_rules }
 
 Description
 :   rules defines the list of alerting and recording rules.
@@ -86,7 +86,7 @@ Type
     `array`
     ```
 
-### .spec.groups\[\].rules\[\] { #_spec_groups_rules_2 }
+### .spec.groups&#91;&#93;.rules&#91;&#93; { #_spec_groups_rules_2 }
 
 Description
 :   Rule describes an alerting or recording rule See Prometheus documentation: [alerting](https://www.prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) or [recording](https://www.prometheus.io/docs/prometheus/latest/configuration/recording_rules/#recording-rules) rule
@@ -136,7 +136,7 @@ Type
     `array`
     ```
 
-### .status.bindings\[\] { #_status_bindings_2 }
+### .status.bindings&#91;&#93; { #_status_bindings_2 }
 
 Description
 :   WorkloadBinding is a link between a configuration resource and a workload resource.
@@ -161,7 +161,7 @@ Required
 | `namespace`    | `string` | namespace defines the namespace of the referenced object.                                                                                   |
 | `resource`     | `string` | resource defines the type of resource being referenced (e.g. Prometheus, PrometheusAgent, ThanosRuler or Alertmanager).                     |
 
-### .status.bindings\[\].conditions { #_status_bindings_conditions }
+### .status.bindings&#91;&#93;.conditions { #_status_bindings_conditions }
 
 Description
 :   conditions defines the current state of the configuration resource when bound to the referenced Workload object.
@@ -171,7 +171,7 @@ Type
     `array`
     ```
 
-### .status.bindings\[\].conditions\[\] { #_status_bindings_conditions_2 }
+### .status.bindings&#91;&#93;.conditions&#91;&#93; { #_status_bindings_conditions_2 }
 
 Description
 :   ConfigResourceCondition describes the status of configuration resources linked to Prometheus, PrometheusAgent, Alertmanager or ThanosRuler.

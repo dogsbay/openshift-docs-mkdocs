@@ -2,7 +2,7 @@
 title: "MachineSet [machine.openshift.io/v1beta1]"
 ---
 
-# MachineSet \[machine.openshift.io/v1beta1\] { #machineset-machine-openshift-io-v1beta1 }
+# MachineSet &#91;machine.openshift.io/v1beta1&#93; { #machineset-machine-openshift-io-v1beta1 }
 
 Description
 :   MachineSet ensures that a specified number of machines replicas are running at any given time. Compatibility level 2: Stable within a major release for a minimum of 9 months or 3 minor releases (whichever is longer).
@@ -66,7 +66,7 @@ Type
     `array`
     ```
 
-### .spec.selector.matchExpressions\[\] { #_spec_selector_matchexpressions_2 }
+### .spec.selector.matchExpressions&#91;&#93; { #_spec_selector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -131,7 +131,7 @@ Type
     `array`
     ```
 
-### .spec.template.metadata.ownerReferences\[\] { #_spec_template_metadata_ownerreferences_2 }
+### .spec.template.metadata.ownerReferences&#91;&#93; { #_spec_template_metadata_ownerreferences_2 }
 
 Description
 :   OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.
@@ -202,7 +202,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.lifecycleHooks.preDrain\[\] { #_spec_template_spec_lifecyclehooks_predrain_2 }
+### .spec.template.spec.lifecycleHooks.preDrain&#91;&#93; { #_spec_template_spec_lifecyclehooks_predrain_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -231,7 +231,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.lifecycleHooks.preTerminate\[\] { #_spec_template_spec_lifecyclehooks_preterminate_2 }
+### .spec.template.spec.lifecycleHooks.preTerminate&#91;&#93; { #_spec_template_spec_lifecyclehooks_preterminate_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -280,7 +280,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.metadata.ownerReferences\[\] { #_spec_template_spec_metadata_ownerreferences_2 }
+### .spec.template.spec.metadata.ownerReferences&#91;&#93; { #_spec_template_spec_metadata_ownerreferences_2 }
 
 Description
 :   OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.
@@ -329,7 +329,7 @@ Type
     `array`
     ```
 
-### .spec.template.spec.taints\[\] { #_spec_template_spec_taints_2 }
+### .spec.template.spec.taints&#91;&#93; { #_spec_template_spec_taints_2 }
 
 Description
 :   The node this Taint is attached to has the "effect" on any pod that does not tolerate the Taint.
@@ -383,7 +383,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition defines an observation of a Machine API resource operational state.

@@ -4,7 +4,7 @@ title: Storage APIs
 
 # Storage APIs { #storage-apis }
 
-## CSIDriver \[storage.k8s.io/v1\] { #_csidriver_storage_k8s_iov1 }
+## CSIDriver &#91;storage.k8s.io/v1&#93; { #_csidriver_storage_k8s_iov1 }
 
 Description
 :   CSIDriver captures information about a Container Storage Interface (CSI) volume driver deployed on the cluster. Kubernetes attach detach controller uses this object to determine whether attach is required. Kubelet uses this object to determine whether pod information needs to be passed on mount. CSIDriver objects are non-namespaced.
@@ -14,7 +14,7 @@ Type
     `object`
     ```
 
-## CSINode \[storage.k8s.io/v1\] { #_csinode_storage_k8s_iov1 }
+## CSINode &#91;storage.k8s.io/v1&#93; { #_csinode_storage_k8s_iov1 }
 
 Description
 :   CSINode holds information about all CSI drivers installed on a node. CSI drivers do not need to create the CSINode object directly. As long as they use the node-driver-registrar sidecar container, the kubelet will automatically populate the CSINode object for the CSI driver as part of kubelet plugin registration. CSINode has the same name as a node. If the object is missing, it means either there are no CSI Drivers available on the node, or the Kubelet version is low enough that it doesn’t create this object. CSINode has an OwnerReference that points to the corresponding node object.
@@ -24,7 +24,7 @@ Type
     `object`
     ```
 
-## CSIStorageCapacity \[storage.k8s.io/v1\] { #_csistoragecapacity_storage_k8s_iov1 }
+## CSIStorageCapacity &#91;storage.k8s.io/v1&#93; { #_csistoragecapacity_storage_k8s_iov1 }
 
 Description
 :   CSIStorageCapacity stores the result of one CSI GetCapacity call. For a given StorageClass, this describes the available capacity in a particular topology segment.  This can be used when considering where to instantiate new PersistentVolumes.
@@ -42,7 +42,7 @@ Type
     `object`
     ```
 
-## PersistentVolume \[v1\] { #_persistentvolume_v1 }
+## PersistentVolume &#91;v1&#93; { #_persistentvolume_v1 }
 
 Description
 :   PersistentVolume (PV) is a storage resource provisioned by an administrator. It is analogous to a node. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes
@@ -52,7 +52,7 @@ Type
     `object`
     ```
 
-## PersistentVolumeClaim \[v1\] { #_persistentvolumeclaim_v1 }
+## PersistentVolumeClaim &#91;v1&#93; { #_persistentvolumeclaim_v1 }
 
 Description
 :   PersistentVolumeClaim is a user’s request for and claim to a persistent volume
@@ -62,7 +62,7 @@ Type
     `object`
     ```
 
-## StorageClass \[storage.k8s.io/v1\] { #_storageclass_storage_k8s_iov1 }
+## StorageClass &#91;storage.k8s.io/v1&#93; { #_storageclass_storage_k8s_iov1 }
 
 Description
 :   StorageClass describes the parameters for a class of storage for which PersistentVolumes can be dynamically provisioned.
@@ -74,7 +74,7 @@ Type
     `object`
     ```
 
-## StorageState \[migration.k8s.io/v1alpha1\] { #_storagestate_migration_k8s_iov1alpha1 }
+## StorageState &#91;migration.k8s.io/v1alpha1&#93; { #_storagestate_migration_k8s_iov1alpha1 }
 
 Description
 :   The state of the storage of a specific resource.
@@ -84,7 +84,7 @@ Type
     `object`
     ```
 
-## StorageVersionMigration \[migration.k8s.io/v1alpha1\] { #_storageversionmigration_migration_k8s_iov1alpha1 }
+## StorageVersionMigration &#91;migration.k8s.io/v1alpha1&#93; { #_storageversionmigration_migration_k8s_iov1alpha1 }
 
 Description
 :   StorageVersionMigration represents a migration of stored data to the latest storage version.
@@ -94,7 +94,7 @@ Type
     `object`
     ```
 
-## VolumeAttachment \[storage.k8s.io/v1\] { #_volumeattachment_storage_k8s_iov1 }
+## VolumeAttachment &#91;storage.k8s.io/v1&#93; { #_volumeattachment_storage_k8s_iov1 }
 
 Description
 :   VolumeAttachment captures the intent to attach or detach the specified volume to/from the specified node.
@@ -106,7 +106,7 @@ Type
     `object`
     ```
 
-## VolumeAttributesClass \[storage.k8s.io/v1\] { #_volumeattributesclass_storage_k8s_iov1 }
+## VolumeAttributesClass &#91;storage.k8s.io/v1&#93; { #_volumeattributesclass_storage_k8s_iov1 }
 
 Description
 :   VolumeAttributesClass represents a specification of mutable volume attributes defined by the CSI driver. The class can be specified during dynamic provisioning of PersistentVolumeClaims, and changed in the PersistentVolumeClaim spec after provisioning.
@@ -116,7 +116,7 @@ Type
     `object`
     ```
 
-## VolumePopulator \[populator.storage.k8s.io/v1beta1\] { #_volumepopulator_populator_storage_k8s_iov1beta1 }
+## VolumePopulator &#91;populator.storage.k8s.io/v1beta1&#93; { #_volumepopulator_populator_storage_k8s_iov1beta1 }
 
 Description
 :   VolumePopulator represents the registration for a volume populator. VolumePopulators are cluster scoped.
@@ -126,7 +126,7 @@ Type
     `object`
     ```
 
-## VolumeSnapshot \[snapshot.storage.k8s.io/v1\] { #_volumesnapshot_snapshot_storage_k8s_iov1 }
+## VolumeSnapshot &#91;snapshot.storage.k8s.io/v1&#93; { #_volumesnapshot_snapshot_storage_k8s_iov1 }
 
 Description
 :   VolumeSnapshot is a user’s request for either creating a point-in-time snapshot of a persistent volume, or binding to a pre-existing snapshot.
@@ -136,7 +136,7 @@ Type
     `object`
     ```
 
-## VolumeSnapshotClass \[snapshot.storage.k8s.io/v1\] { #_volumesnapshotclass_snapshot_storage_k8s_iov1 }
+## VolumeSnapshotClass &#91;snapshot.storage.k8s.io/v1&#93; { #_volumesnapshotclass_snapshot_storage_k8s_iov1 }
 
 Description
 :   VolumeSnapshotClass specifies parameters that a underlying storage system uses when creating a volume snapshot. A specific VolumeSnapshotClass is used by specifying its name in a VolumeSnapshot object. VolumeSnapshotClasses are non-namespaced
@@ -146,7 +146,7 @@ Type
     `object`
     ```
 
-## VolumeSnapshotContent \[snapshot.storage.k8s.io/v1\] { #_volumesnapshotcontent_snapshot_storage_k8s_iov1 }
+## VolumeSnapshotContent &#91;snapshot.storage.k8s.io/v1&#93; { #_volumesnapshotcontent_snapshot_storage_k8s_iov1 }
 
 Description
 :   VolumeSnapshotContent represents the actual "on-disk" snapshot object in the underlying storage system

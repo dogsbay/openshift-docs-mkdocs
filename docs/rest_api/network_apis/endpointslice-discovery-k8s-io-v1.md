@@ -2,7 +2,7 @@
 title: "EndpointSlice [discovery.k8s.io/v1]"
 ---
 
-# EndpointSlice \[discovery.k8s.io/v1\] { #endpointslice-discovery-k8s-io-v1 }
+# EndpointSlice &#91;discovery.k8s.io/v1&#93; { #endpointslice-discovery-k8s-io-v1 }
 
 Description
 :   EndpointSlice represents a set of service endpoints. Most EndpointSlices are created by the EndpointSlice controller to represent the Pods selected by Service objects. For a given service there may be multiple EndpointSlice objects which must be joined to produce the full set of endpoints; you can find all of the slices for a given service by listing EndpointSlices in the service’s namespace whose `kubernetes.io/service-name` label contains the service’s name.
@@ -39,7 +39,7 @@ Type
     `array`
     ```
 
-### .endpoints\[\] { #_endpoints_2 }
+### .endpoints&#91;&#93; { #_endpoints_2 }
 
 Description
 :   Endpoint represents a single logical "backend" implementing a service.
@@ -63,7 +63,7 @@ Required
 | `targetRef`          | [`ObjectReference`](../objects.md#io-k8s-api-core-v1-ObjectReference) | targetRef is a reference to a Kubernetes object that represents this endpoint.                                                                                                                                                                                                                                                                                                                                                                                           |
 | `zone`               | `string`                                                              | zone is the name of the Zone this endpoint exists in.                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-### .endpoints\[\].conditions { #_endpoints_conditions }
+### .endpoints&#91;&#93;.conditions { #_endpoints_conditions }
 
 Description
 :   EndpointConditions represents the current condition of an endpoint.
@@ -79,7 +79,7 @@ Type
 | `serving`     | `boolean` | serving indicates that this endpoint is able to receive traffic, according to whatever system is managing the endpoint. For endpoints backed by pods, the EndpointSlice controller will mark the endpoint as serving if the pod’s Ready condition is True. A nil value should be interpreted as "true".                                                                              |
 | `terminating` | `boolean` | terminating indicates that this endpoint is terminating. A nil value should be interpreted as "false".                                                                                                                                                                                                                                                                               |
 
-### .endpoints\[\].hints { #_endpoints_hints }
+### .endpoints&#91;&#93;.hints { #_endpoints_hints }
 
 Description
 :   EndpointHints provides hints describing how an endpoint should be consumed.
@@ -96,7 +96,7 @@ Type
 | `forZones`   | `array`  | forZones indicates the zone(s) this endpoint should be consumed by when using topology aware routing. May contain a maximum of 8 entries. |
 | `forZones[]` | `object` | ForZone provides information about which zones should consume this endpoint.                                                              |
 
-### .endpoints\[\].hints.forNodes { #_endpoints_hints_fornodes }
+### .endpoints&#91;&#93;.hints.forNodes { #_endpoints_hints_fornodes }
 
 Description
 :   forNodes indicates the node(s) this endpoint should be consumed by when using topology aware routing. May contain a maximum of 8 entries.
@@ -106,7 +106,7 @@ Type
     `array`
     ```
 
-### .endpoints\[\].hints.forNodes\[\] { #_endpoints_hints_fornodes_2 }
+### .endpoints&#91;&#93;.hints.forNodes&#91;&#93; { #_endpoints_hints_fornodes_2 }
 
 Description
 :   ForNode provides information about which nodes should consume this endpoint.
@@ -123,7 +123,7 @@ Required
 | -------- | -------- | ------------------------------------- |
 | `name`   | `string` | name represents the name of the node. |
 
-### .endpoints\[\].hints.forZones { #_endpoints_hints_forzones }
+### .endpoints&#91;&#93;.hints.forZones { #_endpoints_hints_forzones }
 
 Description
 :   forZones indicates the zone(s) this endpoint should be consumed by when using topology aware routing. May contain a maximum of 8 entries.
@@ -133,7 +133,7 @@ Type
     `array`
     ```
 
-### .endpoints\[\].hints.forZones\[\] { #_endpoints_hints_forzones_2 }
+### .endpoints&#91;&#93;.hints.forZones&#91;&#93; { #_endpoints_hints_forzones_2 }
 
 Description
 :   ForZone provides information about which zones should consume this endpoint.
@@ -160,7 +160,7 @@ Type
     `array`
     ```
 
-### .ports\[\] { #_ports_2 }
+### .ports&#91;&#93; { #_ports_2 }
 
 Description
 :   EndpointPort represents a Port used by an EndpointSlice
@@ -173,7 +173,7 @@ Type
 | Property      | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | ------------- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `appProtocol` | `string`  | The application protocol for this port. This is used as a hint for implementations to offer richer behavior for protocols that they understand. This field follows standard Kubernetes label syntax. Valid values are either:<br>\* Un-prefixed protocol names - reserved for IANA standard service names (as per RFC-6335 and https://www.iana.org/assignments/service-names).<br>\* Kubernetes-defined prefixed names:   \* 'kubernetes.io/h2c' - HTTP/2 prior knowledge over cleartext as described in https://www.rfc-editor.org/rfc/rfc9113.html#name-starting-http-2-with-prior-   \* 'kubernetes.io/ws'  - WebSocket over cleartext as described in https://www.rfc-editor.org/rfc/rfc6455   \* 'kubernetes.io/wss' - WebSocket over TLS as described in https://www.rfc-editor.org/rfc/rfc6455<br>\* Other protocols should use implementation-defined prefixed names such as mycompany.com/my-custom-protocol. |
-| `name`        | `string`  | name represents the name of this port. All ports in an EndpointSlice must have a unique name. If the EndpointSlice is derived from a Kubernetes service, this corresponds to the Service.ports\[\].name. Name must either be an empty string or pass DNS_LABEL validation: \* must be no more than 63 characters long. \* must consist of lower case alphanumeric characters or '-'. \* must start and end with an alphanumeric character. Default is empty string.                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| `name`        | `string`  | name represents the name of this port. All ports in an EndpointSlice must have a unique name. If the EndpointSlice is derived from a Kubernetes service, this corresponds to the Service.ports&#91;&#93;.name. Name must either be an empty string or pass DNS_LABEL validation: \* must be no more than 63 characters long. \* must consist of lower case alphanumeric characters or '-'. \* must start and end with an alphanumeric character. Default is empty string.                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | `port`        | `integer` | port represents the port number of the endpoint. If the EndpointSlice is derived from a Kubernetes service, this must be set to the service’s target port. EndpointSlices used for other purposes may have a nil port.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | `protocol`    | `string`  | protocol represents the IP protocol for this port. Must be UDP, TCP, or SCTP. Default is TCP.<br>Possible enum values:  - `"SCTP"` is the SCTP protocol.  - `"TCP"` is the TCP protocol.  - `"UDP"` is the UDP protocol.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 

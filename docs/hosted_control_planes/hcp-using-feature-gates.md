@@ -58,4 +58,4 @@ You can enable the `TechPreviewNoUpgrade` feature set in a hosted cluster by edi
 
 **Additional resources**
 
-- \[FeatureGate [config.openshift.io/v1](../rest_api/config_apis/featuregate-config-openshift-io-v1.md#featuregate-config-openshift-io-v1)\]
+- &#91;FeatureGate [config.openshift.io/v1](../rest_api/config_apis/featuregate-config-openshift-io-v1.md#featuregate-config-openshift-io-v1)&#93;

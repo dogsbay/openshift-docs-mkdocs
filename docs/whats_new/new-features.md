@@ -40,17 +40,17 @@ The software catalog is available to administrators and helps with easy discover
 
 **Features provided with base installation and the software catalog**
 
-| Feature                                          | New installer | Software catalog |
-| ------------------------------------------------ | ------------- | ---------------- |
-| Console and authentication                       | \* \[x\]      | -                |
-| Prometheus cluster monitoring                    | \* \[x\]      | -                |
-| Over-the-air updates                             | \* \[x\]      | -                |
-| Machine management                               | \* \[x\]      | -                |
-| Optional service brokers                         | -             | \* \[x\]         |
-| Optional OpenShift Container Platform components | -             | \* \[x\]         |
-| Red Hat product Operators                        | -             | \* \[x\]         |
-| Red Hat partner Operators                        | -             | \* \[x\]         |
-| Community Operators                              | -             | \* \[x\]         |
+| Feature                                          | New installer  | Software catalog |
+| ------------------------------------------------ | -------------- | ---------------- |
+| Console and authentication                       | \* &#91;x&#93; | -                |
+| Prometheus cluster monitoring                    | \* &#91;x&#93; | -                |
+| Over-the-air updates                             | \* &#91;x&#93; | -                |
+| Machine management                               | \* &#91;x&#93; | -                |
+| Optional service brokers                         | -              | \* &#91;x&#93;   |
+| Optional OpenShift Container Platform components | -              | \* &#91;x&#93;   |
+| Red Hat product Operators                        | -              | \* &#91;x&#93;   |
+| Red Hat partner Operators                        | -              | \* &#91;x&#93;   |
+| Community Operators                              | -              | \* &#91;x&#93;   |
 
 See [Understanding the software catalog](../operators/understanding/olm-understanding-software-catalog.md#olm-understanding-software-catalog) for more information.
 

@@ -2,7 +2,7 @@
 title: "TestExtensionAdmission [testextension.redhat.io/v1]"
 ---
 
-# TestExtensionAdmission \[testextension.redhat.io/v1\] { #testextensionadmission-testextension-redhat-io-v1 }
+# TestExtensionAdmission &#91;testextension.redhat.io/v1&#93; { #testextensionadmission-testextension-redhat-io-v1 }
 
 Description
 :   TestExtensionAdmission controls which ImageStreams are permitted to provide extension test binaries

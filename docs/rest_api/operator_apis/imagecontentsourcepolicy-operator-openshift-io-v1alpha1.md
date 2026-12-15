@@ -2,7 +2,7 @@
 title: "ImageContentSourcePolicy [operator.openshift.io/v1alpha1]"
 ---
 
-# ImageContentSourcePolicy \[operator.openshift.io/v1alpha1\] { #imagecontentsourcepolicy-operator-openshift-io-v1alpha1 }
+# ImageContentSourcePolicy &#91;operator.openshift.io/v1alpha1&#93; { #imagecontentsourcepolicy-operator-openshift-io-v1alpha1 }
 
 Description
 :   ImageContentSourcePolicy holds cluster-wide information about how to handle registry mirror rules. When multiple policies are defined, the outcome of the behavior is defined on each field.
@@ -55,7 +55,7 @@ Type
     `array`
     ```
 
-### .spec.repositoryDigestMirrors\[\] { #_spec_repositorydigestmirrors_2 }
+### .spec.repositoryDigestMirrors&#91;&#93; { #_spec_repositorydigestmirrors_2 }
 
 Description
 :   RepositoryDigestMirrors holds cluster-wide information about how to handle mirros in the registries config. Note: the mirrors only work when pulling the images that are referenced by their digests.

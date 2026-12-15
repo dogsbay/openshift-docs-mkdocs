@@ -2,7 +2,7 @@
 title: "FeatureGate [config.openshift.io/v1]"
 ---
 
-# FeatureGate \[config.openshift.io/v1\] { #featuregate-config-openshift-io-v1 }
+# FeatureGate &#91;config.openshift.io/v1&#93; { #featuregate-config-openshift-io-v1 }
 
 Description
 :   Feature holds cluster-wide information about feature gates.  The canonical name is `cluster`
@@ -69,7 +69,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -90,7 +90,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
@@ -105,7 +105,7 @@ Type
     `array`
     ```
 
-### .status.featureGates\[\] { #_status_featuregates_2 }
+### .status.featureGates&#91;&#93; { #_status_featuregates_2 }
 
 Description
 
@@ -125,7 +125,7 @@ Required
 | `enabled[]`  | `object` |                                                                                                              |
 | `version`    | `string` | version matches the version provided by the ClusterVersion and in the ClusterOperator.Status.Versions field. |
 
-### .status.featureGates\[\].disabled { #_status_featuregates_disabled }
+### .status.featureGates&#91;&#93;.disabled { #_status_featuregates_disabled }
 
 Description
 :   disabled is a list of all feature gates that are disabled in the cluster for the named version.
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.featureGates\[\].disabled\[\] { #_status_featuregates_disabled_2 }
+### .status.featureGates&#91;&#93;.disabled&#91;&#93; { #_status_featuregates_disabled_2 }
 
 Description
 
@@ -151,7 +151,7 @@ Required
 | -------- | -------- | ------------------------------------ |
 | `name`   | `string` | name is the name of the FeatureGate. |
 
-### .status.featureGates\[\].enabled { #_status_featuregates_enabled }
+### .status.featureGates&#91;&#93;.enabled { #_status_featuregates_enabled }
 
 Description
 :   enabled is a list of all feature gates that are enabled in the cluster for the named version.
@@ -161,7 +161,7 @@ Type
     `array`
     ```
 
-### .status.featureGates\[\].enabled\[\] { #_status_featuregates_enabled_2 }
+### .status.featureGates&#91;&#93;.enabled&#91;&#93; { #_status_featuregates_enabled_2 }
 
 Description
 

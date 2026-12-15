@@ -2,7 +2,7 @@
 title: "ComponentStatus [v1]"
 ---
 
-# ComponentStatus \[v1\] { #componentstatus-v1 }
+# ComponentStatus &#91;v1&#93; { #componentstatus-v1 }
 
 Description
 :   ComponentStatus (and ComponentStatusList) holds the cluster validation info. Deprecated: This API is deprecated in v1.19+
@@ -32,7 +32,7 @@ Type
     `array`
     ```
 
-### .conditions\[\] { #_conditions_2 }
+### .conditions&#91;&#93; { #_conditions_2 }
 
 Description
 :   Information about the condition of a component.

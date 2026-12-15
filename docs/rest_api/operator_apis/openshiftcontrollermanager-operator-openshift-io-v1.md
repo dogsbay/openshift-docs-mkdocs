@@ -2,7 +2,7 @@
 title: "OpenShiftControllerManager [operator.openshift.io/v1]"
 ---
 
-# OpenShiftControllerManager \[operator.openshift.io/v1\] { #openshiftcontrollermanager-operator-openshift-io-v1 }
+# OpenShiftControllerManager &#91;operator.openshift.io/v1&#93; { #openshiftcontrollermanager-operator-openshift-io-v1 }
 
 Description
 :   OpenShiftControllerManager provides information to configure an operator to manage openshift-controller-manager.
@@ -74,7 +74,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -107,7 +107,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

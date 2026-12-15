@@ -2,7 +2,7 @@
 title: "PodSecurityPolicySelfSubjectReview [security.openshift.io/v1]"
 ---
 
-# PodSecurityPolicySelfSubjectReview \[security.openshift.io/v1\] { #podsecuritypolicyselfsubjectreview-security-openshift-io-v1 }
+# PodSecurityPolicySelfSubjectReview &#91;security.openshift.io/v1&#93; { #podsecuritypolicyselfsubjectreview-security-openshift-io-v1 }
 
 Description
 :   PodSecurityPolicySelfSubjectReview checks whether this user/SA tuple can create the PodTemplateSpec

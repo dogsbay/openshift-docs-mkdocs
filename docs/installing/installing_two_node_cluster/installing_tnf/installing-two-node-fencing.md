@@ -37,10 +37,10 @@ Each cluster machine must meet the following minimum requirements:
 
 **Minimum resource requirements**
 
-| Machine       | Operating System | CPU <sup>\[1\]</sup> | RAM   | Storage | Input/Output Per Second (IOPS) <sup>\[1\]</sup> |
-| ------------- | ---------------- | -------------------- | ----- | ------- | ----------------------------------------------- |
-| Bootstrap     | RHCOS            | 4                    | 16 GB | 120 GB  | 300                                             |
-| Control plane | RHCOS            | 4                    | 16 GB | 120 GB  | 300                                             |
+| Machine       | Operating System | CPU <sup>&#91;1&#93;</sup> | RAM   | Storage | Input/Output Per Second (IOPS) <sup>&#91;1&#93;</sup> |
+| ------------- | ---------------- | -------------------------- | ----- | ------- | ----------------------------------------------------- |
+| Bootstrap     | RHCOS            | 4                          | 16 GB | 120 GB  | 300                                                   |
+| Control plane | RHCOS            | 4                          | 16 GB | 120 GB  | 300                                                   |
 
 1. One CPU is equivalent to one physical core when simultaneous multithreading (SMT), or Hyper-Threading, is not enabled. When enabled, use the following formula to calculate the corresponding ratio: (threads per core × cores) × sockets = CPUs.
 2. OpenShift Container Platform and Kubernetes are sensitive to disk performance, and faster storage is recommended, particularly for etcd on the control plane nodes. Note that on many cloud platforms, storage size and IOPS scale together, so you might need to over-allocate storage volume to obtain sufficient performance.

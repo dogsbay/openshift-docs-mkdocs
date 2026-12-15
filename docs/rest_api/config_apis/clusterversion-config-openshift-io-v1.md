@@ -2,7 +2,7 @@
 title: "ClusterVersion [config.openshift.io/v1]"
 ---
 
-# ClusterVersion \[config.openshift.io/v1\] { #clusterversion-config-openshift-io-v1 }
+# ClusterVersion &#91;config.openshift.io/v1&#93; { #clusterversion-config-openshift-io-v1 }
 
 Description
 :   ClusterVersion is the configuration for the ClusterVersionOperator. This is where parameters related to automatic updates can be set.
@@ -105,7 +105,7 @@ Type
     `array`
     ```
 
-### .spec.overrides\[\] { #_spec_overrides_2 }
+### .spec.overrides&#91;&#93; { #_spec_overrides_2 }
 
 Description
 :   ComponentOverride allows overriding cluster version operator’s behavior for a component.
@@ -184,7 +184,7 @@ Type
     `array`
     ```
 
-### .status.conditionalUpdates\[\] { #_status_conditionalupdates_2 }
+### .status.conditionalUpdates&#91;&#93; { #_status_conditionalupdates_2 }
 
 Description
 :   ConditionalUpdate represents an update which is recommended to some clusters on the version the current cluster is reconciling, but which may not be recommended for the current cluster.
@@ -206,7 +206,7 @@ Required
 | `risks`        | `array`  | risks represents the range of issues associated with updating to the target release. The cluster-version operator will evaluate all entries, and only recommend the update if there is at least one entry and all entries recommend the update. |
 | `risks[]`      | `object` | ConditionalUpdateRisk represents a reason and cluster-state for not recommending a conditional update.                                                                                                                                          |
 
-### .status.conditionalUpdates\[\].conditions { #_status_conditionalupdates_conditions }
+### .status.conditionalUpdates&#91;&#93;.conditions { #_status_conditionalupdates_conditions }
 
 Description
 :   conditions represents the observations of the conditional update’s current status. Known types are:
@@ -218,7 +218,7 @@ Type
     `array`
     ```
 
-### .status.conditionalUpdates\[\].conditions\[\] { #_status_conditionalupdates_conditions_2 }
+### .status.conditionalUpdates&#91;&#93;.conditions&#91;&#93; { #_status_conditionalupdates_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -239,12 +239,12 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.conditionalUpdates\[\].release { #_status_conditionalupdates_release }
+### .status.conditionalUpdates&#91;&#93;.release { #_status_conditionalupdates_release }
 
 Description
 :   release is the target of the update.
@@ -266,7 +266,7 @@ Required
 | `url`          | `string`         | url contains information about this release. This URL is set by the 'url' metadata property on a release or the metadata returned by the update API and should be displayed as a link in user interfaces. The URL field may not be set for test or nightly releases. |
 | `version`      | `string`         | version is a semantic version identifying the update version. When this field is part of spec, version is optional if image is specified.                                                                                                                            |
 
-### .status.conditionalUpdates\[\].risks { #_status_conditionalupdates_risks }
+### .status.conditionalUpdates&#91;&#93;.risks { #_status_conditionalupdates_risks }
 
 Description
 :   risks represents the range of issues associated with updating to the target release. The cluster-version operator will evaluate all entries, and only recommend the update if there is at least one entry and all entries recommend the update.
@@ -276,7 +276,7 @@ Type
     `array`
     ```
 
-### .status.conditionalUpdates\[\].risks\[\] { #_status_conditionalupdates_risks_2 }
+### .status.conditionalUpdates&#91;&#93;.risks&#91;&#93; { #_status_conditionalupdates_risks_2 }
 
 Description
 :   ConditionalUpdateRisk represents a reason and cluster-state for not recommending a conditional update.
@@ -300,7 +300,7 @@ Required
 | `name`            | `string` | name is the CamelCase reason for not recommending a conditional update, in the event that matchingRules match the cluster state.                                                                                                                                                                                                                        |
 | `url`             | `string` | url contains information about this risk.                                                                                                                                                                                                                                                                                                               |
 
-### .status.conditionalUpdates\[\].risks\[\].matchingRules { #_status_conditionalupdates_risks_matchingrules }
+### .status.conditionalUpdates&#91;&#93;.risks&#91;&#93;.matchingRules { #_status_conditionalupdates_risks_matchingrules }
 
 Description
 :   matchingRules is a slice of conditions for deciding which clusters match the risk and which do not. The slice is ordered by decreasing precedence. The cluster-version operator will walk the slice in order, and stop after the first it can successfully evaluate. If no condition can be successfully evaluated, the update will not be recommended.
@@ -310,7 +310,7 @@ Type
     `array`
     ```
 
-### .status.conditionalUpdates\[\].risks\[\].matchingRules\[\] { #_status_conditionalupdates_risks_matchingrules_2 }
+### .status.conditionalUpdates&#91;&#93;.risks&#91;&#93;.matchingRules&#91;&#93; { #_status_conditionalupdates_risks_matchingrules_2 }
 
 Description
 :   ClusterCondition is a union of typed cluster conditions.  The 'type' property determines which of the type-specific properties are relevant. When evaluated on a cluster, the condition may match, not match, or fail to evaluate.
@@ -328,7 +328,7 @@ Required
 | `promql` | `object` | promql represents a cluster condition based on PromQL.                                                           |
 | `type`   | `string` | type represents the cluster-condition type. This defines the members and semantics of any additional properties. |
 
-### .status.conditionalUpdates\[\].risks\[\].matchingRules\[\].promql { #_status_conditionalupdates_risks_matchingrules_promql }
+### .status.conditionalUpdates&#91;&#93;.risks&#91;&#93;.matchingRules&#91;&#93;.promql { #_status_conditionalupdates_risks_matchingrules_promql }
 
 Description
 :   promql represents a cluster condition based on PromQL.
@@ -355,7 +355,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ClusterOperatorStatusCondition represents the state of the operator’s managed and monitored components.
@@ -410,7 +410,7 @@ Type
     `array`
     ```
 
-### .status.history\[\] { #_status_history_2 }
+### .status.history&#91;&#93; { #_status_history_2 }
 
 Description
 :   UpdateHistory is a single attempted update to the cluster.

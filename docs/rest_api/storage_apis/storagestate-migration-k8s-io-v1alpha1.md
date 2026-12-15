@@ -2,7 +2,7 @@
 title: "StorageState [migration.k8s.io/v1alpha1]"
 ---
 
-# StorageState \[migration.k8s.io/v1alpha1\] { #storagestate-migration-k8s-io-v1alpha1 }
+# StorageState &#91;migration.k8s.io/v1alpha1&#93; { #storagestate-migration-k8s-io-v1alpha1 }
 
 Description
 :   The state of the storage of a specific resource.

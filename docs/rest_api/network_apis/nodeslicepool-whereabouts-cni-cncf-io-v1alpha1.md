@@ -2,7 +2,7 @@
 title: "NodeSlicePool [whereabouts.cni.cncf.io/v1alpha1]"
 ---
 
-# NodeSlicePool \[whereabouts.cni.cncf.io/v1alpha1\] { #nodeslicepool-whereabouts-cni-cncf-io-v1alpha1 }
+# NodeSlicePool &#91;whereabouts.cni.cncf.io/v1alpha1&#93; { #nodeslicepool-whereabouts-cni-cncf-io-v1alpha1 }
 
 Description
 :   NodeSlicePool is the Schema for the nodesliceippools API
@@ -69,7 +69,7 @@ Type
     `array`
     ```
 
-### .status.allocations\[\] { #_status_allocations_2 }
+### .status.allocations&#91;&#93; { #_status_allocations_2 }
 
 Description
 

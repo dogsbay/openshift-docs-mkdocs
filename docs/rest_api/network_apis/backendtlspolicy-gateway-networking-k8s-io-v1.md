@@ -2,7 +2,7 @@
 title: "BackendTLSPolicy [gateway.networking.k8s.io/v1]"
 ---
 
-# BackendTLSPolicy \[gateway.networking.k8s.io/v1\] { #backendtlspolicy-gateway-networking-k8s-io-v1 }
+# BackendTLSPolicy &#91;gateway.networking.k8s.io/v1&#93; { #backendtlspolicy-gateway-networking-k8s-io-v1 }
 
 Description
 :   BackendTLSPolicy provides a way to configure how a Gateway connects to a Backend via TLS.
@@ -74,7 +74,7 @@ Type
     `array`
     ```
 
-### .spec.targetRefs\[\] { #_spec_targetrefs_2 }
+### .spec.targetRefs&#91;&#93; { #_spec_targetrefs_2 }
 
 Description
 :   LocalPolicyTargetReferenceWithSectionName identifies an API object to apply a direct policy to. This should be used as part of Policy resources that can target single resources. For more information on how this policy attachment mode works, and a sample Policy resource, refer to the policy attachment documentation for Gateway API.
@@ -148,7 +148,7 @@ Type
     `array`
     ```
 
-### .spec.validation.caCertificateRefs\[\] { #_spec_validation_cacertificaterefs_2 }
+### .spec.validation.caCertificateRefs&#91;&#93; { #_spec_validation_cacertificaterefs_2 }
 
 Description
 :   LocalObjectReference identifies an API object within the namespace of the referrer. The API object must be valid in the cluster; the Group and Kind must be registered in the cluster for this reference to be valid.
@@ -183,7 +183,7 @@ Type
     `array`
     ```
 
-### .spec.validation.subjectAltNames\[\] { #_spec_validation_subjectaltnames_2 }
+### .spec.validation.subjectAltNames&#91;&#93; { #_spec_validation_subjectaltnames_2 }
 
 Description
 :   SubjectAltName represents Subject Alternative Name.
@@ -240,7 +240,7 @@ Type
     `array`
     ```
 
-### .status.ancestors\[\] { #_status_ancestors_2 }
+### .status.ancestors&#91;&#93; { #_status_ancestors_2 }
 
 Description
 :   PolicyAncestorStatus describes the status of a route with respect to an associated Ancestor.
@@ -274,7 +274,7 @@ Required
 | `conditions[]`   | `object` | Condition contains details for one aspect of the current state of this API Resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | `controllerName` | `string` | ControllerName is a domain/path string that indicates the name of the controller that wrote this status. This corresponds with the controllerName field on GatewayClass.<br>Example: "example.net/gateway-controller".<br>The format of this field is DOMAIN "/" PATH, where DOMAIN and PATH are valid Kubernetes names (https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names).<br>Controllers MUST populate this field when writing status. Controllers should ensure that entries to status populated with their ControllerName are cleaned up when they are no longer necessary. |
 
-### .status.ancestors\[\].ancestorRef { #_status_ancestors_ancestorref }
+### .status.ancestors&#91;&#93;.ancestorRef { #_status_ancestors_ancestorref }
 
 Description
 :   AncestorRef corresponds with a ParentRef in the spec that this PolicyAncestorStatus struct describes the status of.
@@ -296,7 +296,7 @@ Required
 | `port`        | `integer` | Port is the network port this Route targets. It can be interpreted differently based on the type of parent resource.<br>When the parent resource is a Gateway, this targets all listeners listening on the specified port that also support this kind of Route(and select this Route). It’s not recommended to set `Port` unless the networking behaviors specified in a Route must apply to a specific port as opposed to a listener(s) whose port(s) may be changed. When both Port and SectionName are specified, the name and port of the selected listener must match both specified values.<br>Implementations MAY choose to support other parent resources. Implementations supporting other types of parent resources MUST clearly document how/if Port is interpreted.<br>For the purpose of status, an attachment is considered successful as long as the parent resource accepts it partially. For example, Gateway listeners can restrict which Routes can attach to them by Route kind, namespace, or hostname. If 1 of 2 Gateway listeners accept attachment from the referencing Route, the Route MUST be considered successfully attached. If no Gateway listeners accept attachment from this Route, the Route MUST be considered detached from the Gateway.<br>Support: Extended |
 | `sectionName` | `string`  | SectionName is the name of a section within the target resource. In the following resources, SectionName is interpreted as the following:<br>\* Gateway: Listener name. When both Port (experimental) and SectionName are specified, the name and port of the selected listener must match both specified values. \* Service: Port name. When both Port (experimental) and SectionName are specified, the name and port of the selected listener must match both specified values.<br>Implementations MAY choose to support attaching Routes to other resources. If that is the case, they MUST clearly document how SectionName is interpreted.<br>When unspecified (empty string), this will reference the entire resource. For the purpose of status, an attachment is considered successful if at least one section in the parent resource accepts it. For example, Gateway listeners can restrict which Routes can attach to them by Route kind, namespace, or hostname. If 1 of 2 Gateway listeners accept attachment from the referencing Route, the Route MUST be considered successfully attached. If no Gateway listeners accept attachment from this Route, the Route MUST be considered detached from the Gateway.<br>Support: Core                                                    |
 
-### .status.ancestors\[\].conditions { #_status_ancestors_conditions }
+### .status.ancestors&#91;&#93;.conditions { #_status_ancestors_conditions }
 
 Description
 :   Conditions describes the status of the Policy with respect to the given Ancestor.
@@ -306,7 +306,7 @@ Type
     `array`
     ```
 
-### .status.ancestors\[\].conditions\[\] { #_status_ancestors_conditions_2 }
+### .status.ancestors&#91;&#93;.conditions&#91;&#93; { #_status_ancestors_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -327,7 +327,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |

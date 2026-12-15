@@ -2471,7 +2471,7 @@ The following issues have been resolved in previous releases:
 
     Workaround: Remove and recreate the `ServiceMeshExtensions`.
 
-- [MAISTRA-1983](https://issues.redhat.com/browse/MAISTRA-1983) *Migration to 2.0* Upgrading to 2.0.0 with an existing invalid `ServiceMeshControlPlane` cannot easily be repaired. The invalid items in the `ServiceMeshControlPlane` resource caused an unrecoverable error. The fix makes the errors recoverable. You can delete the invalid resource and replace it with a new one or edit the resource to fix the errors. For more information about editing your resource, see \[Configuring the Red Hat OpenShift Service Mesh installation\].
+- [MAISTRA-1983](https://issues.redhat.com/browse/MAISTRA-1983) *Migration to 2.0* Upgrading to 2.0.0 with an existing invalid `ServiceMeshControlPlane` cannot easily be repaired. The invalid items in the `ServiceMeshControlPlane` resource caused an unrecoverable error. The fix makes the errors recoverable. You can delete the invalid resource and replace it with a new one or edit the resource to fix the errors. For more information about editing your resource, see &#91;Configuring the Red Hat OpenShift Service Mesh installation&#93;.
 
 - [MAISTRA-1502](https://issues.redhat.com/browse/MAISTRA-1502) As a result of CVEs fixes in version 1.0.10, the Istio dashboards are not available from the **Home Dashboard** menu in Grafana. To access the Istio dashboards, click the **Dashboard** menu in the navigation panel and select the **Manage** tab.
 
@@ -2481,8 +2481,8 @@ The following issues have been resolved in previous releases:
 
 - [MAISTRA-858](https://issues.jboss.org/browse/MAISTRA-858) The following Envoy log messages describing [deprecated options and configurations associated with Istio 1.1.x](https://www.envoyproxy.io/docs/envoy/latest/intro/deprecated) are expected:
 
-    - \[2019-06-03 07:03:28.943\]\[19\]\[warning\]\[misc\] \[external/envoy/source/common/protobuf/utility.cc:129\] Using deprecated option 'envoy.api.v2.listener.Filter.config'. This configuration will be removed from Envoy soon.
-    - \[2019-08-12 22:12:59.001\]\[13\]\[warning\]\[misc\] \[external/envoy/source/common/protobuf/utility.cc:174\] Using deprecated option 'envoy.api.v2.Listener.use_original_dst' from file lds.proto. This configuration will be removed from Envoy soon.
+    - &#91;2019-06-03 07:03:28.943&#93;&#91;19&#93;&#91;warning&#93;&#91;misc&#93; &#91;external/envoy/source/common/protobuf/utility.cc:129&#93; Using deprecated option 'envoy.api.v2.listener.Filter.config'. This configuration will be removed from Envoy soon.
+    - &#91;2019-08-12 22:12:59.001&#93;&#91;13&#93;&#91;warning&#93;&#91;misc&#93; &#91;external/envoy/source/common/protobuf/utility.cc:174&#93; Using deprecated option 'envoy.api.v2.Listener.use_original_dst' from file lds.proto. This configuration will be removed from Envoy soon.
 
 - [MAISTRA-806](https://issues.jboss.org/browse/MAISTRA-806) Evicted Istio Operator Pod causes mesh and CNI not to deploy.
 

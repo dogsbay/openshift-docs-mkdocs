@@ -2,7 +2,7 @@
 title: "ClusterResourceQuota [quota.openshift.io/v1]"
 ---
 
-# ClusterResourceQuota \[quota.openshift.io/v1\] { #clusterresourcequota-quota-openshift-io-v1 }
+# ClusterResourceQuota &#91;quota.openshift.io/v1&#93; { #clusterresourcequota-quota-openshift-io-v1 }
 
 Description
 :   ClusterResourceQuota mirrors ResourceQuota at a cluster scope.  This object is easily convertible to synthetic ResourceQuota object to allow quota evaluation re-use.
@@ -88,7 +88,7 @@ Type
     `array`
     ```
 
-### .spec.quota.scopeSelector.matchExpressions\[\] { #_spec_quota_scopeselector_matchexpressions_2 }
+### .spec.quota.scopeSelector.matchExpressions&#91;&#93; { #_spec_quota_scopeselector_matchexpressions_2 }
 
 Description
 :   A scoped-resource selector requirement is a selector that contains values, a scope name, and an operator that relates the scope name and values.

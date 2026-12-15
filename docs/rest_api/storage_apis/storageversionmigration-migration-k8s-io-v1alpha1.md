@@ -2,7 +2,7 @@
 title: "StorageVersionMigration [migration.k8s.io/v1alpha1]"
 ---
 
-# StorageVersionMigration \[migration.k8s.io/v1alpha1\] { #storageversionmigration-migration-k8s-io-v1alpha1 }
+# StorageVersionMigration &#91;migration.k8s.io/v1alpha1&#93; { #storageversionmigration-migration-k8s-io-v1alpha1 }
 
 Description
 :   StorageVersionMigration represents a migration of stored data to the latest storage version.
@@ -81,7 +81,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Describes the state of a migration at a certain point.

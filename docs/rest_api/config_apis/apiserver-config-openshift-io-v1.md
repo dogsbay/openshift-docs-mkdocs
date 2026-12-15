@@ -2,7 +2,7 @@
 title: "APIServer [config.openshift.io/v1]"
 ---
 
-# APIServer \[config.openshift.io/v1\] { #apiserver-config-openshift-io-v1 }
+# APIServer &#91;config.openshift.io/v1&#93; { #apiserver-config-openshift-io-v1 }
 
 Description
 :   APIServer holds configuration (like serving certificates, client CA and CORS domains) shared by all API servers in the system, among them especially kube-apiserver and openshift-apiserver. The canonical name of an instance is 'cluster'.
@@ -37,14 +37,14 @@ Type
     `object`
     ```
 
-| Property                       | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| ------------------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `additionalCORSAllowedOrigins` | `array (string)` | additionalCORSAllowedOrigins lists additional, user-defined regular expressions describing hosts for which the API server allows access using the CORS headers. This may be needed to access the API and the integrated OAuth server from JavaScript applications. The values are regular expressions that correspond to the Golang regular expression language.                                                                                                                                                    |
-| `audit`                        | `object`         | audit specifies the settings for audit configuration to be applied to all OpenShift-provided API servers in the cluster.                                                                                                                                                                                                                                                                                                                                                                                            |
-| `clientCA`                     | `object`         | clientCA references a ConfigMap containing a certificate bundle for the signers that will be recognized for incoming client certificates in addition to the operator managed signers. If this is empty, then only operator managed signers are valid. You usually only have to set this if you have your own PKI you wish to honor client certificates from. The ConfigMap must exist in the openshift-config namespace and contain the following required fields: - ConfigMap.Data\["ca-bundle.crt"\] - CA bundle. |
-| `encryption`                   | `object`         | encryption allows the configuration of encryption of resources at the datastore layer.                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| `servingCerts`                 | `object`         | servingCert is the TLS cert info for serving secure traffic. If not specified, operator managed certificates will be used for serving secure traffic.                                                                                                                                                                                                                                                                                                                                                               |
-| `tlsSecurityProfile`           | `object`         | tlsSecurityProfile specifies settings for TLS connections for externally exposed servers.<br>When omitted, this means no opinion and the platform is left to choose a reasonable default, which is subject to change over time. The current default is the Intermediate profile.                                                                                                                                                                                                                                    |
+| Property                       | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `additionalCORSAllowedOrigins` | `array (string)` | additionalCORSAllowedOrigins lists additional, user-defined regular expressions describing hosts for which the API server allows access using the CORS headers. This may be needed to access the API and the integrated OAuth server from JavaScript applications. The values are regular expressions that correspond to the Golang regular expression language.                                                                                                                                                          |
+| `audit`                        | `object`         | audit specifies the settings for audit configuration to be applied to all OpenShift-provided API servers in the cluster.                                                                                                                                                                                                                                                                                                                                                                                                  |
+| `clientCA`                     | `object`         | clientCA references a ConfigMap containing a certificate bundle for the signers that will be recognized for incoming client certificates in addition to the operator managed signers. If this is empty, then only operator managed signers are valid. You usually only have to set this if you have your own PKI you wish to honor client certificates from. The ConfigMap must exist in the openshift-config namespace and contain the following required fields: - ConfigMap.Data&#91;"ca-bundle.crt"&#93; - CA bundle. |
+| `encryption`                   | `object`         | encryption allows the configuration of encryption of resources at the datastore layer.                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `servingCerts`                 | `object`         | servingCert is the TLS cert info for serving secure traffic. If not specified, operator managed certificates will be used for serving secure traffic.                                                                                                                                                                                                                                                                                                                                                                     |
+| `tlsSecurityProfile`           | `object`         | tlsSecurityProfile specifies settings for TLS connections for externally exposed servers.<br>When omitted, this means no opinion and the platform is left to choose a reasonable default, which is subject to change over time. The current default is the Intermediate profile.                                                                                                                                                                                                                                          |
 
 ### .spec.audit { #_spec_audit }
 
@@ -72,7 +72,7 @@ Type
     `array`
     ```
 
-### .spec.audit.customRules\[\] { #_spec_audit_customrules_2 }
+### .spec.audit.customRules&#91;&#93; { #_spec_audit_customrules_2 }
 
 Description
 :   AuditCustomRule describes a custom rule for an audit profile that takes precedence over the top-level profile.
@@ -96,7 +96,7 @@ Required
 Description
 :   clientCA references a ConfigMap containing a certificate bundle for the signers that will be recognized for incoming client certificates in addition to the operator managed signers. If this is empty, then only operator managed signers are valid. You usually only have to set this if you have your own PKI you wish to honor client certificates from. The ConfigMap must exist in the openshift-config namespace and contain the following required fields:
 
-    - ConfigMap.Data\["ca-bundle.crt"\] - CA bundle.
+    - ConfigMap.Data&#91;"ca-bundle.crt"&#93; - CA bundle.
 
 Type
 :   ```
@@ -149,7 +149,7 @@ Type
     `array`
     ```
 
-### .spec.servingCerts.namedCertificates\[\] { #_spec_servingcerts_namedcertificates_2 }
+### .spec.servingCerts.namedCertificates&#91;&#93; { #_spec_servingcerts_namedcertificates_2 }
 
 Description
 :   APIServerNamedServingCert maps a server DNS name, as understood by a client, to a certificate.
@@ -162,15 +162,15 @@ Type
 | Property             | Type             | Description                                                                                                                                                                                                                                                                                                                        |
 | -------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `names`              | `array (string)` | names is a optional list of explicit DNS names (leading wildcards allowed) that should use this certificate to serve secure traffic. If no names are provided, the implicit names will be extracted from the certificates. Exact names trump over wildcard names. Explicit names defined here trump over extracted implicit names. |
-| `servingCertificate` | `object`         | servingCertificate references a kubernetes.io/tls type secret containing the TLS cert info for serving secure traffic. The secret must exist in the openshift-config namespace and contain the following required fields: - Secret.Data\["tls.key"\] - TLS private key. - Secret.Data\["tls.crt"\] - TLS certificate.              |
+| `servingCertificate` | `object`         | servingCertificate references a kubernetes.io/tls type secret containing the TLS cert info for serving secure traffic. The secret must exist in the openshift-config namespace and contain the following required fields: - Secret.Data&#91;"tls.key"&#93; - TLS private key. - Secret.Data&#91;"tls.crt"&#93; - TLS certificate.  |
 
-### .spec.servingCerts.namedCertificates\[\].servingCertificate { #_spec_servingcerts_namedcertificates_servingcertificate }
+### .spec.servingCerts.namedCertificates&#91;&#93;.servingCertificate { #_spec_servingcerts_namedcertificates_servingcertificate }
 
 Description
 :   servingCertificate references a kubernetes.io/tls type secret containing the TLS cert info for serving secure traffic. The secret must exist in the openshift-config namespace and contain the following required fields:
 
-    - Secret.Data\["tls.key"\] - TLS private key.
-    - Secret.Data\["tls.crt"\] - TLS certificate.
+    - Secret.Data&#91;"tls.key"&#93; - TLS private key.
+    - Secret.Data&#91;"tls.crt"&#93; - TLS certificate.
 
 Type
 :   ```

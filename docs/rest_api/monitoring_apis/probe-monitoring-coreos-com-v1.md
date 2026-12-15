@@ -2,7 +2,7 @@
 title: "Probe [monitoring.coreos.com/v1]"
 ---
 
-# Probe \[monitoring.coreos.com/v1\] { #probe-monitoring-coreos-com-v1 }
+# Probe &#91;monitoring.coreos.com/v1&#93; { #probe-monitoring-coreos-com-v1 }
 
 Description
 :   The `Probe` custom resource definition (CRD) defines how to scrape metrics from prober exporters such as the [blackbox exporter](https://github.com/prometheus/blackbox_exporter).
@@ -200,7 +200,7 @@ Type
     `array`
     ```
 
-### .spec.metricRelabelings\[\] { #_spec_metricrelabelings_2 }
+### .spec.metricRelabelings&#91;&#93; { #_spec_metricrelabelings_2 }
 
 Description
 :   RelabelConfig allows dynamic rewriting of the label set for targets, alerts, scraped samples and remote write samples.
@@ -349,7 +349,7 @@ Type
     `array`
     ```
 
-### .spec.oauth2.proxyConnectHeader{}\[\] { #_spec_oauth2_proxyconnectheader_3 }
+### .spec.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -523,7 +523,7 @@ Type
     `array`
     ```
 
-### .spec.params\[\] { #_spec_params_2 }
+### .spec.params&#91;&#93; { #_spec_params_2 }
 
 Description
 :   ProbeParam defines specification of extra parameters for a Probe.
@@ -587,7 +587,7 @@ Type
     `array`
     ```
 
-### .spec.prober.proxyConnectHeader{}\[\] { #_spec_prober_proxyconnectheader_3 }
+### .spec.prober.proxyConnectHeader{}&#91;&#93; { #_spec_prober_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -663,7 +663,7 @@ Type
     `array`
     ```
 
-### .spec.targets.ingress.relabelingConfigs\[\] { #_spec_targets_ingress_relabelingconfigs_2 }
+### .spec.targets.ingress.relabelingConfigs&#91;&#93; { #_spec_targets_ingress_relabelingconfigs_2 }
 
 Description
 :   RelabelConfig allows dynamic rewriting of the label set for targets, alerts, scraped samples and remote write samples.
@@ -711,7 +711,7 @@ Type
     `array`
     ```
 
-### .spec.targets.ingress.selector.matchExpressions\[\] { #_spec_targets_ingress_selector_matchexpressions_2 }
+### .spec.targets.ingress.selector.matchExpressions&#91;&#93; { #_spec_targets_ingress_selector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -758,7 +758,7 @@ Type
     `array`
     ```
 
-### .spec.targets.staticConfig.relabelingConfigs\[\] { #_spec_targets_staticconfig_relabelingconfigs_2 }
+### .spec.targets.staticConfig.relabelingConfigs&#91;&#93; { #_spec_targets_staticconfig_relabelingconfigs_2 }
 
 Description
 :   RelabelConfig allows dynamic rewriting of the label set for targets, alerts, scraped samples and remote write samples.
@@ -952,7 +952,7 @@ Type
     `array`
     ```
 
-### .status.bindings\[\] { #_status_bindings_2 }
+### .status.bindings&#91;&#93; { #_status_bindings_2 }
 
 Description
 :   WorkloadBinding is a link between a configuration resource and a workload resource.
@@ -977,7 +977,7 @@ Required
 | `namespace`    | `string` | namespace defines the namespace of the referenced object.                                                                                   |
 | `resource`     | `string` | resource defines the type of resource being referenced (e.g. Prometheus, PrometheusAgent, ThanosRuler or Alertmanager).                     |
 
-### .status.bindings\[\].conditions { #_status_bindings_conditions }
+### .status.bindings&#91;&#93;.conditions { #_status_bindings_conditions }
 
 Description
 :   conditions defines the current state of the configuration resource when bound to the referenced Workload object.
@@ -987,7 +987,7 @@ Type
     `array`
     ```
 
-### .status.bindings\[\].conditions\[\] { #_status_bindings_conditions_2 }
+### .status.bindings&#91;&#93;.conditions&#91;&#93; { #_status_bindings_conditions_2 }
 
 Description
 :   ConfigResourceCondition describes the status of configuration resources linked to Prometheus, PrometheusAgent, Alertmanager or ThanosRuler.

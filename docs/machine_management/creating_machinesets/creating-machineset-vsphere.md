@@ -640,13 +640,13 @@ You can use machine sets to manage this configuration.
 - If your cluster was set up during installation to use multiple NICs, machine sets that you create can use your existing failure domain configuration.
 - If your failure domain configuration changes, you can use machine sets to make updates that reflect those changes.
 
-tag::controlplane\[\]
+tag::controlplane&#91;&#93;
 
 !!! note
 
     This feature is not compatible with a control plane machine set that uses more than one failure domain.
 
-end::controlplane\[\]
+end::controlplane&#91;&#93;
 
 **Prerequisites**
 
@@ -730,7 +730,7 @@ end::controlplane\[\]
     end::controlplane[]
     ```
 
-    where: tag::compute\[\]
+    where: tag::compute&#91;&#93;
 
     `spec.template.spec.providerSpec.value.network.devices`
     :   Specifies a list of up to 10 NICs to use.
@@ -753,7 +753,7 @@ end::controlplane\[\]
     `spec.template.spec.providerSpec.value.network.workspace.server`
     :   Specifies the vCenter server IP or fully qualified domain name (FQDN).
 
-        end::compute\[\] tag::controlplane\[\]
+        end::compute&#91;&#93; tag::controlplane&#91;&#93;
 
     `spec.template.machines_v1beta1_machine_openshift_io.spec.providerSpec.value.network.devices`
     :   Specifies a list of up to 10 NICs to use.
@@ -776,7 +776,7 @@ end::controlplane\[\]
     `spec.template.machines_v1beta1_machine_openshift_io.spec.providerSpec.value.network.workspace.server`
     :   Specifies the vCenter server IP or fully qualified domain name (FQDN).
 
-        end::controlplane\[\]
+        end::controlplane&#91;&#93;
 
 ## Configuring data disks by using machine sets { #machineset-vsphere-data-disks_creating-machineset-vsphere }
 
@@ -846,7 +846,7 @@ By configuring data disks, you can attach disks to VMs and use them to store dat
     # ...
     ```
 
-    where tag::compute\[\]
+    where tag::compute&#91;&#93;
 
     `spec.template.spec.providerSpec.value.dataDisks`
     :   Specifies a collection of 1-29 data disk definitions. This sample configuration shows the formatting to include two data disk definitions.
@@ -862,9 +862,9 @@ By configuring data disks, you can attach disks to VMs and use them to store dat
     :   Specifies the data disk provisioning method. This value defaults to the vSphere default storage policy if not set. Valid values are `Thin`, `Thick`, and `EagerlyZeroed`.
 
     `spec.template.spec.providerSpec.value.dataDisks.sizeGiB`
-    :   Specifies the size of the data disk in GiB. The maximum size is 16,384 GiB. end::compute\[\]
+    :   Specifies the size of the data disk in GiB. The maximum size is 16,384 GiB. end::compute&#91;&#93;
 
-        tag::controlplane\[\]
+        tag::controlplane&#91;&#93;
 
     `spec.template.machines_v1beta1_machine_openshift_io.spec.providerSpec.value.dataDisks`
     :   Specifies a collection of 1-29 data disk definitions. This sample configuration shows the formatting to include two data disk definitions.
@@ -880,4 +880,4 @@ By configuring data disks, you can attach disks to VMs and use them to store dat
     :   Specifies the data disk provisioning method. This value defaults to the vSphere default storage policy if not set. Valid values are `Thin`, `Thick`, and `EagerlyZeroed`.
 
     `spec.template.machines_v1beta1_machine_openshift_io.spec.providerSpec.value.dataDisks.sizeGiB`
-    :   Specifies the size of the data disk in GiB. The maximum size is 16,384 GiB. end::controlplane\[\]
+    :   Specifies the size of the data disk in GiB. The maximum size is 16,384 GiB. end::controlplane&#91;&#93;

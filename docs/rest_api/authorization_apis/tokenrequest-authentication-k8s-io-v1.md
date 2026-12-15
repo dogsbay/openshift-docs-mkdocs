@@ -2,7 +2,7 @@
 title: "TokenRequest [authentication.k8s.io/v1]"
 ---
 
-# TokenRequest \[authentication.k8s.io/v1\] { #tokenrequest-authentication-k8s-io-v1 }
+# TokenRequest &#91;authentication.k8s.io/v1&#93; { #tokenrequest-authentication-k8s-io-v1 }
 
 Description
 :   TokenRequest requests a token for a given service account.

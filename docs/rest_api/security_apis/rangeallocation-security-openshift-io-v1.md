@@ -2,7 +2,7 @@
 title: "RangeAllocation [security.openshift.io/v1]"
 ---
 
-# RangeAllocation \[security.openshift.io/v1\] { #rangeallocation-security-openshift-io-v1 }
+# RangeAllocation &#91;security.openshift.io/v1&#93; { #rangeallocation-security-openshift-io-v1 }
 
 Description
 :   RangeAllocation is used so we can easily expose a RangeAllocation typed for security group

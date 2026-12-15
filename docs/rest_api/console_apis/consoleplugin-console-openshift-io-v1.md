@@ -2,7 +2,7 @@
 title: "ConsolePlugin [console.openshift.io/v1]"
 ---
 
-# ConsolePlugin \[console.openshift.io/v1\] { #consoleplugin-console-openshift-io-v1 }
+# ConsolePlugin &#91;console.openshift.io/v1&#93; { #consoleplugin-console-openshift-io-v1 }
 
 Description
 :   ConsolePlugin is an extension for customizing OpenShift web console by dynamically loading code from another service running on the cluster.
@@ -120,7 +120,7 @@ Type
     `array`
     ```
 
-### .spec.contentSecurityPolicy\[\] { #_spec_contentsecuritypolicy_2 }
+### .spec.contentSecurityPolicy&#91;&#93; { #_spec_contentsecuritypolicy_2 }
 
 Description
 :   ConsolePluginCSP holds configuration for a specific CSP directive
@@ -166,7 +166,7 @@ Type
     `array`
     ```
 
-### .spec.proxy\[\] { #_spec_proxy_2 }
+### .spec.proxy&#91;&#93; { #_spec_proxy_2 }
 
 Description
 :   ConsolePluginProxy holds information on various service types to which console’s backend will proxy the plugin’s requests.
@@ -187,7 +187,7 @@ Required
 | `caCertificate` | `string` | caCertificate provides the cert authority certificate contents, in case the proxied Service is using custom service CA. By default, the service CA bundle provided by the service-ca operator is used.                                                                                                                                                         |
 | `endpoint`      | `object` | endpoint provides information about endpoint to which the request is proxied to.                                                                                                                                                                                                                                                                               |
 
-### .spec.proxy\[\].endpoint { #_spec_proxy_endpoint }
+### .spec.proxy&#91;&#93;.endpoint { #_spec_proxy_endpoint }
 
 Description
 :   endpoint provides information about endpoint to which the request is proxied to.
@@ -205,7 +205,7 @@ Required
 | `service` | `object` | service is an in-cluster Service that the plugin will connect to. The Service must use HTTPS. The console backend exposes an endpoint in order to proxy communication between the plugin and the Service. Note: service field is required for now, since currently only "Service" type is supported. |
 | `type`    | `string` | type is the type of the console plugin’s proxy. Currently only "Service" is supported.                                                                                                                                                                                                               |
 
-### .spec.proxy\[\].endpoint.service { #_spec_proxy_endpoint_service }
+### .spec.proxy&#91;&#93;.endpoint.service { #_spec_proxy_endpoint_service }
 
 Description
 :   service is an in-cluster Service that the plugin will connect to. The Service must use HTTPS. The console backend exposes an endpoint in order to proxy communication between the plugin and the Service. Note: service field is required for now, since currently only "Service" type is supported.

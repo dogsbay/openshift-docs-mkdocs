@@ -2,7 +2,7 @@
 title: "KubeControllerManager [operator.openshift.io/v1]"
 ---
 
-# KubeControllerManager \[operator.openshift.io/v1\] { #kubecontrollermanager-operator-openshift-io-v1 }
+# KubeControllerManager &#91;operator.openshift.io/v1&#93; { #kubecontrollermanager-operator-openshift-io-v1 }
 
 Description
 :   KubeControllerManager provides information to configure an operator to manage kube-controller-manager.
@@ -83,7 +83,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -116,7 +116,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.
@@ -151,7 +151,7 @@ Type
     `array`
     ```
 
-### .status.nodeStatuses\[\] { #_status_nodestatuses_2 }
+### .status.nodeStatuses&#91;&#93; { #_status_nodestatuses_2 }
 
 Description
 :   NodeStatus provides information about the current state of a particular node managed by this operator.

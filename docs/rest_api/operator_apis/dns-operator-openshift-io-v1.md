@@ -2,7 +2,7 @@
 title: "DNS [operator.openshift.io/v1]"
 ---
 
-# DNS \[operator.openshift.io/v1\] { #dns-operator-openshift-io-v1 }
+# DNS &#91;operator.openshift.io/v1&#93; { #dns-operator-openshift-io-v1 }
 
 Description
 :   DNS manages the CoreDNS component to provide a name resolution service for pods and services in the cluster.
@@ -101,7 +101,7 @@ Type
     `array`
     ```
 
-### .spec.nodePlacement.tolerations\[\] { #_spec_nodeplacement_tolerations_2 }
+### .spec.nodePlacement.tolerations&#91;&#93; { #_spec_nodeplacement_tolerations_2 }
 
 Description
 :   The pod this Toleration is attached to tolerates any taint that matches the triple &lt;key,value,effect> using the matching operator &lt;operator>.
@@ -133,7 +133,7 @@ Type
     `array`
     ```
 
-### .spec.servers\[\] { #_spec_servers_2 }
+### .spec.servers&#91;&#93; { #_spec_servers_2 }
 
 Description
 :   Server defines the schema for a server that runs per instance of CoreDNS.
@@ -149,7 +149,7 @@ Type
 | `name`          | `string`         | name is required and specifies a unique name for the server. Name must comply with the Service Name Syntax of rfc6335.                                                                                          |
 | `zones`         | `array (string)` | zones is required and specifies the subdomains that Server is authoritative for. Zones must conform to the rfc1123 definition of a subdomain. Specifying the cluster domain (i.e., "cluster.local") is invalid. |
 
-### .spec.servers\[\].forwardPlugin { #_spec_servers_forwardplugin }
+### .spec.servers&#91;&#93;.forwardPlugin { #_spec_servers_forwardplugin }
 
 Description
 :   forwardPlugin defines a schema for configuring CoreDNS to proxy DNS messages to upstream resolvers.
@@ -166,7 +166,7 @@ Type
 | `transportConfig`  | `object`         | transportConfig is used to configure the transport type, server name, and optional custom CA or CA bundle to use when forwarding DNS requests to an upstream resolver.<br>The default value is "" (empty) which results in a standard cleartext connection being used when forwarding DNS requests to an upstream resolver.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `upstreams`        | `array (string)` | upstreams is a list of resolvers to forward name queries for subdomains of Zones. Each instance of CoreDNS performs health checking of Upstreams. When a healthy upstream returns an error during the exchange, another resolver is tried from Upstreams. The Upstreams are selected in the order specified in Policy. Each upstream is represented by an IP address or IP:port if the upstream listens on a port other than 53.<br>A maximum of 15 upstreams is allowed per ForwardPlugin.                                                                                                                                                                                                                                                                                                                                        |
 
-### .spec.servers\[\].forwardPlugin.transportConfig { #_spec_servers_forwardplugin_transportconfig }
+### .spec.servers&#91;&#93;.forwardPlugin.transportConfig { #_spec_servers_forwardplugin_transportconfig }
 
 Description
 :   transportConfig is used to configure the transport type, server name, and optional custom CA or CA bundle to use when forwarding DNS requests to an upstream resolver.
@@ -183,7 +183,7 @@ Type
 | `tls`       | `object` | tls contains the additional configuration options to use when Transport is set to "TLS".                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `transport` | `string` | transport allows cluster administrators to opt-in to using a DNS-over-TLS connection between cluster DNS and an upstream resolver(s). Configuring TLS as the transport at this level without configuring a CABundle will result in the system certificates being used to verify the serving certificate of the upstream resolver(s).<br>Possible values: "" (empty) - This means no explicit choice has been made and the platform chooses the default which is subject to change over time. The current default is "Cleartext". "Cleartext" - Cluster admin specified cleartext option. This results in the same functionality as an empty value but may be useful when a cluster admin wants to be more explicit about the transport, or wants to switch from "TLS" to "Cleartext" explicitly. "TLS" - This indicates that DNS queries should be sent over a TLS connection. If Transport is set to TLS, you MUST also set ServerName. If a port is not included with the upstream IP, port 853 will be tried by default per RFC 7858 section 3.1; https://datatracker.ietf.org/doc/html/rfc7858#section-3.1. |
 
-### .spec.servers\[\].forwardPlugin.transportConfig.tls { #_spec_servers_forwardplugin_transportconfig_tls }
+### .spec.servers&#91;&#93;.forwardPlugin.transportConfig.tls { #_spec_servers_forwardplugin_transportconfig_tls }
 
 Description
 :   tls contains the additional configuration options to use when Transport is set to "TLS".
@@ -201,7 +201,7 @@ Required
 | `caBundle`   | `object` | caBundle references a ConfigMap that must contain either a single CA Certificate or a CA Bundle. This allows cluster administrators to provide their own CA or CA bundle for validating the certificate of upstream resolvers.<br>1. The configmap must contain a `ca-bundle.crt` key. 2. The value must be a PEM encoded CA certificate or CA bundle. 3. The administrator must create this configmap in the openshift-config namespace. 4. The upstream server certificate must contain a Subject Alternative Name (SAN) that matches ServerName. |
 | `serverName` | `string` | serverName is the upstream server to connect to when forwarding DNS queries. This is required when Transport is set to "TLS". ServerName will be validated against the DNS naming conventions in RFC 1123 and should match the TLS certificate installed in the upstream resolver(s).                                                                                                                                                                                                                                                               |
 
-### .spec.servers\[\].forwardPlugin.transportConfig.tls.caBundle { #_spec_servers_forwardplugin_transportconfig_tls_cabundle }
+### .spec.servers&#91;&#93;.forwardPlugin.transportConfig.tls.caBundle { #_spec_servers_forwardplugin_transportconfig_tls_cabundle }
 
 Description
 :   caBundle references a ConfigMap that must contain either a single CA Certificate or a CA Bundle. This allows cluster administrators to provide their own CA or CA bundle for validating the certificate of upstream resolvers.
@@ -312,7 +312,7 @@ Type
     `array`
     ```
 
-### .spec.upstreamResolvers.upstreams\[\] { #_spec_upstreamresolvers_upstreams_2 }
+### .spec.upstreamResolvers.upstreams&#91;&#93; { #_spec_upstreamresolvers_upstreams_2 }
 
 Description
 :   Upstream can either be of type SystemResolvConf, or of type Network.
@@ -375,7 +375,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.

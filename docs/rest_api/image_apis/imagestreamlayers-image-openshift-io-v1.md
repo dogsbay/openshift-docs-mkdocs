@@ -2,7 +2,7 @@
 title: "ImageStreamLayers [image.openshift.io/v1]"
 ---
 
-# ImageStreamLayers \[image.openshift.io/v1\] { #imagestreamlayers-image-openshift-io-v1 }
+# ImageStreamLayers &#91;image.openshift.io/v1&#93; { #imagestreamlayers-image-openshift-io-v1 }
 
 Description
 :   ImageStreamLayers describes information about the layers referenced by images in this image stream.

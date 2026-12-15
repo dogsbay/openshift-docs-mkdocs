@@ -2,7 +2,7 @@
 title: "Build [config.openshift.io/v1]"
 ---
 
-# Build \[config.openshift.io/v1\] { #build-config-openshift-io-v1 }
+# Build &#91;config.openshift.io/v1&#93; { #build-config-openshift-io-v1 }
 
 Description
 :   Build configures the behavior of OpenShift builds for the entire cluster. This includes default settings that can be overridden in BuildConfig objects, and overrides which are applied to all builds.
@@ -134,7 +134,7 @@ Type
     `array`
     ```
 
-### .spec.buildDefaults.env\[\] { #_spec_builddefaults_env_2 }
+### .spec.buildDefaults.env&#91;&#93; { #_spec_builddefaults_env_2 }
 
 Description
 :   EnvVar represents an environment variable present in a Container.
@@ -147,13 +147,13 @@ Type
 Required
 :   - `name`
 
-| Property    | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| ----------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `name`      | `string` | Name of the environment variable. May consist of any printable ASCII characters except '='.                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| `value`     | `string` | Variable references $(VAR_NAME) are expanded using the previously defined environment variables in the container and any service environment variables. If a variable cannot be resolved, the reference in the input string will be unchanged. Double $$ are reduced to a single $, which allows for escaping the $(VAR_NAME) syntax: i.e. "$$(VAR_NAME)" will produce the string literal "$(VAR_NAME)". Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "". |
-| `valueFrom` | `object` | Source for the environment variable’s value. Cannot be used if value is not empty.                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Property    | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| ----------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`      | `string` | Name of the environment variable. May consist of any printable ASCII characters except '='.                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| `value`     | `string` | Variable references &#36;(VAR_NAME) are expanded using the previously defined environment variables in the container and any service environment variables. If a variable cannot be resolved, the reference in the input string will be unchanged. Double &#36;&#36; are reduced to a single &#36;, which allows for escaping the $(VAR_NAME) syntax: i.e. "$$(VAR_NAME)" will produce the string literal "$(VAR_NAME)". Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "". |
+| `valueFrom` | `object` | Source for the environment variable’s value. Cannot be used if value is not empty.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-### .spec.buildDefaults.env\[\].valueFrom { #_spec_builddefaults_env_valuefrom }
+### .spec.buildDefaults.env&#91;&#93;.valueFrom { #_spec_builddefaults_env_valuefrom }
 
 Description
 :   Source for the environment variable’s value. Cannot be used if value is not empty.
@@ -171,7 +171,7 @@ Type
 | `resourceFieldRef` | `object` | Selects a resource of the container: only resources limits and requests (limits.cpu, limits.memory, limits.ephemeral-storage, requests.cpu, requests.memory and requests.ephemeral-storage) are currently supported.     |
 | `secretKeyRef`     | `object` | Selects a key of a secret in the pod’s namespace                                                                                                                                                                         |
 
-### .spec.buildDefaults.env\[\].valueFrom.configMapKeyRef { #_spec_builddefaults_env_valuefrom_configmapkeyref }
+### .spec.buildDefaults.env&#91;&#93;.valueFrom.configMapKeyRef { #_spec_builddefaults_env_valuefrom_configmapkeyref }
 
 Description
 :   Selects a key of a ConfigMap.
@@ -190,7 +190,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.buildDefaults.env\[\].valueFrom.fieldRef { #_spec_builddefaults_env_valuefrom_fieldref }
+### .spec.buildDefaults.env&#91;&#93;.valueFrom.fieldRef { #_spec_builddefaults_env_valuefrom_fieldref }
 
 Description
 :   Selects a field of the pod: supports metadata.name, metadata.namespace, `metadata.labels['<KEY>']`, `metadata.annotations['<KEY>']`, spec.nodeName, spec.serviceAccountName, status.hostIP, status.podIP, status.podIPs.
@@ -208,7 +208,7 @@ Required
 | `apiVersion` | `string` | Version of the schema the FieldPath is written in terms of, defaults to "v1". |
 | `fieldPath`  | `string` | Path of the field to select in the specified API version.                     |
 
-### .spec.buildDefaults.env\[\].valueFrom.fileKeyRef { #_spec_builddefaults_env_valuefrom_filekeyref }
+### .spec.buildDefaults.env&#91;&#93;.valueFrom.fileKeyRef { #_spec_builddefaults_env_valuefrom_filekeyref }
 
 Description
 :   FileKeyRef selects a key of the env file. Requires the EnvFiles feature gate to be enabled.
@@ -230,7 +230,7 @@ Required
 | `path`       | `string`  | The path within the volume from which to select the file. Must be relative and may not contain the '..' path or start with '..'.                                                                                                                                                                                                                                                  |
 | `volumeName` | `string`  | The name of the volume mount containing the env file.                                                                                                                                                                                                                                                                                                                             |
 
-### .spec.buildDefaults.env\[\].valueFrom.resourceFieldRef { #_spec_builddefaults_env_valuefrom_resourcefieldref }
+### .spec.buildDefaults.env&#91;&#93;.valueFrom.resourceFieldRef { #_spec_builddefaults_env_valuefrom_resourcefieldref }
 
 Description
 :   Selects a resource of the container: only resources limits and requests (limits.cpu, limits.memory, limits.ephemeral-storage, requests.cpu, requests.memory and requests.ephemeral-storage) are currently supported.
@@ -249,7 +249,7 @@ Required
 | `divisor`       | `integer-or-string` | Specifies the output format of the exposed resources, defaults to "1" |
 | `resource`      | `string`            | Required: resource to select                                          |
 
-### .spec.buildDefaults.env\[\].valueFrom.secretKeyRef { #_spec_builddefaults_env_valuefrom_secretkeyref }
+### .spec.buildDefaults.env&#91;&#93;.valueFrom.secretKeyRef { #_spec_builddefaults_env_valuefrom_secretkeyref }
 
 Description
 :   Selects a key of a secret in the pod’s namespace
@@ -319,7 +319,7 @@ Type
     `array`
     ```
 
-### .spec.buildDefaults.imageLabels\[\] { #_spec_builddefaults_imagelabels_2 }
+### .spec.buildDefaults.imageLabels&#91;&#93; { #_spec_builddefaults_imagelabels_2 }
 
 Description
 
@@ -364,7 +364,7 @@ Type
     `array`
     ```
 
-### .spec.buildDefaults.resources.claims\[\] { #_spec_builddefaults_resources_claims_2 }
+### .spec.buildDefaults.resources.claims&#91;&#93; { #_spec_builddefaults_resources_claims_2 }
 
 Description
 :   ResourceClaim references one entry in PodSpec.ResourceClaims.
@@ -411,7 +411,7 @@ Type
     `array`
     ```
 
-### .spec.buildOverrides.imageLabels\[\] { #_spec_buildoverrides_imagelabels_2 }
+### .spec.buildOverrides.imageLabels&#91;&#93; { #_spec_buildoverrides_imagelabels_2 }
 
 Description
 
@@ -435,7 +435,7 @@ Type
     `array`
     ```
 
-### .spec.buildOverrides.tolerations\[\] { #_spec_buildoverrides_tolerations_2 }
+### .spec.buildOverrides.tolerations&#91;&#93; { #_spec_buildoverrides_tolerations_2 }
 
 Description
 :   The pod this Toleration is attached to tolerates any taint that matches the triple &lt;key,value,effect> using the matching operator &lt;operator>.

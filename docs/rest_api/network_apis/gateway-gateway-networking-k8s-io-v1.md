@@ -2,7 +2,7 @@
 title: "Gateway [gateway.networking.k8s.io/v1]"
 ---
 
-# Gateway \[gateway.networking.k8s.io/v1\] { #gateway-gateway-networking-k8s-io-v1 }
+# Gateway &#91;gateway.networking.k8s.io/v1&#93; { #gateway-gateway-networking-k8s-io-v1 }
 
 Description
 :   Gateway represents an instance of a service-traffic handling infrastructure by binding Listeners to a set of IP addresses.
@@ -66,7 +66,7 @@ Type
     `array`
     ```
 
-### .spec.addresses\[\] { #_spec_addresses_2 }
+### .spec.addresses&#91;&#93; { #_spec_addresses_2 }
 
 Description
 :   GatewaySpecAddress describes an address that can be bound to a Gateway.
@@ -233,7 +233,7 @@ Type
     `array`
     ```
 
-### .spec.listeners\[\] { #_spec_listeners_2 }
+### .spec.listeners&#91;&#93; { #_spec_listeners_2 }
 
 Description
 :   Listener embodies the concept of a logical endpoint where a Gateway accepts network connections.
@@ -257,7 +257,7 @@ Required
 | `protocol`      | `string`  | Protocol specifies the network protocol this listener expects to receive.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | `tls`           | `object`  | TLS is the TLS configuration for the Listener. This field is required if the Protocol field is "HTTPS" or "TLS". It is invalid to set this field if the Protocol field is "HTTP", "TCP", or "UDP".<br>The association of SNIs to Certificate defined in ListenerTLSConfig is defined based on the Hostname field for this listener.<br>The GatewayClass MUST use the longest matching SNI out of all available certificates for any TLS handshake.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-### .spec.listeners\[\].allowedRoutes { #_spec_listeners_allowedroutes }
+### .spec.listeners&#91;&#93;.allowedRoutes { #_spec_listeners_allowedroutes }
 
 Description
 :   AllowedRoutes defines the types of routes that MAY be attached to a Listener and the trusted namespaces where those Route resources MAY be present.
@@ -283,7 +283,7 @@ Type
 | `kinds[]`    | `object` | RouteGroupKind indicates the group and kind of a Route resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `namespaces` | `object` | Namespaces indicates namespaces from which Routes may be attached to this Listener. This is restricted to the namespace of this Gateway by default.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                        |
 
-### .spec.listeners\[\].allowedRoutes.kinds { #_spec_listeners_allowedroutes_kinds }
+### .spec.listeners&#91;&#93;.allowedRoutes.kinds { #_spec_listeners_allowedroutes_kinds }
 
 Description
 :   Kinds specifies the groups and kinds of Routes that are allowed to bind to this Gateway Listener. When unspecified or empty, the kinds of Routes selected are determined using the Listener protocol.
@@ -297,7 +297,7 @@ Type
     `array`
     ```
 
-### .spec.listeners\[\].allowedRoutes.kinds\[\] { #_spec_listeners_allowedroutes_kinds_2 }
+### .spec.listeners&#91;&#93;.allowedRoutes.kinds&#91;&#93; { #_spec_listeners_allowedroutes_kinds_2 }
 
 Description
 :   RouteGroupKind indicates the group and kind of a Route resource.
@@ -315,7 +315,7 @@ Required
 | `group`  | `string` | Group is the group of the Route. |
 | `kind`   | `string` | Kind is the kind of the Route.   |
 
-### .spec.listeners\[\].allowedRoutes.namespaces { #_spec_listeners_allowedroutes_namespaces }
+### .spec.listeners&#91;&#93;.allowedRoutes.namespaces { #_spec_listeners_allowedroutes_namespaces }
 
 Description
 :   Namespaces indicates namespaces from which Routes may be attached to this Listener. This is restricted to the namespace of this Gateway by default.
@@ -332,7 +332,7 @@ Type
 | `from`     | `string` | From indicates where Routes will be selected for this Gateway. Possible values are:<br>\* All: Routes in all namespaces may be used by this Gateway. \* Selector: Routes in namespaces selected by the selector may be used by   this Gateway. \* Same: Only Routes in the same namespace may be used by this Gateway.<br>Support: Core |
 | `selector` | `object` | Selector must be specified when From is set to "Selector". In that case, only Routes in Namespaces matching this Selector will be selected by this Gateway. This field is ignored for other values of "From".<br>Support: Core                                                                                                          |
 
-### .spec.listeners\[\].allowedRoutes.namespaces.selector { #_spec_listeners_allowedroutes_namespaces_selector }
+### .spec.listeners&#91;&#93;.allowedRoutes.namespaces.selector { #_spec_listeners_allowedroutes_namespaces_selector }
 
 Description
 :   Selector must be specified when From is set to "Selector". In that case, only Routes in Namespaces matching this Selector will be selected by this Gateway. This field is ignored for other values of "From".
@@ -350,7 +350,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.listeners\[\].allowedRoutes.namespaces.selector.matchExpressions { #_spec_listeners_allowedroutes_namespaces_selector_matchexpressions }
+### .spec.listeners&#91;&#93;.allowedRoutes.namespaces.selector.matchExpressions { #_spec_listeners_allowedroutes_namespaces_selector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -360,7 +360,7 @@ Type
     `array`
     ```
 
-### .spec.listeners\[\].allowedRoutes.namespaces.selector.matchExpressions\[\] { #_spec_listeners_allowedroutes_namespaces_selector_matchexpressions_2 }
+### .spec.listeners&#91;&#93;.allowedRoutes.namespaces.selector.matchExpressions&#91;&#93; { #_spec_listeners_allowedroutes_namespaces_selector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -380,7 +380,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.listeners\[\].tls { #_spec_listeners_tls }
+### .spec.listeners&#91;&#93;.tls { #_spec_listeners_tls }
 
 Description
 :   TLS is the TLS configuration for the Listener. This field is required if the Protocol field is "HTTPS" or "TLS". It is invalid to set this field if the Protocol field is "HTTP", "TCP", or "UDP".
@@ -403,7 +403,7 @@ Type
 | `mode`              | `string`          | Mode defines the TLS behavior for the TLS session initiated by the client. There are two possible modes:<br>- Terminate: The TLS session between the downstream client and the   Gateway is terminated at the Gateway. This mode requires certificates   to be specified in some way, such as populating the certificateRefs   field. - Passthrough: The TLS session is NOT terminated by the Gateway. This   implies that the Gateway can’t decipher the TLS stream except for   the ClientHello message of the TLS protocol. The certificateRefs field   is ignored in this mode.<br>Support: Core                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | `options`           | `object (string)` | Options are a list of key/value pairs to enable extended TLS configuration for each implementation. For example, configuring the minimum TLS version or supported cipher suites.<br>A set of common keys MAY be defined by the API in the future. To avoid any ambiguity, implementation-specific definitions MUST use domain-prefixed names, such as `example.com/my-custom-option`. Un-prefixed names are reserved for key names defined by Gateway API.<br>Support: Implementation-specific                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-### .spec.listeners\[\].tls.certificateRefs { #_spec_listeners_tls_certificaterefs }
+### .spec.listeners&#91;&#93;.tls.certificateRefs { #_spec_listeners_tls_certificaterefs }
 
 Description
 :   CertificateRefs contains a series of references to Kubernetes objects that contains TLS certificates and private keys. These certificates are used to establish a TLS handshake for requests that match the hostname of the associated listener.
@@ -425,7 +425,7 @@ Type
     `array`
     ```
 
-### .spec.listeners\[\].tls.certificateRefs\[\] { #_spec_listeners_tls_certificaterefs_2 }
+### .spec.listeners&#91;&#93;.tls.certificateRefs&#91;&#93; { #_spec_listeners_tls_certificaterefs_2 }
 
 Description
 :   SecretObjectReference identifies an API object including its namespace, defaulting to Secret.
@@ -484,7 +484,7 @@ Type
     `array`
     ```
 
-### .status.addresses\[\] { #_status_addresses_2 }
+### .status.addresses&#91;&#93; { #_status_addresses_2 }
 
 Description
 :   GatewayStatusAddress describes a network address that is bound to a Gateway.
@@ -520,7 +520,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -541,7 +541,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
@@ -556,7 +556,7 @@ Type
     `array`
     ```
 
-### .status.listeners\[\] { #_status_listeners_2 }
+### .status.listeners&#91;&#93; { #_status_listeners_2 }
 
 Description
 :   ListenerStatus is the status associated with a Listener.
@@ -581,7 +581,7 @@ Required
 | `supportedKinds`   | `array`   | SupportedKinds is the list indicating the Kinds supported by this listener. This MUST represent the kinds an implementation supports for that Listener configuration.<br>If kinds are specified in Spec that are not supported, they MUST NOT appear in this list and an implementation MUST set the "ResolvedRefs" condition to "False" with the "InvalidRouteKinds" reason. If both valid and invalid Route kinds are specified, the implementation MUST reference the valid Route kinds that have been specified.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | `supportedKinds[]` | `object`  | RouteGroupKind indicates the group and kind of a Route resource.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .status.listeners\[\].conditions { #_status_listeners_conditions }
+### .status.listeners&#91;&#93;.conditions { #_status_listeners_conditions }
 
 Description
 :   Conditions describe the current condition of this listener.
@@ -591,7 +591,7 @@ Type
     `array`
     ```
 
-### .status.listeners\[\].conditions\[\] { #_status_listeners_conditions_2 }
+### .status.listeners&#91;&#93;.conditions&#91;&#93; { #_status_listeners_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -612,12 +612,12 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
 
-### .status.listeners\[\].supportedKinds { #_status_listeners_supportedkinds }
+### .status.listeners&#91;&#93;.supportedKinds { #_status_listeners_supportedkinds }
 
 Description
 :   SupportedKinds is the list indicating the Kinds supported by this listener. This MUST represent the kinds an implementation supports for that Listener configuration.
@@ -629,7 +629,7 @@ Type
     `array`
     ```
 
-### .status.listeners\[\].supportedKinds\[\] { #_status_listeners_supportedkinds_2 }
+### .status.listeners&#91;&#93;.supportedKinds&#91;&#93; { #_status_listeners_supportedkinds_2 }
 
 Description
 :   RouteGroupKind indicates the group and kind of a Route resource.

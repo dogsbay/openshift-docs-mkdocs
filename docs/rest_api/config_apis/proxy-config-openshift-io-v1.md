@@ -2,7 +2,7 @@
 title: "Proxy [config.openshift.io/v1]"
 ---
 
-# Proxy \[config.openshift.io/v1\] { #proxy-config-openshift-io-v1 }
+# Proxy &#91;config.openshift.io/v1&#93; { #proxy-config-openshift-io-v1 }
 
 Description
 :   Proxy holds cluster-wide information on how to configure default proxies for the cluster. The canonical name is `cluster`

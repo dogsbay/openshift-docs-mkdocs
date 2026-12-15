@@ -2,7 +2,7 @@
 title: "ConsoleYAMLSample [console.openshift.io/v1]"
 ---
 
-# ConsoleYAMLSample \[console.openshift.io/v1\] { #consoleyamlsample-console-openshift-io-v1 }
+# ConsoleYAMLSample &#91;console.openshift.io/v1&#93; { #consoleyamlsample-console-openshift-io-v1 }
 
 Description
 :   ConsoleYAMLSample is an extension for customizing OpenShift web console YAML samples.

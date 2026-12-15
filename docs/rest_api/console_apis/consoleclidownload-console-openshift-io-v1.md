@@ -2,7 +2,7 @@
 title: "ConsoleCLIDownload [console.openshift.io/v1]"
 ---
 
-# ConsoleCLIDownload \[console.openshift.io/v1\] { #consoleclidownload-console-openshift-io-v1 }
+# ConsoleCLIDownload &#91;console.openshift.io/v1&#93; { #consoleclidownload-console-openshift-io-v1 }
 
 Description
 :   ConsoleCLIDownload is an extension for configuring openshift web console command line interface (CLI) downloads.
@@ -58,7 +58,7 @@ Type
     `array`
     ```
 
-### .spec.links\[\] { #_spec_links_2 }
+### .spec.links&#91;&#93; { #_spec_links_2 }
 
 Description
 

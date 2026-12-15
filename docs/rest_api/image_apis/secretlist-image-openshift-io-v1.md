@@ -2,7 +2,7 @@
 title: "SecretList [image.openshift.io/v1]"
 ---
 
-# SecretList \[image.openshift.io/v1\] { #secretlist-image-openshift-io-v1 }
+# SecretList &#91;image.openshift.io/v1&#93; { #secretlist-image-openshift-io-v1 }
 
 Description
 :   SecretList is a list of Secret.

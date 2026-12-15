@@ -2,7 +2,7 @@
 title: "ConsoleNotification [console.openshift.io/v1]"
 ---
 
-# ConsoleNotification \[console.openshift.io/v1\] { #consolenotification-console-openshift-io-v1 }
+# ConsoleNotification &#91;console.openshift.io/v1&#93; { #consolenotification-console-openshift-io-v1 }
 
 Description
 :   ConsoleNotification is the extension for configuring openshift web console notifications.

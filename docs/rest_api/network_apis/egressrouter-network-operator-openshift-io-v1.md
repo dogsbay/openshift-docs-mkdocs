@@ -2,7 +2,7 @@
 title: "EgressRouter [network.operator.openshift.io/v1]"
 ---
 
-# EgressRouter \[network.operator.openshift.io/v1\] { #egressrouter-network-operator-openshift-io-v1 }
+# EgressRouter &#91;network.operator.openshift.io/v1&#93; { #egressrouter-network-operator-openshift-io-v1 }
 
 Description
 :   EgressRouter is a feature allowing the user to define an egress router that acts as a bridge between pods and external systems. The egress router runs a service that redirects egress traffic originating from a pod or a group of pods to a remote external system or multiple destinations as per configuration.
@@ -68,7 +68,7 @@ Type
     `array`
     ```
 
-### .spec.addresses\[\] { #_spec_addresses_2 }
+### .spec.addresses&#91;&#93; { #_spec_addresses_2 }
 
 Description
 :   EgressRouterAddress contains a pair of IP CIDR and gateway to be configured on the router’s interface
@@ -144,7 +144,7 @@ Type
     `array`
     ```
 
-### .spec.redirect.redirectRules\[\] { #_spec_redirect_redirectrules_2 }
+### .spec.redirect.redirectRules&#91;&#93; { #_spec_redirect_redirectrules_2 }
 
 Description
 :   L4RedirectRule defines a DNAT redirection from a given port to a destination IP and port.
@@ -194,7 +194,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   EgressRouterStatusCondition represents the state of the egress router’s managed and monitored components.

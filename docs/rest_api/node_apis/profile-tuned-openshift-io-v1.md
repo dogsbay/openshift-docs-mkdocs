@@ -2,7 +2,7 @@
 title: "Profile [tuned.openshift.io/v1]"
 ---
 
-# Profile \[tuned.openshift.io/v1\] { #profile-tuned-openshift-io-v1 }
+# Profile &#91;tuned.openshift.io/v1&#93; { #profile-tuned-openshift-io-v1 }
 
 Description
 :   Profile is a specification for a Profile resource.
@@ -84,7 +84,7 @@ Type
     `array`
     ```
 
-### .spec.profile\[\] { #_spec_profile_2 }
+### .spec.profile&#91;&#93; { #_spec_profile_2 }
 
 Description
 :   A Tuned profile.
@@ -133,7 +133,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   StatusCondition represents a partial state of the per-node Profile application.

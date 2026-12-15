@@ -2,7 +2,7 @@
 title: "ResourceAccessReview [authorization.openshift.io/v1]"
 ---
 
-# ResourceAccessReview \[authorization.openshift.io/v1\] { #resourceaccessreview-authorization-openshift-io-v1 }
+# ResourceAccessReview &#91;authorization.openshift.io/v1&#93; { #resourceaccessreview-authorization-openshift-io-v1 }
 
 Description
 :   ResourceAccessReview is a means to request a list of which users and groups are authorized to perform the action specified by spec

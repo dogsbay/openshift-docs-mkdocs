@@ -2,7 +2,7 @@
 title: "IPPool [whereabouts.cni.cncf.io/v1alpha1]"
 ---
 
-# IPPool \[whereabouts.cni.cncf.io/v1alpha1\] { #ippool-whereabouts-cni-cncf-io-v1alpha1 }
+# IPPool &#91;whereabouts.cni.cncf.io/v1alpha1&#93; { #ippool-whereabouts-cni-cncf-io-v1alpha1 }
 
 Description
 :   IPPool is the Schema for the ippools API

@@ -2,7 +2,7 @@
 title: "Scheduler [config.openshift.io/v1]"
 ---
 
-# Scheduler \[config.openshift.io/v1\] { #scheduler-config-openshift-io-v1 }
+# Scheduler &#91;config.openshift.io/v1&#93; { #scheduler-config-openshift-io-v1 }
 
 Description
 :   Scheduler holds cluster-wide config information to run the Kubernetes Scheduler and influence its placement decisions. The canonical name for this config is `cluster`.

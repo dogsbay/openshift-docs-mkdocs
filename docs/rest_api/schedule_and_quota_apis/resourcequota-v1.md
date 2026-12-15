@@ -2,7 +2,7 @@
 title: "ResourceQuota [v1]"
 ---
 
-# ResourceQuota \[v1\] { #resourcequota-v1 }
+# ResourceQuota &#91;v1&#93; { #resourcequota-v1 }
 
 Description
 :   ResourceQuota sets aggregate quota restrictions enforced per namespace
@@ -63,7 +63,7 @@ Type
     `array`
     ```
 
-### .spec.scopeSelector.matchExpressions\[\] { #_spec_scopeselector_matchexpressions_2 }
+### .spec.scopeSelector.matchExpressions&#91;&#93; { #_spec_scopeselector_matchexpressions_2 }
 
 Description
 :   A scoped-resource selector requirement is a selector that contains values, a scope name, and an operator that relates the scope name and values.

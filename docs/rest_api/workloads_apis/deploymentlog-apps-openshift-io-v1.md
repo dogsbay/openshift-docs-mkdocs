@@ -2,7 +2,7 @@
 title: "DeploymentLog [apps.openshift.io/v1]"
 ---
 
-# DeploymentLog \[apps.openshift.io/v1\] { #deploymentlog-apps-openshift-io-v1 }
+# DeploymentLog &#91;apps.openshift.io/v1&#93; { #deploymentlog-apps-openshift-io-v1 }
 
 Description
 :   DeploymentLog represents the logs for a deployment

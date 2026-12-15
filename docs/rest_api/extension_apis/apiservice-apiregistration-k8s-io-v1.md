@@ -2,7 +2,7 @@
 title: "APIService [apiregistration.k8s.io/v1]"
 ---
 
-# APIService \[apiregistration.k8s.io/v1\] { #apiservice-apiregistration-k8s-io-v1 }
+# APIService &#91;apiregistration.k8s.io/v1&#93; { #apiservice-apiregistration-k8s-io-v1 }
 
 Description
 :   APIService represents a server for a particular GroupVersion. Name must be "version.group".
@@ -87,7 +87,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   APIServiceCondition describes the state of an APIService at a particular point

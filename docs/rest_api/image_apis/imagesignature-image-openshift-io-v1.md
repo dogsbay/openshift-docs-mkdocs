@@ -2,7 +2,7 @@
 title: "ImageSignature [image.openshift.io/v1]"
 ---
 
-# ImageSignature \[image.openshift.io/v1\] { #imagesignature-image-openshift-io-v1 }
+# ImageSignature &#91;image.openshift.io/v1&#93; { #imagesignature-image-openshift-io-v1 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -45,7 +45,7 @@ Type
     `array`
     ```
 
-### .conditions\[\] { #_conditions_2 }
+### .conditions&#91;&#93; { #_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.

@@ -2,7 +2,7 @@
 title: "ClusterUserDefinedNetwork [k8s.ovn.org/v1]"
 ---
 
-# ClusterUserDefinedNetwork \[k8s.ovn.org/v1\] { #clusteruserdefinednetwork-k8s-ovn-org-v1 }
+# ClusterUserDefinedNetwork &#91;k8s.ovn.org/v1&#93; { #clusteruserdefinednetwork-k8s-ovn-org-v1 }
 
 Description
 :   ClusterUserDefinedNetwork describe network request for a shared network across namespaces.
@@ -70,7 +70,7 @@ Type
     `array`
     ```
 
-### .spec.namespaceSelector.matchExpressions\[\] { #_spec_namespaceselector_matchexpressions_2 }
+### .spec.namespaceSelector.matchExpressions&#91;&#93; { #_spec_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -240,7 +240,7 @@ Type
     `array`
     ```
 
-### .spec.network.layer3.subnets\[\] { #_spec_network_layer3_subnets_2 }
+### .spec.network.layer3.subnets&#91;&#93; { #_spec_network_layer3_subnets_2 }
 
 Description
 
@@ -356,7 +356,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -377,7 +377,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |

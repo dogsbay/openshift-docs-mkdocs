@@ -2,7 +2,7 @@
 title: "BuildLog [build.openshift.io/v1]"
 ---
 
-# BuildLog \[build.openshift.io/v1\] { #buildlog-build-openshift-io-v1 }
+# BuildLog &#91;build.openshift.io/v1&#93; { #buildlog-build-openshift-io-v1 }
 
 Description
 :   BuildLog is the (unused) resource associated with the build log redirector

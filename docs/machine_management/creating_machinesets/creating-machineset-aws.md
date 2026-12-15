@@ -687,17 +687,17 @@ For more information, including limitations and suggested use cases for this Ama
     :   Use this market type with Capacity Blocks for ML.
 
     `OnDemand`
-    :   Use this market type with On-Demand Capacity Reservations. tag::compute\[\]
+    :   Use this market type with On-Demand Capacity Reservations. tag::compute&#91;&#93;
 
     `Spot`
-    :   Use this market type with Spot Instances. This option is not compatible with Capacity Reservations. end::compute\[\]
+    :   Use this market type with Spot Instances. This option is not compatible with Capacity Reservations. end::compute&#91;&#93;
 
-1. Save your changes and exit the object specification. tag::controlplane\[\]
+1. Save your changes and exit the object specification. tag::controlplane&#91;&#93;
 
     When you save an update to the control plane machine set, the Control Plane Machine Set Operator updates the control plane machines according to your configured update strategy.
 
     - For clusters that use the default `RollingUpdate` update strategy, the Operator automatically propagates the changes to your control plane configuration.
-    - For clusters that are configured to use the `OnDelete` update strategy, you must replace your control plane machines manually. end::controlplane\[\]
+    - For clusters that are configured to use the `OnDelete` update strategy, you must replace your control plane machines manually. end::controlplane&#91;&#93;
 
 **Verification**
 
@@ -716,9 +716,9 @@ For more information, including limitations and suggested use cases for this Ama
     end::controlplane[]
     ```
 
-    tag::compute\[\]
+    tag::compute&#91;&#93;
 
-    where `<machine_set_name>` is the name of the compute machine set. end::compute\[\]
+    where `<machine_set_name>` is the name of the compute machine set. end::compute&#91;&#93;
 
     In the output, verify that the characteristics of the listed machines match the parameters of your Capacity Reservation.
 

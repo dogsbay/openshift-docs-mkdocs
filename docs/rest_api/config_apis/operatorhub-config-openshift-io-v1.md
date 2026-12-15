@@ -2,7 +2,7 @@
 title: "OperatorHub [config.openshift.io/v1]"
 ---
 
-# OperatorHub \[config.openshift.io/v1\] { #operatorhub-config-openshift-io-v1 }
+# OperatorHub &#91;config.openshift.io/v1&#93; { #operatorhub-config-openshift-io-v1 }
 
 Description
 :   OperatorHub is the Schema for the operatorhubs API. It can be used to change the state of the default hub sources for OperatorHub on the cluster from enabled to disabled and vice versa.
@@ -50,7 +50,7 @@ Type
     `array`
     ```
 
-### .spec.sources\[\] { #_spec_sources_2 }
+### .spec.sources&#91;&#93; { #_spec_sources_2 }
 
 Description
 :   HubSource is used to specify the hub source and its configuration
@@ -90,7 +90,7 @@ Type
     `array`
     ```
 
-### .status.sources\[\] { #_status_sources_2 }
+### .status.sources&#91;&#93; { #_status_sources_2 }
 
 Description
 :   HubSourceStatus is used to reflect the current state of applying the configuration to a default source

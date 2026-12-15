@@ -2,7 +2,7 @@
 title: "BrokerTemplateInstance [template.openshift.io/v1]"
 ---
 
-# BrokerTemplateInstance \[template.openshift.io/v1\] { #brokertemplateinstance-template-openshift-io-v1 }
+# BrokerTemplateInstance &#91;template.openshift.io/v1&#93; { #brokertemplateinstance-template-openshift-io-v1 }
 
 Description
 :   BrokerTemplateInstance holds the service broker-related state associated with a TemplateInstance.  BrokerTemplateInstance is part of an experimental API.

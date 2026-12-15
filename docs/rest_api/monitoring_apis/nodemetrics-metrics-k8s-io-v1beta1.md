@@ -2,7 +2,7 @@
 title: "NodeMetrics [metrics.k8s.io/v1beta1]"
 ---
 
-# NodeMetrics \[metrics.k8s.io/v1beta1\] { #nodemetrics-metrics-k8s-io-v1beta1 }
+# NodeMetrics &#91;metrics.k8s.io/v1beta1&#93; { #nodemetrics-metrics-k8s-io-v1beta1 }
 
 Description
 :   NodeMetrics sets resource usage metrics of a node.
@@ -24,7 +24,7 @@ Required
 | `apiVersion` | `string`                                                                           | APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources  |
 | `kind`       | `string`                                                                           | Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds |
 | `metadata`   | [`ObjectMeta`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-ObjectMeta)      | Standard object’s metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata                                                                                                                                                                |
-| `timestamp`  | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time)                  | The following fields define time interval from which metrics were collected from the interval \[Timestamp-Window, Timestamp\].                                                                                                                                                                     |
+| `timestamp`  | [`Time`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Time)                  | The following fields define time interval from which metrics were collected from the interval &#91;Timestamp-Window, Timestamp&#93;.                                                                                                                                                               |
 | `usage`      | [`object (Quantity)`](../objects.md#io-k8s-apimachinery-pkg-api-resource-Quantity) | The memory usage is the memory working set.                                                                                                                                                                                                                                                        |
 | `window`     | [`Duration`](../objects.md#io-k8s-apimachinery-pkg-apis-meta-v1-Duration)          |                                                                                                                                                                                                                                                                                                    |
 

@@ -2,7 +2,7 @@
 title: "PinnedImageSet [machineconfiguration.openshift.io/v1]"
 ---
 
-# PinnedImageSet \[machineconfiguration.openshift.io/v1\] { #pinnedimageset-machineconfiguration-openshift-io-v1 }
+# PinnedImageSet &#91;machineconfiguration.openshift.io/v1&#93; { #pinnedimageset-machineconfiguration-openshift-io-v1 }
 
 Description
 :   PinnedImageSet describes a set of images that should be pinned by CRI-O and pulled to the nodes which are members of the declared MachineConfigPools.
@@ -39,10 +39,10 @@ Type
 Required
 :   - `pinnedImages`
 
-| Property         | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ---------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `pinnedImages`   | `array`  | pinnedImages is a list of OCI Image referenced by digest that should be pinned and pre-loaded by the nodes of a MachineConfigPool. Translates into a new file inside the /etc/crio/crio.conf.d directory with content similar to this:<br>     pinned_images = \[              "quay.io/openshift-release-dev/ocp-release@sha256:…​",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:…​",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:…​",              …​      \]<br>Image references must be by digest. A maximum of 500 images may be specified. |
-| `pinnedImages[]` | `object` | PinnedImageRef represents a reference to an OCI image                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Property         | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ---------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `pinnedImages`   | `array`  | pinnedImages is a list of OCI Image referenced by digest that should be pinned and pre-loaded by the nodes of a MachineConfigPool. Translates into a new file inside the /etc/crio/crio.conf.d directory with content similar to this:<br>     pinned_images = &#91;              "quay.io/openshift-release-dev/ocp-release@sha256:…​",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:…​",              "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:…​",              …​      &#93;<br>Image references must be by digest. A maximum of 500 images may be specified. |
+| `pinnedImages[]` | `object` | PinnedImageRef represents a reference to an OCI image                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
 ### .spec.pinnedImages { #_spec_pinnedimages }
 
@@ -65,7 +65,7 @@ Type
     `array`
     ```
 
-### .spec.pinnedImages\[\] { #_spec_pinnedimages_2 }
+### .spec.pinnedImages&#91;&#93; { #_spec_pinnedimages_2 }
 
 Description
 :   PinnedImageRef represents a reference to an OCI image
@@ -78,9 +78,9 @@ Type
 Required
 :   - `name`
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                             |
-| -------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `name`   | `string` | name is an OCI Image referenced by digest. The format of the image pull spec is: host\[:port\]\[/namespace\]/name@sha256:&lt;digest>, where the digest must be 64 characters long, and consist only of lowercase hexadecimal characters, a-f and 0-9. The length of the whole spec must be between 1 to 447 characters. |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                         |
+| -------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`   | `string` | name is an OCI Image referenced by digest. The format of the image pull spec is: host&#91;:port&#93;&#91;/namespace&#93;/name@sha256:&lt;digest>, where the digest must be 64 characters long, and consist only of lowercase hexadecimal characters, a-f and 0-9. The length of the whole spec must be between 1 to 447 characters. |
 
 ## API endpoints { #_api_endpoints }
 

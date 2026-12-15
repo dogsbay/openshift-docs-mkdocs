@@ -2,7 +2,7 @@
 title: "SubjectAccessReview [authorization.openshift.io/v1]"
 ---
 
-# SubjectAccessReview \[authorization.openshift.io/v1\] { #subjectaccessreview-authorization-openshift-io-v1 }
+# SubjectAccessReview &#91;authorization.openshift.io/v1&#93; { #subjectaccessreview-authorization-openshift-io-v1 }
 
 Description
 :   SubjectAccessReview is an object for requesting information about whether a user or group can perform an action

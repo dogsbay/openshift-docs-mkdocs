@@ -2,7 +2,7 @@
 title: "UserIdentityMapping [user.openshift.io/v1]"
 ---
 
-# UserIdentityMapping \[user.openshift.io/v1\] { #useridentitymapping-user-openshift-io-v1 }
+# UserIdentityMapping &#91;user.openshift.io/v1&#93; { #useridentitymapping-user-openshift-io-v1 }
 
 Description
 :   UserIdentityMapping maps a user to an identity

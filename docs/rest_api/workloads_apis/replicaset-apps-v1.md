@@ -2,7 +2,7 @@
 title: "ReplicaSet [apps/v1]"
 ---
 
-# ReplicaSet \[apps/v1\] { #replicaset-apps-v1 }
+# ReplicaSet &#91;apps/v1&#93; { #replicaset-apps-v1 }
 
 Description
 :   ReplicaSet ensures that a specified number of pod replicas are running at any given time.
@@ -76,7 +76,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ReplicaSetCondition describes the state of a replica set at a certain point.

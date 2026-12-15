@@ -121,4 +121,4 @@ By default, no token inactivity timeout is set.
 
 **Additional resources**
 
-- \[OAuthClient [oauth.openshift.io/v1](../rest_api/oauth_apis/oauthclient-oauth-openshift-io-v1.md#oauthclient-oauth-openshift-io-v1)\]
+- &#91;OAuthClient [oauth.openshift.io/v1](../rest_api/oauth_apis/oauthclient-oauth-openshift-io-v1.md#oauthclient-oauth-openshift-io-v1)&#93;

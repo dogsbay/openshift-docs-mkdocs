@@ -2,7 +2,7 @@
 title: "SubjectRulesReview [authorization.openshift.io/v1]"
 ---
 
-# SubjectRulesReview \[authorization.openshift.io/v1\] { #subjectrulesreview-authorization-openshift-io-v1 }
+# SubjectRulesReview &#91;authorization.openshift.io/v1&#93; { #subjectrulesreview-authorization-openshift-io-v1 }
 
 Description
 :   SubjectRulesReview is a resource you can create to determine which actions another user can perform in a namespace
@@ -74,7 +74,7 @@ Type
     `array`
     ```
 
-### .status.rules\[\] { #_status_rules_2 }
+### .status.rules&#91;&#93; { #_status_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.

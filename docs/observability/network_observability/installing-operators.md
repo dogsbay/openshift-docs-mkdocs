@@ -16,17 +16,17 @@ If you only want to export flows to a Kafka consumer or IPFIX collector, or you 
 
 **Comparison of feature availability with and without Loki**
 
-|                                                                          | **With Loki** | **Without Loki** |
-| ------------------------------------------------------------------------ | ------------- | ---------------- |
-| **Exporters**                                                            | X             | X                |
-| **Multi-tenancy**                                                        | X             | X                |
-| **Complete filtering and aggregations capabilities** <sup>\[1\]</sup>    | X             |                  |
-| **Partial filtering and aggregations capabilities** <sup>\[2\]</sup>     | X             | X                |
-| **Flow-based metrics and dashboards**                                    | X             | X                |
-| **Traffic flows view overview** <sup>\[3\]</sup>                         | X             | X                |
-| **Traffic flows view table**                                             | X             |                  |
-| **Topology view**                                                        | X             | X                |
-| **OpenShift Container Platform console Network Traffic tab integration** | X             | X                |
+|                                                                             | **With Loki** | **Without Loki** |
+| --------------------------------------------------------------------------- | ------------- | ---------------- |
+| **Exporters**                                                               | X             | X                |
+| **Multi-tenancy**                                                           | X             | X                |
+| **Complete filtering and aggregations capabilities** <sup>&#91;1&#93;</sup> | X             |                  |
+| **Partial filtering and aggregations capabilities** <sup>&#91;2&#93;</sup>  | X             | X                |
+| **Flow-based metrics and dashboards**                                       | X             | X                |
+| **Traffic flows view overview** <sup>&#91;3&#93;</sup>                      | X             | X                |
+| **Traffic flows view table**                                                | X             |                  |
+| **Topology view**                                                           | X             | X                |
+| **OpenShift Container Platform console Network Traffic tab integration**    | X             | X                |
 
 1. Such as per pod.
 2. Such as per workload or namespace.

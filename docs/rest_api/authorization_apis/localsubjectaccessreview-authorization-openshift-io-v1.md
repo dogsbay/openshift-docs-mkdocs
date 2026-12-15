@@ -2,7 +2,7 @@
 title: "LocalSubjectAccessReview [authorization.openshift.io/v1]"
 ---
 
-# LocalSubjectAccessReview \[authorization.openshift.io/v1\] { #localsubjectaccessreview-authorization-openshift-io-v1 }
+# LocalSubjectAccessReview &#91;authorization.openshift.io/v1&#93; { #localsubjectaccessreview-authorization-openshift-io-v1 }
 
 Description
 :   LocalSubjectAccessReview is an object for requesting information about whether a user or group can perform an action in a particular namespace

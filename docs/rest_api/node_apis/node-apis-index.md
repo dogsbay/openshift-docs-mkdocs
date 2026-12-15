@@ -4,7 +4,7 @@ title: Node APIs
 
 # Node APIs { #node-apis }
 
-## Node \[v1\] { #_node_v1 }
+## Node &#91;v1&#93; { #_node_v1 }
 
 Description
 :   Node is a worker node in Kubernetes. Each node will have a unique identifier in the cache (i.e. in etcd).
@@ -14,7 +14,7 @@ Type
     `object`
     ```
 
-## PerformanceProfile \[performance.openshift.io/v2\] { #_performanceprofile_performance_openshift_iov2 }
+## PerformanceProfile &#91;performance.openshift.io/v2&#93; { #_performanceprofile_performance_openshift_iov2 }
 
 Description
 :   PerformanceProfile is the Schema for the performanceprofiles API
@@ -24,7 +24,7 @@ Type
     `object`
     ```
 
-## Profile \[tuned.openshift.io/v1\] { #_profile_tuned_openshift_iov1 }
+## Profile &#91;tuned.openshift.io/v1&#93; { #_profile_tuned_openshift_iov1 }
 
 Description
 :   Profile is a specification for a Profile resource.
@@ -34,7 +34,7 @@ Type
     `object`
     ```
 
-## RuntimeClass \[node.k8s.io/v1\] { #_runtimeclass_node_k8s_iov1 }
+## RuntimeClass &#91;node.k8s.io/v1&#93; { #_runtimeclass_node_k8s_iov1 }
 
 Description
 :   RuntimeClass defines a class of container runtime supported in the cluster. The RuntimeClass is used to determine which container runtime is used to run all containers in a pod. RuntimeClasses are manually defined by a user or cluster provisioner, and referenced in the PodSpec. The Kubelet is responsible for resolving the RuntimeClassName reference before running the pod.  For more details, see https://kubernetes.io/docs/concepts/containers/runtime-class/
@@ -44,7 +44,7 @@ Type
     `object`
     ```
 
-## Tuned \[tuned.openshift.io/v1\] { #_tuned_tuned_openshift_iov1 }
+## Tuned &#91;tuned.openshift.io/v1&#93; { #_tuned_tuned_openshift_iov1 }
 
 Description
 :   Tuned is a collection of rules that allows cluster-wide deployment of node-level sysctls and more flexibility to add custom tuning specified by user needs.  These rules are translated and passed to all containerized Tuned daemons running in the cluster in the format that the daemons understand. The responsibility for applying the node-level tuning then lies with the containerized Tuned daemons. More info: https://github.com/openshift/cluster-node-tuning-operator

@@ -122,4 +122,4 @@ As a result, if the client is continuously contacting the service, then the sess
 - [Logging network policy events](../network_security/logging-network-security.md#logging-network-security)
 - [Enabling multicast for a project](enabling-multicast.md#nw-ovn-kubernetes-enabling-multicast)
 - [Configuring IPsec encryption](../network_security/configuring-ipsec-ovn.md#configuring-ipsec-ovn)
-- \[Network [operator.openshift.io/v1\]](../../rest_api/operator_apis/network-operator-openshift-io-v1.md#network-operator-openshift-io-v1)
+- &#91;Network [operator.openshift.io/v1&#93;](../../rest_api/operator_apis/network-operator-openshift-io-v1.md#network-operator-openshift-io-v1)

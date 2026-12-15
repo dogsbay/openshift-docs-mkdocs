@@ -2,7 +2,7 @@
 title: "ClusterRole [rbac.authorization.k8s.io/v1]"
 ---
 
-# ClusterRole \[rbac.authorization.k8s.io/v1\] { #clusterrole-rbac-authorization-k8s-io-v1 }
+# ClusterRole &#91;rbac.authorization.k8s.io/v1&#93; { #clusterrole-rbac-authorization-k8s-io-v1 }
 
 Description
 :   ClusterRole is a cluster level, logical grouping of PolicyRules that can be referenced as a unit by a RoleBinding or ClusterRoleBinding.
@@ -47,7 +47,7 @@ Type
     `array`
     ```
 
-### .rules\[\] { #_rules_2 }
+### .rules&#91;&#93; { #_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.

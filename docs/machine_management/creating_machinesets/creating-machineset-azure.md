@@ -875,16 +875,16 @@ For example, you can configure these machines to use UEFI security features such
 
 **UEFI feature combination compatibility**
 
-| Secure Boot<sup>\[1\]</sup> | vTPM<sup>\[2\]</sup> | Valid configuration |
-| --------------------------- | -------------------- | ------------------- |
-| Enabled                     | Enabled              | Yes                 |
-| Enabled                     | Disabled             | Yes                 |
-| Enabled                     | Omitted              | Yes                 |
-| Disabled                    | Enabled              | Yes                 |
-| Omitted                     | Enabled              | Yes                 |
-| Disabled                    | Disabled             | No                  |
-| Omitted                     | Disabled             | No                  |
-| Omitted                     | Omitted              | No                  |
+| Secure Boot<sup>&#91;1&#93;</sup> | vTPM<sup>&#91;2&#93;</sup> | Valid configuration |
+| --------------------------------- | -------------------------- | ------------------- |
+| Enabled                           | Enabled                    | Yes                 |
+| Enabled                           | Disabled                   | Yes                 |
+| Enabled                           | Omitted                    | Yes                 |
+| Disabled                          | Enabled                    | Yes                 |
+| Omitted                           | Enabled                    | Yes                 |
+| Disabled                          | Disabled                   | No                  |
+| Omitted                           | Disabled                   | No                  |
+| Omitted                           | Omitted                    | No                  |
 
 1. Using the `secureBoot` field.
 2. Using the `virtualizedTrustedPlatformModule` field.
@@ -1137,12 +1137,12 @@ For more information, including limitations and suggested use cases for this Mic
     `<capacity_reservation_group>`
     :   Specifies the ID of the Capacity Reservation group that you want the machine set to deploy machines on.
 
-4. Save your changes and exit the object specification. tag::controlplane\[\]
+4. Save your changes and exit the object specification. tag::controlplane&#91;&#93;
 
     When you save an update to the control plane machine set, the Control Plane Machine Set Operator updates the control plane machines according to your configured update strategy.
 
     - For clusters that use the default `RollingUpdate` update strategy, the Operator automatically propagates the changes to your control plane configuration.
-    - For clusters that are configured to use the `OnDelete` update strategy, you must replace your control plane machines manually. end::controlplane\[\]
+    - For clusters that are configured to use the `OnDelete` update strategy, you must replace your control plane machines manually. end::controlplane&#91;&#93;
 
 **Verification**
 
@@ -1161,9 +1161,9 @@ For more information, including limitations and suggested use cases for this Mic
     end::controlplane[]
     ```
 
-    tag::compute\[\]
+    tag::compute&#91;&#93;
 
-    where `<machine_set_name>` is the name of the compute machine set. end::compute\[\]
+    where `<machine_set_name>` is the name of the compute machine set. end::compute&#91;&#93;
 
     In the output, verify that the characteristics of the listed machines match the parameters of your Capacity Reservation.
 

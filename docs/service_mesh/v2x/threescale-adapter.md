@@ -193,7 +193,7 @@ Follow this procedure to configure the 3scale integration settings.
 
 **Procedure**
 
-1. Navigate to **\[your_API_name\]** → **Integration**
+1. Navigate to **&#91;your_API_name&#93;** → **Integration**
 
 2. Click **Settings**.
 

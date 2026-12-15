@@ -840,7 +840,7 @@ Reference the router timeout configurations on the Ingress Controller. These set
 
 A `TimeUnits` value uses a number and a unit: `us` (microseconds), `ms` (milliseconds, default), `s` (seconds), `m` (minutes), `h` (hours), `d` (days).
 
-The regular expression is: \[1-9\]\[0-9\]\*(`us`|`ms`|`s`|`m`|`h`|`d`).
+The regular expression is: &#91;1-9&#93;&#91;0-9&#93;\*(`us`|`ms`|`s`|`m`|`h`|`d`).
 
 The following table lists `IngressController` CR fields and router environment variables:
 

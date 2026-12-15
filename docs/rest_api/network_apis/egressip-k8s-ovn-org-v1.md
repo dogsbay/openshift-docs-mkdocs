@@ -2,7 +2,7 @@
 title: "EgressIP [k8s.ovn.org/v1]"
 ---
 
-# EgressIP \[k8s.ovn.org/v1\] { #egressip-k8s-ovn-org-v1 }
+# EgressIP &#91;k8s.ovn.org/v1&#93; { #egressip-k8s-ovn-org-v1 }
 
 Description
 :   EgressIP is a CRD allowing the user to define a fixed source IP for all egress traffic originating from any pods which match the EgressIP resource according to its spec definition.
@@ -71,7 +71,7 @@ Type
     `array`
     ```
 
-### .spec.namespaceSelector.matchExpressions\[\] { #_spec_namespaceselector_matchexpressions_2 }
+### .spec.namespaceSelector.matchExpressions&#91;&#93; { #_spec_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -117,7 +117,7 @@ Type
     `array`
     ```
 
-### .spec.podSelector.matchExpressions\[\] { #_spec_podselector_matchexpressions_2 }
+### .spec.podSelector.matchExpressions&#91;&#93; { #_spec_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -165,7 +165,7 @@ Type
     `array`
     ```
 
-### .status.items\[\] { #_status_items_2 }
+### .status.items&#91;&#93; { #_status_items_2 }
 
 Description
 :   The per node status, for those egress IPs who have been assigned.

@@ -2,7 +2,7 @@
 title: "VolumeSnapshotClass [snapshot.storage.k8s.io/v1]"
 ---
 
-# VolumeSnapshotClass \[snapshot.storage.k8s.io/v1\] { #volumesnapshotclass-snapshot-storage-k8s-io-v1 }
+# VolumeSnapshotClass &#91;snapshot.storage.k8s.io/v1&#93; { #volumesnapshotclass-snapshot-storage-k8s-io-v1 }
 
 Description
 :   VolumeSnapshotClass specifies parameters that a underlying storage system uses when creating a volume snapshot. A specific VolumeSnapshotClass is used by specifying its name in a VolumeSnapshot object. VolumeSnapshotClasses are non-namespaced

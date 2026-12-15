@@ -200,18 +200,18 @@ Depending on your deployment method, the image-based upgrade requires the follow
 
 **Minimum software version of components**
 
-| Component                                             | Software version | Required                              |
-| ----------------------------------------------------- | ---------------- | ------------------------------------- |
-| Lifecycle Agent                                       | 4.16             | Yes                                   |
-| OADP Operator                                         | 1.4.1            | Yes                                   |
-| Managed cluster version                               | 4.14.13          | Yes                                   |
-| Hub cluster version                                   | 4.16             | No                                    |
-| RHACM                                                 | 2.10.2           | No                                    |
-| GitOps ZTP plugin                                     | 4.16             | Only for GitOps ZTP deployment method |
-| Red Hat OpenShift GitOps                              | 1.12             | Only for GitOps ZTP deployment method |
-| Topology Aware Lifecycle Manager (TALM)               | 4.16             | Only for GitOps ZTP deployment method |
-| Local Storage Operator <sup>\[1\]</sup>               | 4.14             | Yes                                   |
-| Logical Volume Manager (LVM) Storage <sup>\[1\]</sup> | 4.14.2           | Yes                                   |
+| Component                                                   | Software version | Required                              |
+| ----------------------------------------------------------- | ---------------- | ------------------------------------- |
+| Lifecycle Agent                                             | 4.16             | Yes                                   |
+| OADP Operator                                               | 1.4.1            | Yes                                   |
+| Managed cluster version                                     | 4.14.13          | Yes                                   |
+| Hub cluster version                                         | 4.16             | No                                    |
+| RHACM                                                       | 2.10.2           | No                                    |
+| GitOps ZTP plugin                                           | 4.16             | Only for GitOps ZTP deployment method |
+| Red Hat OpenShift GitOps                                    | 1.12             | Only for GitOps ZTP deployment method |
+| Topology Aware Lifecycle Manager (TALM)                     | 4.16             | Only for GitOps ZTP deployment method |
+| Local Storage Operator <sup>&#91;1&#93;</sup>               | 4.14             | Yes                                   |
+| Logical Volume Manager (LVM) Storage <sup>&#91;1&#93;</sup> | 4.14.2           | Yes                                   |
 
 1. The persistent storage must be provided by either the LVM Storage or the Local Storage Operator, not both.
 

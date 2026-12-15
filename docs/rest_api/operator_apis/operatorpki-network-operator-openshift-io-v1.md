@@ -2,7 +2,7 @@
 title: "OperatorPKI [network.operator.openshift.io/v1]"
 ---
 
-# OperatorPKI \[network.operator.openshift.io/v1\] { #operatorpki-network-operator-openshift-io-v1 }
+# OperatorPKI &#91;network.operator.openshift.io/v1&#93; { #operatorpki-network-operator-openshift-io-v1 }
 
 Description
 :   OperatorPKI is a simple certificate authority. It is not intended for external use - rather, it is internal to the network operator. The CNO creates a CA and a certificate signed by that CA. The certificate has both ClientAuth and ServerAuth extended usages enabled.

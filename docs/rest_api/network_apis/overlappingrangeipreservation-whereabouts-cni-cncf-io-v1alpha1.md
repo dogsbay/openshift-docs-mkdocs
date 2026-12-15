@@ -2,7 +2,7 @@
 title: "OverlappingRangeIPReservation [whereabouts.cni.cncf.io/v1alpha1]"
 ---
 
-# OverlappingRangeIPReservation \[whereabouts.cni.cncf.io/v1alpha1\] { #overlappingrangeipreservation-whereabouts-cni-cncf-io-v1alpha1 }
+# OverlappingRangeIPReservation &#91;whereabouts.cni.cncf.io/v1alpha1&#93; { #overlappingrangeipreservation-whereabouts-cni-cncf-io-v1alpha1 }
 
 Description
 :   OverlappingRangeIPReservation is the Schema for the OverlappingRangeIPReservations API

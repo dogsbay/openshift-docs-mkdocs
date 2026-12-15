@@ -2,7 +2,7 @@
 title: "CertificateSigningRequest [certificates.k8s.io/v1]"
 ---
 
-# CertificateSigningRequest \[certificates.k8s.io/v1\] { #certificatesigningrequest-certificates-k8s-io-v1 }
+# CertificateSigningRequest &#91;certificates.k8s.io/v1&#93; { #certificatesigningrequest-certificates-k8s-io-v1 }
 
 Description
 :   CertificateSigningRequest objects provide a mechanism to obtain x509 certificates by submitting a certificate signing request, and having it asynchronously approved and issued.
@@ -94,7 +94,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   CertificateSigningRequestCondition describes a condition of a CertificateSigningRequest object

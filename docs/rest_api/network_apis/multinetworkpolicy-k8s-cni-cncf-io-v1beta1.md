@@ -2,7 +2,7 @@
 title: "MultiNetworkPolicy [k8s.cni.cncf.io/v1beta1]"
 ---
 
-# MultiNetworkPolicy \[k8s.cni.cncf.io/v1beta1\] { #multinetworkpolicy-k8s-cni-cncf-io-v1beta1 }
+# MultiNetworkPolicy &#91;k8s.cni.cncf.io/v1beta1&#93; { #multinetworkpolicy-k8s-cni-cncf-io-v1beta1 }
 
 Description
 :   MultiNetworkPolicy is a CRD schema to provide NetworkPolicy mechanism for net-attach-def which is specified by the Network Plumbing Working Group. MultiNetworkPolicy is identical to Kubernetes NetworkPolicy, See: https://kubernetes.io/docs/concepts/services-networking/network-policies/ .
@@ -34,14 +34,14 @@ Type
 Required
 :   - `podSelector`
 
-| Property      | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| ------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `egress`      | `array`          | List of egress rules to be applied to the selected pods. Outgoing traffic is allowed if there are no NetworkPolicies selecting the pod (and cluster policy otherwise allows the traffic), OR if the traffic matches at least one egress rule across all of the NetworkPolicy objects whose podSelector matches the pod. If this field is empty then this NetworkPolicy limits all outgoing traffic (and serves solely to ensure that the pods it selects are isolated by default). This field is beta-level in 1.8                                                                                                                                                                                                                                                                          |
-| `egress[]`    | `object`         | NetworkPolicyEgressRule describes a particular set of traffic that is allowed out of pods matched by a NetworkPolicySpec’s podSelector. The traffic must match both ports and to. This type is beta-level in 1.8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| `ingress`     | `array`          | List of ingress rules to be applied to the selected pods. Traffic is allowed to a pod if there are no NetworkPolicies selecting the pod (and cluster policy otherwise allows the traffic), OR if the traffic source is the pod’s local node, OR if the traffic matches at least one ingress rule across all of the NetworkPolicy objects whose podSelector matches the pod. If this field is empty then this NetworkPolicy does not allow any traffic (and serves solely to ensure that the pods it selects are isolated by default)                                                                                                                                                                                                                                                        |
-| `ingress[]`   | `object`         | NetworkPolicyIngressRule describes a particular set of traffic that is allowed to the pods matched by a NetworkPolicySpec’s podSelector. The traffic must match both ports and from.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| `podSelector` | `object`         | This is a label selector which selects Pods. This field follows standard label selector semantics; if present but empty, it selects all pods.  If NamespaceSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects the Pods matching PodSelector in the policy’s own Namespace.                                                                                                                                                                                                                                                                                                                                                                                             |
-| `policyTypes` | `array (string)` | List of rule types that the NetworkPolicy relates to. Valid options are 'Ingress', 'Egress', or 'Ingress,Egress'. If this field is not specified, it will default based on the existence of Ingress or Egress rules; policies that contain an Egress section are assumed to affect Egress, and all policies (whether or not they contain an Ingress section) are assumed to affect Ingress. If you want to write an egress-only policy, you must explicitly specify policyTypes \[ 'Egress' \]. Likewise, if you want to write a policy that specifies that no egress is allowed, you must specify a policyTypes value that include 'Egress' (since such a policy would not include an Egress section and would otherwise default to just \[ 'Ingress' \]). This field is beta-level in 1.8 |
+| Property      | Type             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| ------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `egress`      | `array`          | List of egress rules to be applied to the selected pods. Outgoing traffic is allowed if there are no NetworkPolicies selecting the pod (and cluster policy otherwise allows the traffic), OR if the traffic matches at least one egress rule across all of the NetworkPolicy objects whose podSelector matches the pod. If this field is empty then this NetworkPolicy limits all outgoing traffic (and serves solely to ensure that the pods it selects are isolated by default). This field is beta-level in 1.8                                                                                                                                                                                                                                                                                      |
+| `egress[]`    | `object`         | NetworkPolicyEgressRule describes a particular set of traffic that is allowed out of pods matched by a NetworkPolicySpec’s podSelector. The traffic must match both ports and to. This type is beta-level in 1.8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| `ingress`     | `array`          | List of ingress rules to be applied to the selected pods. Traffic is allowed to a pod if there are no NetworkPolicies selecting the pod (and cluster policy otherwise allows the traffic), OR if the traffic source is the pod’s local node, OR if the traffic matches at least one ingress rule across all of the NetworkPolicy objects whose podSelector matches the pod. If this field is empty then this NetworkPolicy does not allow any traffic (and serves solely to ensure that the pods it selects are isolated by default)                                                                                                                                                                                                                                                                    |
+| `ingress[]`   | `object`         | NetworkPolicyIngressRule describes a particular set of traffic that is allowed to the pods matched by a NetworkPolicySpec’s podSelector. The traffic must match both ports and from.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| `podSelector` | `object`         | This is a label selector which selects Pods. This field follows standard label selector semantics; if present but empty, it selects all pods.  If NamespaceSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects the Pods matching PodSelector in the policy’s own Namespace.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `policyTypes` | `array (string)` | List of rule types that the NetworkPolicy relates to. Valid options are 'Ingress', 'Egress', or 'Ingress,Egress'. If this field is not specified, it will default based on the existence of Ingress or Egress rules; policies that contain an Egress section are assumed to affect Egress, and all policies (whether or not they contain an Ingress section) are assumed to affect Ingress. If you want to write an egress-only policy, you must explicitly specify policyTypes &#91; 'Egress' &#93;. Likewise, if you want to write a policy that specifies that no egress is allowed, you must specify a policyTypes value that include 'Egress' (since such a policy would not include an Egress section and would otherwise default to just &#91; 'Ingress' &#93;). This field is beta-level in 1.8 |
 
 ### .spec.egress { #_spec_egress }
 
@@ -53,7 +53,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\] { #_spec_egress_2 }
+### .spec.egress&#91;&#93; { #_spec_egress_2 }
 
 Description
 :   NetworkPolicyEgressRule describes a particular set of traffic that is allowed out of pods matched by a NetworkPolicySpec’s podSelector. The traffic must match both ports and to. This type is beta-level in 1.8
@@ -70,7 +70,7 @@ Type
 | `to`      | `array`  | List of destinations for outgoing traffic of pods selected for this rule. Items in this list are combined using a logical OR operation. If this field is empty or missing, this rule matches all destinations (traffic not restricted by destination). If this field is present and contains at least one item, this rule allows traffic only if the traffic matches at least one item in the to list. |
 | `to[]`    | `object` | NetworkPolicyPeer describes a peer to allow traffic from. Only certain combinations of fields are allowed                                                                                                                                                                                                                                                                                              |
 
-### .spec.egress\[\].ports { #_spec_egress_ports }
+### .spec.egress&#91;&#93;.ports { #_spec_egress_ports }
 
 Description
 :   List of destination ports for outgoing traffic. Each item in this list is combined using a logical OR. If this field is empty or missing, this rule matches all ports (traffic not restricted by port). If this field is present and contains at least one item, then this rule allows traffic only if the traffic matches at least one port in the list.
@@ -80,7 +80,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].ports\[\] { #_spec_egress_ports_2 }
+### .spec.egress&#91;&#93;.ports&#91;&#93; { #_spec_egress_ports_2 }
 
 Description
 :   NetworkPolicyPort describes a port to allow traffic on
@@ -96,7 +96,7 @@ Type
 | `port`     | `integer-or-string` | The port on the given protocol. This can either be a numerical or named port on a pod. If this field is not provided, this matches all port names and numbers.                                                                                                                      |
 | `protocol` | `string`            | The protocol (TCP, UDP, or SCTP) which traffic must match. If not specified, this field defaults to TCP.                                                                                                                                                                            |
 
-### .spec.egress\[\].to { #_spec_egress_to }
+### .spec.egress&#91;&#93;.to { #_spec_egress_to }
 
 Description
 :   List of destinations for outgoing traffic of pods selected for this rule. Items in this list are combined using a logical OR operation. If this field is empty or missing, this rule matches all destinations (traffic not restricted by destination). If this field is present and contains at least one item, this rule allows traffic only if the traffic matches at least one item in the to list.
@@ -106,7 +106,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\] { #_spec_egress_to_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93; { #_spec_egress_to_2 }
 
 Description
 :   NetworkPolicyPeer describes a peer to allow traffic from. Only certain combinations of fields are allowed
@@ -122,7 +122,7 @@ Type
 | `namespaceSelector` | `object` | Selects Namespaces using cluster-scoped labels. This field follows standard label selector semantics; if present but empty, it selects all namespaces.  If PodSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects all Pods in the Namespaces selected by NamespaceSelector. |
 | `podSelector`       | `object` | This is a label selector which selects Pods. This field follows standard label selector semantics; if present but empty, it selects all pods.  If NamespaceSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects the Pods matching PodSelector in the policy’s own Namespace. |
 
-### .spec.egress\[\].to\[\].ipBlock { #_spec_egress_to_ipblock }
+### .spec.egress&#91;&#93;.to&#91;&#93;.ipBlock { #_spec_egress_to_ipblock }
 
 Description
 :   IPBlock defines policy on a particular IPBlock. If this field is set then neither of the other fields can be.
@@ -140,7 +140,7 @@ Required
 | `cidr`   | `string`         | CIDR is a string representing the IP Block Valid examples are '192.168.1.1/24'                                                                                                  |
 | `except` | `array (string)` | Except is a slice of CIDRs that should not be included within an IP Block Valid examples are '192.168.1.1/24' Except values will be rejected if they are outside the CIDR range |
 
-### .spec.egress\[\].to\[\].namespaceSelector { #_spec_egress_to_namespaceselector }
+### .spec.egress&#91;&#93;.to&#91;&#93;.namespaceSelector { #_spec_egress_to_namespaceselector }
 
 Description
 :   Selects Namespaces using cluster-scoped labels. This field follows standard label selector semantics; if present but empty, it selects all namespaces. If PodSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects all Pods in the Namespaces selected by NamespaceSelector.
@@ -156,7 +156,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is 'key', the operator is 'In', and the values array contains only 'value'. The requirements are ANDed. |
 
-### .spec.egress\[\].to\[\].namespaceSelector.matchExpressions { #_spec_egress_to_namespaceselector_matchexpressions }
+### .spec.egress&#91;&#93;.to&#91;&#93;.namespaceSelector.matchExpressions { #_spec_egress_to_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -166,7 +166,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\].namespaceSelector.matchExpressions\[\] { #_spec_egress_to_namespaceselector_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93;.namespaceSelector.matchExpressions&#91;&#93; { #_spec_egress_to_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -186,7 +186,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.egress\[\].to\[\].podSelector { #_spec_egress_to_podselector }
+### .spec.egress&#91;&#93;.to&#91;&#93;.podSelector { #_spec_egress_to_podselector }
 
 Description
 :   This is a label selector which selects Pods. This field follows standard label selector semantics; if present but empty, it selects all pods. If NamespaceSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects the Pods matching PodSelector in the policy’s own Namespace.
@@ -202,7 +202,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is 'key', the operator is 'In', and the values array contains only 'value'. The requirements are ANDed. |
 
-### .spec.egress\[\].to\[\].podSelector.matchExpressions { #_spec_egress_to_podselector_matchexpressions }
+### .spec.egress&#91;&#93;.to&#91;&#93;.podSelector.matchExpressions { #_spec_egress_to_podselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -212,7 +212,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].to\[\].podSelector.matchExpressions\[\] { #_spec_egress_to_podselector_matchexpressions_2 }
+### .spec.egress&#91;&#93;.to&#91;&#93;.podSelector.matchExpressions&#91;&#93; { #_spec_egress_to_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -242,7 +242,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\] { #_spec_ingress_2 }
+### .spec.ingress&#91;&#93; { #_spec_ingress_2 }
 
 Description
 :   NetworkPolicyIngressRule describes a particular set of traffic that is allowed to the pods matched by a NetworkPolicySpec’s podSelector. The traffic must match both ports and from.
@@ -259,7 +259,7 @@ Type
 | `ports`   | `array`  | List of ports which should be made accessible on the pods selected for this rule. Each item in this list is combined using a logical OR. If this field is empty or missing, this rule matches all ports (traffic not restricted by port). If this field is present and contains at least one item, then this rule allows traffic only if the traffic matches at least one port in the list.          |
 | `ports[]` | `object` | NetworkPolicyPort describes a port to allow traffic on                                                                                                                                                                                                                                                                                                                                               |
 
-### .spec.ingress\[\].from { #_spec_ingress_from }
+### .spec.ingress&#91;&#93;.from { #_spec_ingress_from }
 
 Description
 :   List of sources which should be able to access the pods selected for this rule. Items in this list are combined using a logical OR operation. If this field is empty or missing, this rule matches all sources (traffic not restricted by source). If this field is present and contains at least one item, this rule allows traffic only if the traffic matches at least one item in the from list.
@@ -269,7 +269,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\] { #_spec_ingress_from_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93; { #_spec_ingress_from_2 }
 
 Description
 :   NetworkPolicyPeer describes a peer to allow traffic from. Only certain combinations of fields are allowed
@@ -285,7 +285,7 @@ Type
 | `namespaceSelector` | `object` | Selects Namespaces using cluster-scoped labels. This field follows standard label selector semantics; if present but empty, it selects all namespaces.  If PodSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects all Pods in the Namespaces selected by NamespaceSelector. |
 | `podSelector`       | `object` | This is a label selector which selects Pods. This field follows standard label selector semantics; if present but empty, it selects all pods.  If NamespaceSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects the Pods matching PodSelector in the policy’s own Namespace. |
 
-### .spec.ingress\[\].from\[\].ipBlock { #_spec_ingress_from_ipblock }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.ipBlock { #_spec_ingress_from_ipblock }
 
 Description
 :   IPBlock defines policy on a particular IPBlock. If this field is set then neither of the other fields can be.
@@ -303,7 +303,7 @@ Required
 | `cidr`   | `string`         | CIDR is a string representing the IP Block Valid examples are '192.168.1.1/24'                                                                                                  |
 | `except` | `array (string)` | Except is a slice of CIDRs that should not be included within an IP Block Valid examples are '192.168.1.1/24' Except values will be rejected if they are outside the CIDR range |
 
-### .spec.ingress\[\].from\[\].namespaceSelector { #_spec_ingress_from_namespaceselector }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.namespaceSelector { #_spec_ingress_from_namespaceselector }
 
 Description
 :   Selects Namespaces using cluster-scoped labels. This field follows standard label selector semantics; if present but empty, it selects all namespaces. If PodSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects all Pods in the Namespaces selected by NamespaceSelector.
@@ -319,7 +319,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is 'key', the operator is 'In', and the values array contains only 'value'. The requirements are ANDed. |
 
-### .spec.ingress\[\].from\[\].namespaceSelector.matchExpressions { #_spec_ingress_from_namespaceselector_matchexpressions }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.namespaceSelector.matchExpressions { #_spec_ingress_from_namespaceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -329,7 +329,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\].namespaceSelector.matchExpressions\[\] { #_spec_ingress_from_namespaceselector_matchexpressions_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.namespaceSelector.matchExpressions&#91;&#93; { #_spec_ingress_from_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -349,7 +349,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.ingress\[\].from\[\].podSelector { #_spec_ingress_from_podselector }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.podSelector { #_spec_ingress_from_podselector }
 
 Description
 :   This is a label selector which selects Pods. This field follows standard label selector semantics; if present but empty, it selects all pods. If NamespaceSelector is also set, then the NetworkPolicyPeer as a whole selects the Pods matching PodSelector in the Namespaces selected by NamespaceSelector. Otherwise it selects the Pods matching PodSelector in the policy’s own Namespace.
@@ -365,7 +365,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is 'key', the operator is 'In', and the values array contains only 'value'. The requirements are ANDed. |
 
-### .spec.ingress\[\].from\[\].podSelector.matchExpressions { #_spec_ingress_from_podselector_matchexpressions }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.podSelector.matchExpressions { #_spec_ingress_from_podselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -375,7 +375,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].from\[\].podSelector.matchExpressions\[\] { #_spec_ingress_from_podselector_matchexpressions_2 }
+### .spec.ingress&#91;&#93;.from&#91;&#93;.podSelector.matchExpressions&#91;&#93; { #_spec_ingress_from_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -395,7 +395,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.ingress\[\].ports { #_spec_ingress_ports }
+### .spec.ingress&#91;&#93;.ports { #_spec_ingress_ports }
 
 Description
 :   List of ports which should be made accessible on the pods selected for this rule. Each item in this list is combined using a logical OR. If this field is empty or missing, this rule matches all ports (traffic not restricted by port). If this field is present and contains at least one item, then this rule allows traffic only if the traffic matches at least one port in the list.
@@ -405,7 +405,7 @@ Type
     `array`
     ```
 
-### .spec.ingress\[\].ports\[\] { #_spec_ingress_ports_2 }
+### .spec.ingress&#91;&#93;.ports&#91;&#93; { #_spec_ingress_ports_2 }
 
 Description
 :   NetworkPolicyPort describes a port to allow traffic on
@@ -447,7 +447,7 @@ Type
     `array`
     ```
 
-### .spec.podSelector.matchExpressions\[\] { #_spec_podselector_matchexpressions_2 }
+### .spec.podSelector.matchExpressions&#91;&#93; { #_spec_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.

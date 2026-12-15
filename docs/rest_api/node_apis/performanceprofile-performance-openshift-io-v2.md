@@ -2,7 +2,7 @@
 title: "PerformanceProfile [performance.openshift.io/v2]"
 ---
 
-# PerformanceProfile \[performance.openshift.io/v2\] { #performanceprofile-performance-openshift-io-v2 }
+# PerformanceProfile &#91;performance.openshift.io/v2&#93; { #performanceprofile-performance-openshift-io-v2 }
 
 Description
 :   PerformanceProfile is the Schema for the performanceprofiles API
@@ -115,7 +115,7 @@ Type
     `array`
     ```
 
-### .spec.hugepages.pages\[\] { #_spec_hugepages_pages_2 }
+### .spec.hugepages.pages&#91;&#93; { #_spec_hugepages_pages_2 }
 
 Description
 :   HugePage defines the number of allocated huge pages of the specific size.
@@ -157,7 +157,7 @@ Type
     `array`
     ```
 
-### .spec.net.devices\[\] { #_spec_net_devices_2 }
+### .spec.net.devices&#91;&#93; { #_spec_net_devices_2 }
 
 Description
 :   Device defines a way to represent a network device in several options: device name, vendor ID, model ID, PCI path and MAC address
@@ -245,7 +245,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition represents the state of the operator’s reconciliation functionality.

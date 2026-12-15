@@ -2,7 +2,7 @@
 title: "MachineConfig [machineconfiguration.openshift.io/v1]"
 ---
 
-# MachineConfig \[machineconfiguration.openshift.io/v1\] { #machineconfig-machineconfiguration-openshift-io-v1 }
+# MachineConfig &#91;machineconfiguration.openshift.io/v1&#93; { #machineconfig-machineconfiguration-openshift-io-v1 }
 
 Description
 :   MachineConfig defines the configuration for a machine

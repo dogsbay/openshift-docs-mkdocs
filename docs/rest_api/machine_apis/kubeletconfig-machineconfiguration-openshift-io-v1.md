@@ -2,7 +2,7 @@
 title: "KubeletConfig [machineconfiguration.openshift.io/v1]"
 ---
 
-# KubeletConfig \[machineconfiguration.openshift.io/v1\] { #kubeletconfig-machineconfiguration-openshift-io-v1 }
+# KubeletConfig &#91;machineconfiguration.openshift.io/v1&#93; { #kubeletconfig-machineconfiguration-openshift-io-v1 }
 
 Description
 :   KubeletConfig describes a customized Kubelet configuration.
@@ -71,7 +71,7 @@ Type
     `array`
     ```
 
-### .spec.machineConfigPoolSelector.matchExpressions\[\] { #_spec_machineconfigpoolselector_matchexpressions_2 }
+### .spec.machineConfigPoolSelector.matchExpressions&#91;&#93; { #_spec_machineconfigpoolselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -135,7 +135,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   KubeletConfigCondition defines the state of the KubeletConfig

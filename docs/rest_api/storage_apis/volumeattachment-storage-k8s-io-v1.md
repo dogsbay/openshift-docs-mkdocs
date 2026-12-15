@@ -2,7 +2,7 @@
 title: "VolumeAttachment [storage.k8s.io/v1]"
 ---
 
-# VolumeAttachment \[storage.k8s.io/v1\] { #volumeattachment-storage-k8s-io-v1 }
+# VolumeAttachment &#91;storage.k8s.io/v1&#93; { #volumeattachment-storage-k8s-io-v1 }
 
 Description
 :   VolumeAttachment captures the intent to attach or detach the specified volume to/from the specified node.

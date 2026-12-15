@@ -309,12 +309,12 @@ To persist these parameters during boot, the `ai.ip_cfg_override=1` parameter is
 
 The following table lists the network devices that are supported on each hypervisor for the network configuration override functionality:
 
-| Network device                             | z/VM                       | KVM                             | LPAR Classic   | LPAR Dynamic Partition Manager (DPM) |
-| ------------------------------------------ | -------------------------- | ------------------------------- | -------------- | ------------------------------------ |
-| Virtual Switch                             | Supported <sup>\[1\]</sup> | Not applicable <sup>\[2\]</sup> | Not applicable | Not applicable                       |
-| Direct attached Open Systems Adapter (OSA) | Supported                  | Not required <sup>\[3\]</sup>   | Supported      | Not required                         |
-| RDMA over Converged Ethernet (RoCE)        | Not required               | Not required                    | Not required   | Not required                         |
-| HiperSockets                               | Supported                  | Not required                    | Supported      | Not required                         |
+| Network device                             | z/VM                             | KVM                                   | LPAR Classic   | LPAR Dynamic Partition Manager (DPM) |
+| ------------------------------------------ | -------------------------------- | ------------------------------------- | -------------- | ------------------------------------ |
+| Virtual Switch                             | Supported <sup>&#91;1&#93;</sup> | Not applicable <sup>&#91;2&#93;</sup> | Not applicable | Not applicable                       |
+| Direct attached Open Systems Adapter (OSA) | Supported                        | Not required <sup>&#91;3&#93;</sup>   | Supported      | Not required                         |
+| RDMA over Converged Ethernet (RoCE)        | Not required                     | Not required                          | Not required   | Not required                         |
+| HiperSockets                               | Supported                        | Not required                          | Supported      | Not required                         |
 
 1. Supported: When the `ai.ip_cfg_override` parameter is required for the installation procedure.
 2. Not Applicable: When a network card is not applicable to be used on the hypervisor.

@@ -2,7 +2,7 @@
 title: "OAuthClientAuthorization [oauth.openshift.io/v1]"
 ---
 
-# OAuthClientAuthorization \[oauth.openshift.io/v1\] { #oauthclientauthorization-oauth-openshift-io-v1 }
+# OAuthClientAuthorization &#91;oauth.openshift.io/v1&#93; { #oauthclientauthorization-oauth-openshift-io-v1 }
 
 Description
 :   OAuthClientAuthorization describes an authorization created by an OAuth client

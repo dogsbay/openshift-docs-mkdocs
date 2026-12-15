@@ -2,7 +2,7 @@
 title: "LimitRange [v1]"
 ---
 
-# LimitRange \[v1\] { #limitrange-v1 }
+# LimitRange &#91;v1&#93; { #limitrange-v1 }
 
 Description
 :   LimitRange sets resource usage limits for each kind of resource in a Namespace.
@@ -49,7 +49,7 @@ Type
     `array`
     ```
 
-### .spec.limits\[\] { #_spec_limits_2 }
+### .spec.limits&#91;&#93; { #_spec_limits_2 }
 
 Description
 :   LimitRangeItem defines a min/max usage limit for any resource that matches on kind.

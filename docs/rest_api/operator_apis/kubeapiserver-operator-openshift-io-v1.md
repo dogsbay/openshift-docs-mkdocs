@@ -2,7 +2,7 @@
 title: "KubeAPIServer [operator.openshift.io/v1]"
 ---
 
-# KubeAPIServer \[operator.openshift.io/v1\] { #kubeapiserver-operator-openshift-io-v1 }
+# KubeAPIServer &#91;operator.openshift.io/v1&#93; { #kubeapiserver-operator-openshift-io-v1 }
 
 Description
 :   KubeAPIServer provides information to configure an operator to manage kube-apiserver.
@@ -85,7 +85,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -118,7 +118,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.
@@ -153,7 +153,7 @@ Type
     `array`
     ```
 
-### .status.nodeStatuses\[\] { #_status_nodestatuses_2 }
+### .status.nodeStatuses&#91;&#93; { #_status_nodestatuses_2 }
 
 Description
 :   NodeStatus provides information about the current state of a particular node managed by this operator.
@@ -188,7 +188,7 @@ Type
     `array`
     ```
 
-### .status.serviceAccountIssuers\[\] { #_status_serviceaccountissuers_2 }
+### .status.serviceAccountIssuers&#91;&#93; { #_status_serviceaccountissuers_2 }
 
 Description
 

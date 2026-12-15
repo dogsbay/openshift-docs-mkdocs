@@ -2,7 +2,7 @@
 title: "EgressService [k8s.ovn.org/v1]"
 ---
 
-# EgressService \[k8s.ovn.org/v1\] { #egressservice-k8s-ovn-org-v1 }
+# EgressService &#91;k8s.ovn.org/v1&#93; { #egressservice-k8s-ovn-org-v1 }
 
 Description
 :   EgressService is a CRD that allows the user to request that the source IP of egress packets originating from all of the pods that are endpoints of the corresponding LoadBalancer Service would be its ingress IP. In addition, it allows the user to request that egress packets originating from all of the pods that are endpoints of the LoadBalancer service would use a different network than the main one.
@@ -64,7 +64,7 @@ Type
     `array`
     ```
 
-### .spec.nodeSelector.matchExpressions\[\] { #_spec_nodeselector_matchexpressions_2 }
+### .spec.nodeSelector.matchExpressions&#91;&#93; { #_spec_nodeselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.

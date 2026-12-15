@@ -2,7 +2,7 @@
 title: "ClusterOperator [config.openshift.io/v1]"
 ---
 
-# ClusterOperator \[config.openshift.io/v1\] { #clusteroperator-config-openshift-io-v1 }
+# ClusterOperator &#91;config.openshift.io/v1&#93; { #clusteroperator-config-openshift-io-v1 }
 
 Description
 :   ClusterOperator holds the status of a core or optional OpenShift component managed by the Cluster Version Operator (CVO). This object is used by operators to convey their state to the rest of the cluster. Compatibility level 1: Stable within a major release for a minimum of 12 months or 3 minor releases (whichever is longer).
@@ -65,7 +65,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ClusterOperatorStatusCondition represents the state of the operator’s managed and monitored components.
@@ -102,7 +102,7 @@ Type
     `array`
     ```
 
-### .status.relatedObjects\[\] { #_status_relatedobjects_2 }
+### .status.relatedObjects&#91;&#93; { #_status_relatedobjects_2 }
 
 Description
 :   ObjectReference contains enough information to let you inspect or modify the referred object.
@@ -134,7 +134,7 @@ Type
     `array`
     ```
 
-### .status.versions\[\] { #_status_versions_2 }
+### .status.versions&#91;&#93; { #_status_versions_2 }
 
 Description
 

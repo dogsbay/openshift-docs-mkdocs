@@ -2,7 +2,7 @@
 title: "AlertmanagerConfig [monitoring.coreos.com/v1beta1]"
 ---
 
-# AlertmanagerConfig \[monitoring.coreos.com/v1beta1\] { #alertmanagerconfig-monitoring-coreos-com-v1beta1 }
+# AlertmanagerConfig &#91;monitoring.coreos.com/v1beta1&#93; { #alertmanagerconfig-monitoring-coreos-com-v1beta1 }
 
 Description
 :   The `AlertmanagerConfig` custom resource definition (CRD) defines how `Alertmanager` objects process Prometheus alerts. It allows to specify alert grouping and routing, notification receivers and inhibition rules.
@@ -57,7 +57,7 @@ Type
     `array`
     ```
 
-### .spec.inhibitRules\[\] { #_spec_inhibitrules_2 }
+### .spec.inhibitRules&#91;&#93; { #_spec_inhibitrules_2 }
 
 Description
 :   InhibitRule defines an inhibition rule that allows to mute alerts when other alerts are already firing. See https://prometheus.io/docs/alerting/latest/configuration/#inhibit_rule
@@ -75,7 +75,7 @@ Type
 | `targetMatch`   | `array`          | targetMatch defines matchers that have to be fulfilled in the alerts to be muted. The operator enforces that the alert matches the resource’s namespace. When these conditions are met, matching alerts will be inhibited (silenced).                     |
 | `targetMatch[]` | `object`         | Matcher defines how to match on alert’s labels.                                                                                                                                                                                                           |
 
-### .spec.inhibitRules\[\].sourceMatch { #_spec_inhibitrules_sourcematch }
+### .spec.inhibitRules&#91;&#93;.sourceMatch { #_spec_inhibitrules_sourcematch }
 
 Description
 :   sourceMatch defines matchers for which one or more alerts have to exist for the inhibition to take effect. The operator enforces that the alert matches the resource’s namespace. These are the "trigger" alerts that cause other alerts to be inhibited.
@@ -85,7 +85,7 @@ Type
     `array`
     ```
 
-### .spec.inhibitRules\[\].sourceMatch\[\] { #_spec_inhibitrules_sourcematch_2 }
+### .spec.inhibitRules&#91;&#93;.sourceMatch&#91;&#93; { #_spec_inhibitrules_sourcematch_2 }
 
 Description
 :   Matcher defines how to match on alert’s labels.
@@ -104,7 +104,7 @@ Required
 | `name`      | `string` | name defines the label to match. This specifies which alert label should be evaluated.                                                                                                                                            |
 | `value`     | `string` | value defines the label value to match. This is the expected value for the specified label.                                                                                                                                       |
 
-### .spec.inhibitRules\[\].targetMatch { #_spec_inhibitrules_targetmatch }
+### .spec.inhibitRules&#91;&#93;.targetMatch { #_spec_inhibitrules_targetmatch }
 
 Description
 :   targetMatch defines matchers that have to be fulfilled in the alerts to be muted. The operator enforces that the alert matches the resource’s namespace. When these conditions are met, matching alerts will be inhibited (silenced).
@@ -114,7 +114,7 @@ Type
     `array`
     ```
 
-### .spec.inhibitRules\[\].targetMatch\[\] { #_spec_inhibitrules_targetmatch_2 }
+### .spec.inhibitRules&#91;&#93;.targetMatch&#91;&#93; { #_spec_inhibitrules_targetmatch_2 }
 
 Description
 :   Matcher defines how to match on alert’s labels.
@@ -143,7 +143,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\] { #_spec_receivers_2 }
+### .spec.receivers&#91;&#93; { #_spec_receivers_2 }
 
 Description
 :   Receiver defines one or more notification integrations.
@@ -190,7 +190,7 @@ Required
 | `wechatConfigs`       | `array`  | wechatConfigs defines the list of WeChat configurations.                                                                                                                                                                                               |
 | `wechatConfigs[]`     | `object` | WeChatConfig configures notifications via WeChat. See https://prometheus.io/docs/alerting/latest/configuration/#wechat_config                                                                                                                          |
 
-### .spec.receivers\[\].discordConfigs { #_spec_receivers_discordconfigs }
+### .spec.receivers&#91;&#93;.discordConfigs { #_spec_receivers_discordconfigs }
 
 Description
 :   discordConfigs defines the list of Discord configurations.
@@ -200,7 +200,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].discordConfigs\[\] { #_spec_receivers_discordconfigs_2 }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93; { #_spec_receivers_discordconfigs_2 }
 
 Description
 :   DiscordConfig configures notifications via Discord. See https://prometheus.io/docs/alerting/latest/configuration/#discord_config
@@ -224,7 +224,7 @@ Required
 | `title`        | `string`  | title defines the template of the message’s title.                                                                                                                                              |
 | `username`     | `string`  | username defines the username of the message sender.                                                                                                                                            |
 
-### .spec.receivers\[\].discordConfigs\[\].apiURL { #_spec_receivers_discordconfigs_apiurl }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.apiURL { #_spec_receivers_discordconfigs_apiurl }
 
 Description
 :   apiURL defines the secret’s key that contains the Discord webhook URL. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -243,7 +243,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig { #_spec_receivers_discordconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig { #_spec_receivers_discordconfigs_httpconfig }
 
 Description
 :   httpConfig defines HTTP client configuration.
@@ -270,7 +270,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.authorization { #_spec_receivers_discordconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_discordconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -285,7 +285,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_discordconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_discordconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -304,7 +304,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.basicAuth { #_spec_receivers_discordconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_discordconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -319,7 +319,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_discordconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_discordconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -338,7 +338,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_discordconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_discordconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -357,7 +357,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_discordconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_discordconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -376,7 +376,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2 { #_spec_receivers_discordconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_discordconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -406,7 +406,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -421,7 +421,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -440,7 +440,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -459,7 +459,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_discordconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -478,7 +478,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_discordconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_discordconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -490,7 +490,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_discordconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_discordconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -499,7 +499,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_discordconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_discordconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -518,7 +518,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -538,7 +538,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -553,7 +553,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -572,7 +572,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -591,7 +591,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -606,7 +606,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -625,7 +625,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -644,7 +644,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_discordconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -663,7 +663,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_discordconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_discordconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -675,7 +675,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_discordconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_discordconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -684,7 +684,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_discordconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_discordconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -703,7 +703,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_discordconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_discordconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -723,7 +723,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -738,7 +738,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -757,7 +757,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -776,7 +776,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -791,7 +791,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -810,7 +810,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -829,7 +829,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].discordConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.discordConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_discordconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -848,7 +848,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].emailConfigs { #_spec_receivers_emailconfigs }
+### .spec.receivers&#91;&#93;.emailConfigs { #_spec_receivers_emailconfigs }
 
 Description
 :   emailConfigs defines the list of Email configurations.
@@ -858,7 +858,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].emailConfigs\[\] { #_spec_receivers_emailconfigs_2 }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93; { #_spec_receivers_emailconfigs_2 }
 
 Description
 :   EmailConfig configures notifications via Email.
@@ -887,7 +887,7 @@ Type
 | `tlsConfig`        | `object`  | tlsConfig defines the TLS configuration for SMTP connections. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                                                                                                                                                  |
 | `to`               | `string`  | to defines the email address to send notifications to. This is the recipient address for alert notifications.                                                                                                                                                                                                                                                                                    |
 
-### .spec.receivers\[\].emailConfigs\[\].authPassword { #_spec_receivers_emailconfigs_authpassword }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.authPassword { #_spec_receivers_emailconfigs_authpassword }
 
 Description
 :   authPassword defines the secret’s key that contains the password to use for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -906,7 +906,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].emailConfigs\[\].authSecret { #_spec_receivers_emailconfigs_authsecret }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.authSecret { #_spec_receivers_emailconfigs_authsecret }
 
 Description
 :   authSecret defines the secret’s key that contains the CRAM-MD5 secret. This is used for CRAM-MD5 authentication mechanism. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -925,7 +925,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].emailConfigs\[\].headers { #_spec_receivers_emailconfigs_headers }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.headers { #_spec_receivers_emailconfigs_headers }
 
 Description
 :   headers defines additional email header key/value pairs. These override any headers previously set by the notification implementation.
@@ -935,7 +935,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].emailConfigs\[\].headers\[\] { #_spec_receivers_emailconfigs_headers_2 }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.headers&#91;&#93; { #_spec_receivers_emailconfigs_headers_2 }
 
 Description
 :   KeyValue defines a (key, value) tuple.
@@ -954,7 +954,7 @@ Required
 | `key`    | `string` | key defines the key of the tuple. This is the identifier or name part of the key-value pair. |
 | `value`  | `string` | value defines the value of the tuple. This is the data or content associated with the key.   |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig { #_spec_receivers_emailconfigs_tlsconfig }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig { #_spec_receivers_emailconfigs_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for SMTP connections. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -974,7 +974,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.ca { #_spec_receivers_emailconfigs_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.ca { #_spec_receivers_emailconfigs_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -989,7 +989,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.ca.configMap { #_spec_receivers_emailconfigs_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.ca.configMap { #_spec_receivers_emailconfigs_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1008,7 +1008,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.ca.secret { #_spec_receivers_emailconfigs_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.ca.secret { #_spec_receivers_emailconfigs_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1027,7 +1027,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.cert { #_spec_receivers_emailconfigs_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.cert { #_spec_receivers_emailconfigs_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -1042,7 +1042,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.cert.configMap { #_spec_receivers_emailconfigs_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.cert.configMap { #_spec_receivers_emailconfigs_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1061,7 +1061,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.cert.secret { #_spec_receivers_emailconfigs_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.cert.secret { #_spec_receivers_emailconfigs_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1080,7 +1080,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].emailConfigs\[\].tlsConfig.keySecret { #_spec_receivers_emailconfigs_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.emailConfigs&#91;&#93;.tlsConfig.keySecret { #_spec_receivers_emailconfigs_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -1099,7 +1099,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs { #_spec_receivers_msteamsconfigs }
+### .spec.receivers&#91;&#93;.msteamsConfigs { #_spec_receivers_msteamsconfigs }
 
 Description
 :   msteamsConfigs defines the list of MSTeams configurations. It requires Alertmanager >= 0.26.0.
@@ -1109,7 +1109,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].msteamsConfigs\[\] { #_spec_receivers_msteamsconfigs_2 }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93; { #_spec_receivers_msteamsconfigs_2 }
 
 Description
 :   MSTeamsConfig configures notifications via Microsoft Teams. It requires Alertmanager >= 0.26.0.
@@ -1131,7 +1131,7 @@ Required
 | `title`        | `string`  | title defines the message title template for Teams notifications. This appears as the main heading of the Teams message card.                                                         |
 | `webhookUrl`   | `object`  | webhookUrl defines the MSTeams webhook URL for sending notifications. This is the incoming webhook URL configured in your Teams channel.                                              |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig { #_spec_receivers_msteamsconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig { #_spec_receivers_msteamsconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for Teams webhook requests.
@@ -1158,7 +1158,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.authorization { #_spec_receivers_msteamsconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_msteamsconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -1173,7 +1173,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_msteamsconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_msteamsconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -1192,7 +1192,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.basicAuth { #_spec_receivers_msteamsconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_msteamsconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -1207,7 +1207,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_msteamsconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_msteamsconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -1226,7 +1226,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_msteamsconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_msteamsconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -1245,7 +1245,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_msteamsconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_msteamsconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -1264,7 +1264,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2 { #_spec_receivers_msteamsconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_msteamsconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -1294,7 +1294,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -1309,7 +1309,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1328,7 +1328,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1347,7 +1347,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -1366,7 +1366,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -1378,7 +1378,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -1387,7 +1387,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -1406,7 +1406,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -1426,7 +1426,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -1441,7 +1441,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1460,7 +1460,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1479,7 +1479,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -1494,7 +1494,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1513,7 +1513,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1532,7 +1532,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_msteamsconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -1551,7 +1551,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_msteamsconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_msteamsconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -1563,7 +1563,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_msteamsconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_msteamsconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -1572,7 +1572,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_msteamsconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_msteamsconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -1591,7 +1591,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -1611,7 +1611,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -1626,7 +1626,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1645,7 +1645,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1664,7 +1664,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -1679,7 +1679,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1698,7 +1698,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1717,7 +1717,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_msteamsconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -1736,7 +1736,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsConfigs\[\].webhookUrl { #_spec_receivers_msteamsconfigs_webhookurl }
+### .spec.receivers&#91;&#93;.msteamsConfigs&#91;&#93;.webhookUrl { #_spec_receivers_msteamsconfigs_webhookurl }
 
 Description
 :   webhookUrl defines the MSTeams webhook URL for sending notifications. This is the incoming webhook URL configured in your Teams channel.
@@ -1755,7 +1755,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs { #_spec_receivers_msteamsv2configs }
+### .spec.receivers&#91;&#93;.msteamsv2Configs { #_spec_receivers_msteamsv2configs }
 
 Description
 :   msteamsv2Configs defines the list of MSTeamsV2 configurations. It requires Alertmanager >= 0.28.0.
@@ -1765,7 +1765,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].msteamsv2Configs\[\] { #_spec_receivers_msteamsv2configs_2 }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93; { #_spec_receivers_msteamsv2configs_2 }
 
 Description
 :   MSTeamsV2Config configures notifications via Microsoft Teams using the new message format with adaptive cards as required by flows. See https://prometheus.io/docs/alerting/latest/configuration/#msteamsv2_config It requires Alertmanager >= 0.28.0.
@@ -1783,7 +1783,7 @@ Type
 | `title`        | `string`  | title defines the message title template for adaptive card notifications. This appears as the main heading in the Teams adaptive card.                                  |
 | `webhookURL`   | `object`  | webhookURL defines the MSTeams incoming webhook URL for adaptive card notifications. This webhook must support the newer adaptive cards format required by Teams flows. |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig { #_spec_receivers_msteamsv2configs_httpconfig }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig { #_spec_receivers_msteamsv2configs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for Teams webhook requests.
@@ -1810,7 +1810,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.authorization { #_spec_receivers_msteamsv2configs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.authorization { #_spec_receivers_msteamsv2configs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -1825,7 +1825,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.authorization.credentials { #_spec_receivers_msteamsv2configs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_msteamsv2configs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -1844,7 +1844,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.basicAuth { #_spec_receivers_msteamsv2configs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_msteamsv2configs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -1859,7 +1859,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.basicAuth.password { #_spec_receivers_msteamsv2configs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_msteamsv2configs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -1878,7 +1878,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.basicAuth.username { #_spec_receivers_msteamsv2configs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_msteamsv2configs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -1897,7 +1897,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_msteamsv2configs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_msteamsv2configs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -1916,7 +1916,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2 { #_spec_receivers_msteamsv2configs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_msteamsv2configs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -1946,7 +1946,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.clientId { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -1961,7 +1961,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -1980,7 +1980,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -1999,7 +1999,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -2018,7 +2018,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -2030,7 +2030,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -2039,7 +2039,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -2058,7 +2058,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -2078,7 +2078,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -2093,7 +2093,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2112,7 +2112,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2131,7 +2131,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -2146,7 +2146,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2165,7 +2165,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2184,7 +2184,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_msteamsv2configs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -2203,7 +2203,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_msteamsv2configs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_msteamsv2configs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -2215,7 +2215,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_msteamsv2configs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_msteamsv2configs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -2224,7 +2224,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_msteamsv2configs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_msteamsv2configs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -2243,7 +2243,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -2263,7 +2263,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -2278,7 +2278,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2297,7 +2297,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2316,7 +2316,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -2331,7 +2331,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2350,7 +2350,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2369,7 +2369,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_msteamsv2configs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -2388,7 +2388,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].msteamsv2Configs\[\].webhookURL { #_spec_receivers_msteamsv2configs_webhookurl }
+### .spec.receivers&#91;&#93;.msteamsv2Configs&#91;&#93;.webhookURL { #_spec_receivers_msteamsv2configs_webhookurl }
 
 Description
 :   webhookURL defines the MSTeams incoming webhook URL for adaptive card notifications. This webhook must support the newer adaptive cards format required by Teams flows.
@@ -2407,7 +2407,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs { #_spec_receivers_opsgenieconfigs }
+### .spec.receivers&#91;&#93;.opsgenieConfigs { #_spec_receivers_opsgenieconfigs }
 
 Description
 :   opsgenieConfigs defines the list of OpsGenie configurations.
@@ -2417,7 +2417,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\] { #_spec_receivers_opsgenieconfigs_2 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93; { #_spec_receivers_opsgenieconfigs_2 }
 
 Description
 :   OpsGenieConfig configures notifications via OpsGenie. See https://prometheus.io/docs/alerting/latest/configuration/#opsgenie_config
@@ -2446,7 +2446,7 @@ Type
 | `source`       | `string`  | source defines the backlink to the sender of the notification. This helps identify where the alert originated from.                                                                          |
 | `tags`         | `string`  | tags defines a comma separated list of tags attached to the notifications. These help categorize and filter alerts within OpsGenie.                                                          |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].apiKey { #_spec_receivers_opsgenieconfigs_apikey }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.apiKey { #_spec_receivers_opsgenieconfigs_apikey }
 
 Description
 :   apiKey defines the secret’s key that contains the OpsGenie API key. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -2465,7 +2465,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].details { #_spec_receivers_opsgenieconfigs_details }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.details { #_spec_receivers_opsgenieconfigs_details }
 
 Description
 :   details defines a set of arbitrary key/value pairs that provide further detail about the incident. These appear as additional fields in the OpsGenie alert.
@@ -2475,7 +2475,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\].details\[\] { #_spec_receivers_opsgenieconfigs_details_2 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.details&#91;&#93; { #_spec_receivers_opsgenieconfigs_details_2 }
 
 Description
 :   KeyValue defines a (key, value) tuple.
@@ -2494,7 +2494,7 @@ Required
 | `key`    | `string` | key defines the key of the tuple. This is the identifier or name part of the key-value pair. |
 | `value`  | `string` | value defines the value of the tuple. This is the data or content associated with the key.   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig { #_spec_receivers_opsgenieconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig { #_spec_receivers_opsgenieconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for OpsGenie API requests.
@@ -2521,7 +2521,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.authorization { #_spec_receivers_opsgenieconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_opsgenieconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -2536,7 +2536,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_opsgenieconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_opsgenieconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -2555,7 +2555,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.basicAuth { #_spec_receivers_opsgenieconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_opsgenieconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -2570,7 +2570,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_opsgenieconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_opsgenieconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -2589,7 +2589,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_opsgenieconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_opsgenieconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -2608,7 +2608,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_opsgenieconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_opsgenieconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -2627,7 +2627,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2 { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -2657,7 +2657,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -2672,7 +2672,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2691,7 +2691,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2710,7 +2710,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -2729,7 +2729,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -2741,7 +2741,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -2750,7 +2750,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -2769,7 +2769,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -2789,7 +2789,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -2804,7 +2804,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2823,7 +2823,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2842,7 +2842,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -2857,7 +2857,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -2876,7 +2876,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -2895,7 +2895,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_opsgenieconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -2914,7 +2914,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_opsgenieconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_opsgenieconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -2926,7 +2926,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_opsgenieconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_opsgenieconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -2935,7 +2935,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_opsgenieconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_opsgenieconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -2954,7 +2954,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -2974,7 +2974,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -2989,7 +2989,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3008,7 +3008,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3027,7 +3027,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -3042,7 +3042,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3061,7 +3061,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3080,7 +3080,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_opsgenieconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -3099,7 +3099,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].opsgenieConfigs\[\].responders { #_spec_receivers_opsgenieconfigs_responders }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.responders { #_spec_receivers_opsgenieconfigs_responders }
 
 Description
 :   responders defines the list of responders responsible for notifications. These determine who gets notified when the alert is created.
@@ -3109,7 +3109,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].opsgenieConfigs\[\].responders\[\] { #_spec_receivers_opsgenieconfigs_responders_2 }
+### .spec.receivers&#91;&#93;.opsgenieConfigs&#91;&#93;.responders&#91;&#93; { #_spec_receivers_opsgenieconfigs_responders_2 }
 
 Description
 :   OpsGenieConfigResponder defines a responder to an incident. One of `id`, `name` or `username` has to be defined.
@@ -3129,7 +3129,7 @@ Required
 | `type`     | `string` | type defines the type of responder. Valid values include "user", "team", "schedule", and "escalation". This determines how OpsGenie interprets the other identifier fields. |
 | `username` | `string` | username defines the username of the responder. This is typically used for user-type responders when identifying by username.                                               |
 
-### .spec.receivers\[\].pagerdutyConfigs { #_spec_receivers_pagerdutyconfigs }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs { #_spec_receivers_pagerdutyconfigs }
 
 Description
 :   pagerdutyConfigs defines the List of PagerDuty configurations.
@@ -3139,7 +3139,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\] { #_spec_receivers_pagerdutyconfigs_2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93; { #_spec_receivers_pagerdutyconfigs_2 }
 
 Description
 :   PagerDutyConfig configures notifications via PagerDuty. See https://prometheus.io/docs/alerting/latest/configuration/#pagerduty_config
@@ -3172,7 +3172,7 @@ Type
 | `timeout`                 | `string`  | timeout is the maximum time allowed to invoke the pagerduty It requires Alertmanager >= v0.30.0.                                                                                                                                                                                                        |
 | `url`                     | `string`  | url defines the URL to send requests to.                                                                                                                                                                                                                                                                |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].details { #_spec_receivers_pagerdutyconfigs_details }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.details { #_spec_receivers_pagerdutyconfigs_details }
 
 Description
 :   details defines the arbitrary key/value pairs that provide further detail about the incident.
@@ -3182,7 +3182,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].details\[\] { #_spec_receivers_pagerdutyconfigs_details_2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.details&#91;&#93; { #_spec_receivers_pagerdutyconfigs_details_2 }
 
 Description
 :   KeyValue defines a (key, value) tuple.
@@ -3201,7 +3201,7 @@ Required
 | `key`    | `string` | key defines the key of the tuple. This is the identifier or name part of the key-value pair. |
 | `value`  | `string` | value defines the value of the tuple. This is the data or content associated with the key.   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig { #_spec_receivers_pagerdutyconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig { #_spec_receivers_pagerdutyconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration.
@@ -3228,7 +3228,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.authorization { #_spec_receivers_pagerdutyconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_pagerdutyconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -3243,7 +3243,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_pagerdutyconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_pagerdutyconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -3262,7 +3262,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.basicAuth { #_spec_receivers_pagerdutyconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_pagerdutyconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -3277,7 +3277,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_pagerdutyconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_pagerdutyconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -3296,7 +3296,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_pagerdutyconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_pagerdutyconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -3315,7 +3315,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_pagerdutyconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_pagerdutyconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -3334,7 +3334,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2 { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -3364,7 +3364,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -3379,7 +3379,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3398,7 +3398,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3417,7 +3417,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -3436,7 +3436,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -3448,7 +3448,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -3457,7 +3457,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -3476,7 +3476,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -3496,7 +3496,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -3511,7 +3511,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3530,7 +3530,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3549,7 +3549,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -3564,7 +3564,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3583,7 +3583,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3602,7 +3602,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_pagerdutyconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -3621,7 +3621,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_pagerdutyconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_pagerdutyconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -3633,7 +3633,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_pagerdutyconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_pagerdutyconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -3642,7 +3642,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_pagerdutyconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_pagerdutyconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -3661,7 +3661,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -3681,7 +3681,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -3696,7 +3696,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3715,7 +3715,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3734,7 +3734,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -3749,7 +3749,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -3768,7 +3768,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -3787,7 +3787,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_pagerdutyconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -3806,7 +3806,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].pagerDutyImageConfigs { #_spec_receivers_pagerdutyconfigs_pagerdutyimageconfigs }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.pagerDutyImageConfigs { #_spec_receivers_pagerdutyconfigs_pagerdutyimageconfigs }
 
 Description
 :   pagerDutyImageConfigs defines a list of image details to attach that provide further detail about an incident.
@@ -3816,7 +3816,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].pagerDutyImageConfigs\[\] { #_spec_receivers_pagerdutyconfigs_pagerdutyimageconfigs_2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.pagerDutyImageConfigs&#91;&#93; { #_spec_receivers_pagerdutyconfigs_pagerdutyimageconfigs_2 }
 
 Description
 :   PagerDutyImageConfig attaches images to an incident
@@ -3832,7 +3832,7 @@ Type
 | `href`   | `string` | href defines the optional URL; makes the image a clickable link. |
 | `src`    | `string` | src of the image being attached to the incident                  |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].pagerDutyLinkConfigs { #_spec_receivers_pagerdutyconfigs_pagerdutylinkconfigs }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.pagerDutyLinkConfigs { #_spec_receivers_pagerdutyconfigs_pagerdutylinkconfigs }
 
 Description
 :   pagerDutyLinkConfigs defines a list of link details to attach that provide further detail about an incident.
@@ -3842,7 +3842,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].pagerDutyLinkConfigs\[\] { #_spec_receivers_pagerdutyconfigs_pagerdutylinkconfigs_2 }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.pagerDutyLinkConfigs&#91;&#93; { #_spec_receivers_pagerdutyconfigs_pagerdutylinkconfigs_2 }
 
 Description
 :   PagerDutyLinkConfig attaches text links to an incident
@@ -3857,7 +3857,7 @@ Type
 | `alt`    | `string` | alt defines the text that describes the purpose of the link, and can be used as the link’s text. |
 | `href`   | `string` | href defines the URL of the link to be attached                                                  |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].routingKey { #_spec_receivers_pagerdutyconfigs_routingkey }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.routingKey { #_spec_receivers_pagerdutyconfigs_routingkey }
 
 Description
 :   routingKey defines the secret’s key that contains the PagerDuty integration key (when using Events API v2). Either this field or `serviceKey` needs to be defined. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -3876,7 +3876,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].pagerdutyConfigs\[\].serviceKey { #_spec_receivers_pagerdutyconfigs_servicekey }
+### .spec.receivers&#91;&#93;.pagerdutyConfigs&#91;&#93;.serviceKey { #_spec_receivers_pagerdutyconfigs_servicekey }
 
 Description
 :   serviceKey defines the secret’s key that contains the PagerDuty service key (when using integration type "Prometheus"). Either this field or `routingKey` needs to be defined. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -3895,7 +3895,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].pushoverConfigs { #_spec_receivers_pushoverconfigs }
+### .spec.receivers&#91;&#93;.pushoverConfigs { #_spec_receivers_pushoverconfigs }
 
 Description
 :   pushoverConfigs defines the list of Pushover configurations.
@@ -3905,7 +3905,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pushoverConfigs\[\] { #_spec_receivers_pushoverconfigs_2 }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93; { #_spec_receivers_pushoverconfigs_2 }
 
 Description
 :   PushoverConfig configures notifications via Pushover. See https://prometheus.io/docs/alerting/latest/configuration/#pushover_config
@@ -3936,7 +3936,7 @@ Type
 | `userKey`      | `object`  | userKey defines the secret’s key that contains the recipient user’s user key. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator. Either `userKey` or `userKeyFile` is required.                                                                |
 | `userKeyFile`  | `string`  | userKeyFile defines the user key file that contains the recipient user’s user key. Either `userKey` or `userKeyFile` is required. It requires Alertmanager >= v0.26.0.                                                                                                                                               |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig { #_spec_receivers_pushoverconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig { #_spec_receivers_pushoverconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for Pushover API requests.
@@ -3963,7 +3963,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.authorization { #_spec_receivers_pushoverconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_pushoverconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -3978,7 +3978,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_pushoverconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_pushoverconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -3997,7 +3997,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.basicAuth { #_spec_receivers_pushoverconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_pushoverconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -4012,7 +4012,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_pushoverconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_pushoverconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -4031,7 +4031,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_pushoverconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_pushoverconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -4050,7 +4050,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_pushoverconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_pushoverconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -4069,7 +4069,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2 { #_spec_receivers_pushoverconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_pushoverconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -4099,7 +4099,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -4114,7 +4114,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -4133,7 +4133,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -4152,7 +4152,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -4171,7 +4171,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -4183,7 +4183,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -4192,7 +4192,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -4211,7 +4211,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -4231,7 +4231,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -4246,7 +4246,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -4265,7 +4265,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -4284,7 +4284,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -4299,7 +4299,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -4318,7 +4318,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -4337,7 +4337,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_pushoverconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -4356,7 +4356,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_pushoverconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_pushoverconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -4368,7 +4368,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_pushoverconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_pushoverconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -4377,7 +4377,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_pushoverconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_pushoverconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -4396,7 +4396,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -4416,7 +4416,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -4431,7 +4431,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -4450,7 +4450,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -4469,7 +4469,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -4484,7 +4484,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -4503,7 +4503,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -4522,7 +4522,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_pushoverconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -4541,7 +4541,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].pushoverConfigs\[\].token { #_spec_receivers_pushoverconfigs_token }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.token { #_spec_receivers_pushoverconfigs_token }
 
 Description
 :   token defines the secret’s key that contains the registered application’s API token. See https://pushover.net/apps for application registration. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator. Either `token` or `tokenFile` is required.
@@ -4560,7 +4560,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].pushoverConfigs\[\].userKey { #_spec_receivers_pushoverconfigs_userkey }
+### .spec.receivers&#91;&#93;.pushoverConfigs&#91;&#93;.userKey { #_spec_receivers_pushoverconfigs_userkey }
 
 Description
 :   userKey defines the secret’s key that contains the recipient user’s user key. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator. Either `userKey` or `userKeyFile` is required.
@@ -4579,7 +4579,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].rocketchatConfigs { #_spec_receivers_rocketchatconfigs }
+### .spec.receivers&#91;&#93;.rocketchatConfigs { #_spec_receivers_rocketchatconfigs }
 
 Description
 :   rocketchatConfigs defines the list of RocketChat configurations. It requires Alertmanager >= 0.28.0.
@@ -4589,7 +4589,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\] { #_spec_receivers_rocketchatconfigs_2 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93; { #_spec_receivers_rocketchatconfigs_2 }
 
 Description
 :   RocketChatConfig configures notifications via RocketChat. It requires Alertmanager >= 0.28.0.
@@ -4626,7 +4626,7 @@ Required
 | `token`        | `object`  | token defines the sender token for RocketChat authentication. This is the personal access token or bot token used to authenticate API requests. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator. |
 | `tokenID`      | `object`  | tokenID defines the sender token ID for RocketChat authentication. This is the user ID associated with the token used for API requests. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.         |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].actions { #_spec_receivers_rocketchatconfigs_actions }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.actions { #_spec_receivers_rocketchatconfigs_actions }
 
 Description
 :   actions defines interactive actions to include in the message. These appear as buttons that users can click to trigger responses.
@@ -4636,7 +4636,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\].actions\[\] { #_spec_receivers_rocketchatconfigs_actions_2 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.actions&#91;&#93; { #_spec_receivers_rocketchatconfigs_actions_2 }
 
 Description
 :   RocketChatActionConfig defines actions for RocketChat messages.
@@ -4652,7 +4652,7 @@ Type
 | `text`   | `string` | text defines the button text displayed to users. This is the label that appears on the interactive button.                      |
 | `url`    | `string` | url defines the URL the button links to when clicked. This creates a clickable button that opens the specified URL.             |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].fields { #_spec_receivers_rocketchatconfigs_fields }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.fields { #_spec_receivers_rocketchatconfigs_fields }
 
 Description
 :   fields defines additional fields for the message attachment. These appear as structured key-value pairs within the message.
@@ -4662,7 +4662,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\].fields\[\] { #_spec_receivers_rocketchatconfigs_fields_2 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.fields&#91;&#93; { #_spec_receivers_rocketchatconfigs_fields_2 }
 
 Description
 :   RocketChatFieldConfig defines a field for RocketChat messages.
@@ -4678,7 +4678,7 @@ Type
 | `title`  | `string`  | title defines the title of this field. This appears as bold text labeling the field content.                                                  |
 | `value`  | `string`  | value defines the value of this field, displayed underneath the title. This contains the actual data or content for the field.                |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig { #_spec_receivers_rocketchatconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig { #_spec_receivers_rocketchatconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for RocketChat API requests.
@@ -4705,7 +4705,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.authorization { #_spec_receivers_rocketchatconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_rocketchatconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -4720,7 +4720,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_rocketchatconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_rocketchatconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -4739,7 +4739,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.basicAuth { #_spec_receivers_rocketchatconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_rocketchatconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -4754,7 +4754,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_rocketchatconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_rocketchatconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -4773,7 +4773,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_rocketchatconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_rocketchatconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -4792,7 +4792,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_rocketchatconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_rocketchatconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -4811,7 +4811,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2 { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -4841,7 +4841,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -4856,7 +4856,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -4875,7 +4875,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -4894,7 +4894,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -4913,7 +4913,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -4925,7 +4925,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -4934,7 +4934,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -4953,7 +4953,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -4973,7 +4973,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -4988,7 +4988,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5007,7 +5007,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5026,7 +5026,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -5041,7 +5041,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5060,7 +5060,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5079,7 +5079,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_rocketchatconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -5098,7 +5098,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_rocketchatconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_rocketchatconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -5110,7 +5110,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_rocketchatconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_rocketchatconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -5119,7 +5119,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_rocketchatconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_rocketchatconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -5138,7 +5138,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -5158,7 +5158,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -5173,7 +5173,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5192,7 +5192,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5211,7 +5211,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -5226,7 +5226,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5245,7 +5245,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5264,7 +5264,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_rocketchatconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -5283,7 +5283,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].token { #_spec_receivers_rocketchatconfigs_token }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.token { #_spec_receivers_rocketchatconfigs_token }
 
 Description
 :   token defines the sender token for RocketChat authentication. This is the personal access token or bot token used to authenticate API requests. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -5302,7 +5302,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].rocketchatConfigs\[\].tokenID { #_spec_receivers_rocketchatconfigs_tokenid }
+### .spec.receivers&#91;&#93;.rocketchatConfigs&#91;&#93;.tokenID { #_spec_receivers_rocketchatconfigs_tokenid }
 
 Description
 :   tokenID defines the sender token ID for RocketChat authentication. This is the user ID associated with the token used for API requests. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -5321,7 +5321,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs { #_spec_receivers_slackconfigs }
+### .spec.receivers&#91;&#93;.slackConfigs { #_spec_receivers_slackconfigs }
 
 Description
 :   slackConfigs defines the list of Slack configurations.
@@ -5331,7 +5331,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\] { #_spec_receivers_slackconfigs_2 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93; { #_spec_receivers_slackconfigs_2 }
 
 Description
 :   SlackConfig configures notifications via Slack. See https://prometheus.io/docs/alerting/latest/configuration/#slack_config
@@ -5370,7 +5370,7 @@ Type
 | `titleLink`    | `string`         | titleLink defines the URL that the title will link to when clicked.                                                                                                                                                                                                                                                                        |
 | `username`     | `string`         | username defines the slack bot user name.                                                                                                                                                                                                                                                                                                  |
 
-### .spec.receivers\[\].slackConfigs\[\].actions { #_spec_receivers_slackconfigs_actions }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.actions { #_spec_receivers_slackconfigs_actions }
 
 Description
 :   actions defines a list of Slack actions that are sent with each notification.
@@ -5380,7 +5380,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\].actions\[\] { #_spec_receivers_slackconfigs_actions_2 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.actions&#91;&#93; { #_spec_receivers_slackconfigs_actions_2 }
 
 Description
 :   SlackAction configures a single Slack action that is sent with each notification. See https://api.slack.com/docs/message-attachments#action_fields and https://api.slack.com/docs/message-buttons for more information.
@@ -5404,7 +5404,7 @@ Required
 | `url`     | `string` | url defines the URL to open when the action is triggered. Only applicable for button-type actions. When set, clicking the button opens this URL.                  |
 | `value`   | `string` | value defines the payload sent when the action is triggered. This data is included in the callback sent to your application.                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].actions\[\].confirm { #_spec_receivers_slackconfigs_actions_confirm }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.actions&#91;&#93;.confirm { #_spec_receivers_slackconfigs_actions_confirm }
 
 Description
 :   confirm defines an optional confirmation dialog that appears before the action is executed. When set, users must confirm their intent before the action proceeds.
@@ -5424,7 +5424,7 @@ Required
 | `text`        | `string` | text defines the main message displayed in the confirmation dialog. This should be a clear question or statement asking the user to confirm their action. |
 | `title`       | `string` | title defines the title text displayed at the top of the confirmation dialog. When not specified, a default title will be used.                           |
 
-### .spec.receivers\[\].slackConfigs\[\].apiURL { #_spec_receivers_slackconfigs_apiurl }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.apiURL { #_spec_receivers_slackconfigs_apiurl }
 
 Description
 :   apiURL defines the secret’s key that contains the Slack webhook URL. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -5443,7 +5443,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].slackConfigs\[\].fields { #_spec_receivers_slackconfigs_fields }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.fields { #_spec_receivers_slackconfigs_fields }
 
 Description
 :   fields defines a list of Slack fields that are sent with each notification.
@@ -5453,7 +5453,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\].fields\[\] { #_spec_receivers_slackconfigs_fields_2 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.fields&#91;&#93; { #_spec_receivers_slackconfigs_fields_2 }
 
 Description
 :   SlackField configures a single Slack field that is sent with each notification. Each field must contain a title, value, and optionally, a boolean value to indicate if the field is short enough to be displayed next to other fields designated as short. See https://api.slack.com/docs/message-attachments#fields for more information.
@@ -5473,7 +5473,7 @@ Required
 | `title`  | `string`  | title defines the label or header text displayed for this field. This appears as bold text above the field value in the Slack message.                                                                                                       |
 | `value`  | `string`  | value defines the content or data displayed for this field. This appears below the title and can contain plain text or Slack markdown.                                                                                                       |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig { #_spec_receivers_slackconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig { #_spec_receivers_slackconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration.
@@ -5500,7 +5500,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.authorization { #_spec_receivers_slackconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_slackconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -5515,7 +5515,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_slackconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_slackconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -5534,7 +5534,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.basicAuth { #_spec_receivers_slackconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_slackconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -5549,7 +5549,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_slackconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_slackconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -5568,7 +5568,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_slackconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_slackconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -5587,7 +5587,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_slackconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_slackconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -5606,7 +5606,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2 { #_spec_receivers_slackconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_slackconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -5636,7 +5636,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -5651,7 +5651,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5670,7 +5670,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5689,7 +5689,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_slackconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -5708,7 +5708,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_slackconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_slackconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -5720,7 +5720,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_slackconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_slackconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -5729,7 +5729,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_slackconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_slackconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -5748,7 +5748,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -5768,7 +5768,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -5783,7 +5783,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5802,7 +5802,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5821,7 +5821,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -5836,7 +5836,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5855,7 +5855,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -5874,7 +5874,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_slackconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -5893,7 +5893,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_slackconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_slackconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -5905,7 +5905,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_slackconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_slackconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -5914,7 +5914,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_slackconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_slackconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -5933,7 +5933,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_slackconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_slackconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -5953,7 +5953,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -5968,7 +5968,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -5987,7 +5987,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6006,7 +6006,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -6021,7 +6021,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -6040,7 +6040,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6059,7 +6059,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].slackConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.slackConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_slackconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -6078,7 +6078,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs { #_spec_receivers_snsconfigs }
+### .spec.receivers&#91;&#93;.snsConfigs { #_spec_receivers_snsconfigs }
 
 Description
 :   snsConfigs defines the list of SNS configurations
@@ -6088,7 +6088,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].snsConfigs\[\] { #_spec_receivers_snsconfigs_2 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93; { #_spec_receivers_snsconfigs_2 }
 
 Description
 :   SNSConfig configures notifications via AWS SNS. See https://prometheus.io/docs/alerting/latest/configuration/#sns_configs
@@ -6111,7 +6111,7 @@ Type
 | `targetARN`    | `string`          | targetARN defines the mobile platform endpoint ARN if message is delivered via mobile notifications. If you don’t specify this value, you must specify a value for the TopicARN or PhoneNumber. |
 | `topicARN`     | `string`          | topicARN defines the SNS topic ARN, e.g. arn:aws:sns:us-east-2:698519295917:My-Topic. If you don’t specify this value, you must specify a value for the PhoneNumber or TargetARN.               |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig { #_spec_receivers_snsconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig { #_spec_receivers_snsconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for SNS API requests.
@@ -6138,7 +6138,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.authorization { #_spec_receivers_snsconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_snsconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -6153,7 +6153,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_snsconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_snsconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -6172,7 +6172,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.basicAuth { #_spec_receivers_snsconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_snsconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -6187,7 +6187,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_snsconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_snsconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -6206,7 +6206,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_snsconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_snsconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -6225,7 +6225,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_snsconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_snsconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -6244,7 +6244,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2 { #_spec_receivers_snsconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_snsconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -6274,7 +6274,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -6289,7 +6289,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -6308,7 +6308,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6327,7 +6327,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_snsconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -6346,7 +6346,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_snsconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_snsconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -6358,7 +6358,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_snsconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_snsconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -6367,7 +6367,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_snsconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_snsconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -6386,7 +6386,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -6406,7 +6406,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -6421,7 +6421,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -6440,7 +6440,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6459,7 +6459,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -6474,7 +6474,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -6493,7 +6493,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6512,7 +6512,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_snsconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -6531,7 +6531,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_snsconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_snsconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -6543,7 +6543,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_snsconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_snsconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -6552,7 +6552,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_snsconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_snsconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -6571,7 +6571,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_snsconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_snsconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -6591,7 +6591,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -6606,7 +6606,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -6625,7 +6625,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6644,7 +6644,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -6659,7 +6659,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -6678,7 +6678,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -6697,7 +6697,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_snsconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -6716,7 +6716,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].sigv4 { #_spec_receivers_snsconfigs_sigv4 }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.sigv4 { #_spec_receivers_snsconfigs_sigv4 }
 
 Description
 :   sigv4 configures AWS’s Signature Verification 4 signing process to sign requests. This includes AWS credentials and region configuration for authentication.
@@ -6735,7 +6735,7 @@ Type
 | `secretKey`          | `object`  | secretKey defines the AWS API secret. If not specified, the environment variable `AWS_SECRET_ACCESS_KEY` is used. |
 | `useFIPSSTSEndpoint` | `boolean` | useFIPSSTSEndpoint defines the FIPS mode for the AWS STS endpoint. It requires Prometheus >= v2.54.0.             |
 
-### .spec.receivers\[\].snsConfigs\[\].sigv4.accessKey { #_spec_receivers_snsconfigs_sigv4_accesskey }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.sigv4.accessKey { #_spec_receivers_snsconfigs_sigv4_accesskey }
 
 Description
 :   accessKey defines the AWS API key. If not specified, the environment variable `AWS_ACCESS_KEY_ID` is used.
@@ -6754,7 +6754,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].snsConfigs\[\].sigv4.secretKey { #_spec_receivers_snsconfigs_sigv4_secretkey }
+### .spec.receivers&#91;&#93;.snsConfigs&#91;&#93;.sigv4.secretKey { #_spec_receivers_snsconfigs_sigv4_secretkey }
 
 Description
 :   secretKey defines the AWS API secret. If not specified, the environment variable `AWS_SECRET_ACCESS_KEY` is used.
@@ -6773,7 +6773,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs { #_spec_receivers_telegramconfigs }
+### .spec.receivers&#91;&#93;.telegramConfigs { #_spec_receivers_telegramconfigs }
 
 Description
 :   telegramConfigs defines the list of Telegram configurations.
@@ -6783,7 +6783,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].telegramConfigs\[\] { #_spec_receivers_telegramconfigs_2 }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93; { #_spec_receivers_telegramconfigs_2 }
 
 Description
 :   TelegramConfig configures notifications via Telegram. See https://prometheus.io/docs/alerting/latest/configuration/#telegram_config
@@ -6809,7 +6809,7 @@ Required
 | `parseMode`            | `string`  | parseMode defines the parse mode for telegram message formatting. Valid values are "MarkdownV2", "Markdown", and "HTML". This determines how text formatting is interpreted in the message.                                                                      |
 | `sendResolved`         | `boolean` | sendResolved defines whether or not to notify about resolved alerts.                                                                                                                                                                                             |
 
-### .spec.receivers\[\].telegramConfigs\[\].botToken { #_spec_receivers_telegramconfigs_bottoken }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.botToken { #_spec_receivers_telegramconfigs_bottoken }
 
 Description
 :   botToken defines the Telegram bot token. It is mutually exclusive with `botTokenFile`. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator. Either `botToken` or `botTokenFile` is required.
@@ -6828,7 +6828,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig { #_spec_receivers_telegramconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig { #_spec_receivers_telegramconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for Telegram API requests.
@@ -6855,7 +6855,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.authorization { #_spec_receivers_telegramconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_telegramconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -6870,7 +6870,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_telegramconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_telegramconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -6889,7 +6889,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.basicAuth { #_spec_receivers_telegramconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_telegramconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -6904,7 +6904,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_telegramconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_telegramconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -6923,7 +6923,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_telegramconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_telegramconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -6942,7 +6942,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_telegramconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_telegramconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -6961,7 +6961,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2 { #_spec_receivers_telegramconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_telegramconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -6991,7 +6991,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -7006,7 +7006,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7025,7 +7025,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7044,7 +7044,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -7063,7 +7063,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_telegramconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_telegramconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -7075,7 +7075,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_telegramconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_telegramconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -7084,7 +7084,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_telegramconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_telegramconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -7103,7 +7103,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -7123,7 +7123,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -7138,7 +7138,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7157,7 +7157,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7176,7 +7176,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -7191,7 +7191,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7210,7 +7210,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7229,7 +7229,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_telegramconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -7248,7 +7248,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_telegramconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_telegramconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -7260,7 +7260,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_telegramconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_telegramconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -7269,7 +7269,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_telegramconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_telegramconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -7288,7 +7288,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -7308,7 +7308,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -7323,7 +7323,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7342,7 +7342,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7361,7 +7361,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -7376,7 +7376,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7395,7 +7395,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7414,7 +7414,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].telegramConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.telegramConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_telegramconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -7433,7 +7433,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs { #_spec_receivers_victoropsconfigs }
+### .spec.receivers&#91;&#93;.victoropsConfigs { #_spec_receivers_victoropsconfigs }
 
 Description
 :   victoropsConfigs defines the list of VictorOps configurations.
@@ -7443,7 +7443,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].victoropsConfigs\[\] { #_spec_receivers_victoropsconfigs_2 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93; { #_spec_receivers_victoropsconfigs_2 }
 
 Description
 :   VictorOpsConfig configures notifications via VictorOps. See https://prometheus.io/docs/alerting/latest/configuration/#victorops_config
@@ -7470,7 +7470,7 @@ Required
 | `sendResolved`      | `boolean` | sendResolved defines whether or not to notify about resolved alerts.                                                                                                                                                         |
 | `stateMessage`      | `string`  | stateMessage contains a long explanation of the alerted problem. This provides detailed context about the incident.                                                                                                          |
 
-### .spec.receivers\[\].victoropsConfigs\[\].apiKey { #_spec_receivers_victoropsconfigs_apikey }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.apiKey { #_spec_receivers_victoropsconfigs_apikey }
 
 Description
 :   apiKey defines the secret’s key that contains the API key to use when talking to the VictorOps API. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -7489,7 +7489,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].victoropsConfigs\[\].customFields { #_spec_receivers_victoropsconfigs_customfields }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.customFields { #_spec_receivers_victoropsconfigs_customfields }
 
 Description
 :   customFields defines additional custom fields for notification. These provide extra metadata that will be included with the VictorOps incident.
@@ -7499,7 +7499,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].victoropsConfigs\[\].customFields\[\] { #_spec_receivers_victoropsconfigs_customfields_2 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.customFields&#91;&#93; { #_spec_receivers_victoropsconfigs_customfields_2 }
 
 Description
 :   KeyValue defines a (key, value) tuple.
@@ -7518,7 +7518,7 @@ Required
 | `key`    | `string` | key defines the key of the tuple. This is the identifier or name part of the key-value pair. |
 | `value`  | `string` | value defines the value of the tuple. This is the data or content associated with the key.   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig { #_spec_receivers_victoropsconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig { #_spec_receivers_victoropsconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client’s configuration for VictorOps API requests.
@@ -7545,7 +7545,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.authorization { #_spec_receivers_victoropsconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_victoropsconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -7560,7 +7560,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_victoropsconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_victoropsconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -7579,7 +7579,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.basicAuth { #_spec_receivers_victoropsconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_victoropsconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -7594,7 +7594,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_victoropsconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_victoropsconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -7613,7 +7613,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_victoropsconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_victoropsconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -7632,7 +7632,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_victoropsconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_victoropsconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -7651,7 +7651,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2 { #_spec_receivers_victoropsconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_victoropsconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -7681,7 +7681,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -7696,7 +7696,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7715,7 +7715,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7734,7 +7734,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -7753,7 +7753,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -7765,7 +7765,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -7774,7 +7774,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -7793,7 +7793,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -7813,7 +7813,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -7828,7 +7828,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7847,7 +7847,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7866,7 +7866,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -7881,7 +7881,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -7900,7 +7900,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -7919,7 +7919,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_victoropsconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -7938,7 +7938,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_victoropsconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_victoropsconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -7950,7 +7950,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_victoropsconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_victoropsconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -7959,7 +7959,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_victoropsconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_victoropsconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -7978,7 +7978,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -7998,7 +7998,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -8013,7 +8013,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8032,7 +8032,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8051,7 +8051,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -8066,7 +8066,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8085,7 +8085,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8104,7 +8104,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].victoropsConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.victoropsConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_victoropsconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -8123,7 +8123,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs { #_spec_receivers_webexconfigs }
+### .spec.receivers&#91;&#93;.webexConfigs { #_spec_receivers_webexconfigs }
 
 Description
 :   webexConfigs defines the list of Webex configurations.
@@ -8133,7 +8133,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].webexConfigs\[\] { #_spec_receivers_webexconfigs_2 }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93; { #_spec_receivers_webexconfigs_2 }
 
 Description
 :   WebexConfig configures notification via Cisco Webex See https://prometheus.io/docs/alerting/latest/configuration/#webex_config
@@ -8154,7 +8154,7 @@ Required
 | `roomID`       | `string`  | roomID defines the ID of the Webex Teams room where to send the messages.                                                                               |
 | `sendResolved` | `boolean` | sendResolved defines whether or not to notify about resolved alerts.                                                                                    |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig { #_spec_receivers_webexconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig { #_spec_receivers_webexconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client’s configuration. You must use this configuration to supply the bot token as part of the HTTP `Authorization` header.
@@ -8181,7 +8181,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.authorization { #_spec_receivers_webexconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_webexconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -8196,7 +8196,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_webexconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_webexconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -8215,7 +8215,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.basicAuth { #_spec_receivers_webexconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_webexconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -8230,7 +8230,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_webexconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_webexconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -8249,7 +8249,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_webexconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_webexconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -8268,7 +8268,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_webexconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_webexconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -8287,7 +8287,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2 { #_spec_receivers_webexconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_webexconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -8317,7 +8317,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -8332,7 +8332,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8351,7 +8351,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8370,7 +8370,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_webexconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -8389,7 +8389,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_webexconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_webexconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -8401,7 +8401,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_webexconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_webexconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -8410,7 +8410,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_webexconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_webexconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -8429,7 +8429,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -8449,7 +8449,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -8464,7 +8464,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8483,7 +8483,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8502,7 +8502,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -8517,7 +8517,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8536,7 +8536,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8555,7 +8555,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_webexconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -8574,7 +8574,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_webexconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_webexconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -8586,7 +8586,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_webexconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_webexconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -8595,7 +8595,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_webexconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_webexconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -8614,7 +8614,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_webexconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_webexconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -8634,7 +8634,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -8649,7 +8649,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8668,7 +8668,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8687,7 +8687,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -8702,7 +8702,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8721,7 +8721,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -8740,7 +8740,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webexConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.webexConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_webexconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -8759,7 +8759,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs { #_spec_receivers_webhookconfigs }
+### .spec.receivers&#91;&#93;.webhookConfigs { #_spec_receivers_webhookconfigs }
 
 Description
 :   webhookConfigs defines the List of webhook configurations.
@@ -8769,7 +8769,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].webhookConfigs\[\] { #_spec_receivers_webhookconfigs_2 }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93; { #_spec_receivers_webhookconfigs_2 }
 
 Description
 :   WebhookConfig configures notifications via a generic receiver supporting the webhook payload. See https://prometheus.io/docs/alerting/latest/configuration/#webhook_config
@@ -8788,7 +8788,7 @@ Type
 | `url`          | `string`  | url defines the URL to send HTTP POST requests to. urlSecret takes precedence over url. One of urlSecret and url should be defined.                                                                                                                                                                  |
 | `urlSecret`    | `object`  | urlSecret defines the secret’s key that contains the webhook URL to send HTTP requests to. urlSecret takes precedence over url. One of urlSecret and url should be defined. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator. |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig { #_spec_receivers_webhookconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig { #_spec_receivers_webhookconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for webhook requests.
@@ -8815,7 +8815,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.authorization { #_spec_receivers_webhookconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_webhookconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -8830,7 +8830,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_webhookconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_webhookconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -8849,7 +8849,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.basicAuth { #_spec_receivers_webhookconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_webhookconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -8864,7 +8864,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_webhookconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_webhookconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -8883,7 +8883,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_webhookconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_webhookconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -8902,7 +8902,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_webhookconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_webhookconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -8921,7 +8921,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2 { #_spec_receivers_webhookconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_webhookconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -8951,7 +8951,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -8966,7 +8966,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -8985,7 +8985,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9004,7 +9004,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -9023,7 +9023,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_webhookconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_webhookconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -9035,7 +9035,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_webhookconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_webhookconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -9044,7 +9044,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_webhookconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_webhookconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -9063,7 +9063,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -9083,7 +9083,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -9098,7 +9098,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9117,7 +9117,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9136,7 +9136,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -9151,7 +9151,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9170,7 +9170,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9189,7 +9189,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_webhookconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -9208,7 +9208,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_webhookconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_webhookconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -9220,7 +9220,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_webhookconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_webhookconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -9229,7 +9229,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_webhookconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_webhookconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -9248,7 +9248,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -9268,7 +9268,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -9283,7 +9283,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9302,7 +9302,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9321,7 +9321,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -9336,7 +9336,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9355,7 +9355,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9374,7 +9374,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_webhookconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -9393,7 +9393,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].webhookConfigs\[\].urlSecret { #_spec_receivers_webhookconfigs_urlsecret }
+### .spec.receivers&#91;&#93;.webhookConfigs&#91;&#93;.urlSecret { #_spec_receivers_webhookconfigs_urlsecret }
 
 Description
 :   urlSecret defines the secret’s key that contains the webhook URL to send HTTP requests to. urlSecret takes precedence over url. One of urlSecret and url should be defined. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -9412,7 +9412,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].wechatConfigs { #_spec_receivers_wechatconfigs }
+### .spec.receivers&#91;&#93;.wechatConfigs { #_spec_receivers_wechatconfigs }
 
 Description
 :   wechatConfigs defines the list of WeChat configurations.
@@ -9422,7 +9422,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].wechatConfigs\[\] { #_spec_receivers_wechatconfigs_2 }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93; { #_spec_receivers_wechatconfigs_2 }
 
 Description
 :   WeChatConfig configures notifications via WeChat. See https://prometheus.io/docs/alerting/latest/configuration/#wechat_config
@@ -9446,7 +9446,7 @@ Type
 | `toTag`        | `string`  | toTag defines the target tag(s) to receive the notification. Can be a single tag ID or multiple tag IDs separated by '\|'.                                                                    |
 | `toUser`       | `string`  | toUser defines the target user(s) to receive the notification. Can be a single user ID or multiple user IDs separated by '\|'.                                                                |
 
-### .spec.receivers\[\].wechatConfigs\[\].apiSecret { #_spec_receivers_wechatconfigs_apisecret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.apiSecret { #_spec_receivers_wechatconfigs_apisecret }
 
 Description
 :   apiSecret defines the secret’s key that contains the WeChat API key. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -9465,7 +9465,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig { #_spec_receivers_wechatconfigs_httpconfig }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig { #_spec_receivers_wechatconfigs_httpconfig }
 
 Description
 :   httpConfig defines the HTTP client configuration for WeChat API requests.
@@ -9492,7 +9492,7 @@ Type
 | `proxyUrl`               | `string`  | proxyUrl defines the HTTP proxy server to use.                                                                                                                                                                                                                      |
 | `tlsConfig`              | `object`  | tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.                                                                                                                           |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.authorization { #_spec_receivers_wechatconfigs_httpconfig_authorization }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.authorization { #_spec_receivers_wechatconfigs_httpconfig_authorization }
 
 Description
 :   authorization defines the authorization header configuration for the client. This is mutually exclusive with BasicAuth and is only available starting from Alertmanager v0.22+.
@@ -9507,7 +9507,7 @@ Type
 | `credentials` | `object` | credentials defines a key of a Secret in the namespace that contains the credentials for authentication.                       |
 | `type`        | `string` | type defines the authentication type. The value is case-insensitive.<br>"Basic" is not a supported value.<br>Default: "Bearer" |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.authorization.credentials { #_spec_receivers_wechatconfigs_httpconfig_authorization_credentials }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.authorization.credentials { #_spec_receivers_wechatconfigs_httpconfig_authorization_credentials }
 
 Description
 :   credentials defines a key of a Secret in the namespace that contains the credentials for authentication.
@@ -9526,7 +9526,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.basicAuth { #_spec_receivers_wechatconfigs_httpconfig_basicauth }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.basicAuth { #_spec_receivers_wechatconfigs_httpconfig_basicauth }
 
 Description
 :   basicAuth defines the basic authentication credentials for the client. This is mutually exclusive with Authorization. If both are defined, BasicAuth takes precedence.
@@ -9541,7 +9541,7 @@ Type
 | `password` | `object` | password defines a key of a Secret containing the password for authentication. |
 | `username` | `object` | username defines a key of a Secret containing the username for authentication. |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.basicAuth.password { #_spec_receivers_wechatconfigs_httpconfig_basicauth_password }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.basicAuth.password { #_spec_receivers_wechatconfigs_httpconfig_basicauth_password }
 
 Description
 :   password defines a key of a Secret containing the password for authentication.
@@ -9560,7 +9560,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.basicAuth.username { #_spec_receivers_wechatconfigs_httpconfig_basicauth_username }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.basicAuth.username { #_spec_receivers_wechatconfigs_httpconfig_basicauth_username }
 
 Description
 :   username defines a key of a Secret containing the username for authentication.
@@ -9579,7 +9579,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.bearerTokenSecret { #_spec_receivers_wechatconfigs_httpconfig_bearertokensecret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.bearerTokenSecret { #_spec_receivers_wechatconfigs_httpconfig_bearertokensecret }
 
 Description
 :   bearerTokenSecret defines the secret’s key that contains the bearer token to be used by the client for authentication. The secret needs to be in the same namespace as the AlertmanagerConfig object and accessible by the Prometheus Operator.
@@ -9598,7 +9598,7 @@ Required
 | `key`    | `string` | key defines the key of the secret to select from.  Must be a valid secret key. |
 | `name`   | `string` | name defines the name of the secret in the object’s namespace to select from.  |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2 { #_spec_receivers_wechatconfigs_httpconfig_oauth2 }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2 { #_spec_receivers_wechatconfigs_httpconfig_oauth2 }
 
 Description
 :   oauth2 defines the OAuth2 client credentials used to fetch a token for the targets. This enables OAuth2 authentication flow for HTTP requests.
@@ -9628,7 +9628,7 @@ Required
 | `tlsConfig`              | `object`          | tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.                                                                                                                                             |
 | `tokenUrl`               | `string`          | tokenUrl defines the URL to fetch the token from.                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.clientId { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientid }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.clientId { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientid }
 
 Description
 :   clientId defines a key of a Secret or ConfigMap containing the OAuth2 client’s ID.
@@ -9643,7 +9643,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.clientId.configMap { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientid_configmap }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.clientId.configMap { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientid_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9662,7 +9662,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.clientId.secret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientid_secret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.clientId.secret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientid_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9681,7 +9681,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.clientSecret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientsecret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.clientSecret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_clientsecret }
 
 Description
 :   clientSecret defines a key of a Secret containing the OAuth2 client’s secret.
@@ -9700,7 +9700,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_wechatconfigs_httpconfig_oauth2_proxyconnectheader }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader { #_spec_receivers_wechatconfigs_httpconfig_oauth2_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -9712,7 +9712,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_wechatconfigs_httpconfig_oauth2_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{} { #_spec_receivers_wechatconfigs_httpconfig_oauth2_proxyconnectheader_2 }
 
 Description
 
@@ -9721,7 +9721,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.proxyConnectHeader{}\[\] { #_spec_receivers_wechatconfigs_httpconfig_oauth2_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_wechatconfigs_httpconfig_oauth2_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -9740,7 +9740,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration to use when connecting to the OAuth2 server. It requires Prometheus >= v2.43.0.
@@ -9760,7 +9760,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -9775,7 +9775,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.configMap { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9794,7 +9794,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.ca.secret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9813,7 +9813,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -9828,7 +9828,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.configMap { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9847,7 +9847,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.cert.secret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9866,7 +9866,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.oauth2.tlsConfig.keySecret { #_spec_receivers_wechatconfigs_httpconfig_oauth2_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -9885,7 +9885,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.proxyConnectHeader { #_spec_receivers_wechatconfigs_httpconfig_proxyconnectheader }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.proxyConnectHeader { #_spec_receivers_wechatconfigs_httpconfig_proxyconnectheader }
 
 Description
 :   proxyConnectHeader optionally specifies headers to send to proxies during CONNECT requests.
@@ -9897,7 +9897,7 @@ Type
     `object`
     ```
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.proxyConnectHeader{} { #_spec_receivers_wechatconfigs_httpconfig_proxyconnectheader_2 }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.proxyConnectHeader{} { #_spec_receivers_wechatconfigs_httpconfig_proxyconnectheader_2 }
 
 Description
 
@@ -9906,7 +9906,7 @@ Type
     `array`
     ```
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.proxyConnectHeader{}\[\] { #_spec_receivers_wechatconfigs_httpconfig_proxyconnectheader_3 }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.proxyConnectHeader{}&#91;&#93; { #_spec_receivers_wechatconfigs_httpconfig_proxyconnectheader_3 }
 
 Description
 :   SecretKeySelector selects a key of a Secret.
@@ -9925,7 +9925,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig }
 
 Description
 :   tlsConfig defines the TLS configuration for the client. This includes settings for certificates, CA validation, and TLS protocol options.
@@ -9945,7 +9945,7 @@ Type
 | `minVersion`         | `string`  | minVersion defines the minimum acceptable TLS version.<br>It requires Prometheus >= v2.35.0 or Thanos >= v0.28.0. |
 | `serverName`         | `string`  | serverName is used to verify the hostname for the targets.                                                        |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.ca { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_ca }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.ca { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_ca }
 
 Description
 :   ca defines the Certificate authority used when verifying server certificates.
@@ -9960,7 +9960,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.ca.configMap { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_ca_configmap }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.ca.configMap { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_ca_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -9979,7 +9979,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.ca.secret { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_ca_secret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.ca.secret { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_ca_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -9998,7 +9998,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.cert { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_cert }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.cert { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_cert }
 
 Description
 :   cert defines the Client certificate to present when doing client-authentication.
@@ -10013,7 +10013,7 @@ Type
 | `configMap` | `object` | configMap defines the ConfigMap containing data to use for the targets. |
 | `secret`    | `object` | secret defines the Secret containing data to use for the targets.       |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.cert.configMap { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_cert_configmap }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.cert.configMap { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_cert_configmap }
 
 Description
 :   configMap defines the ConfigMap containing data to use for the targets.
@@ -10032,7 +10032,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the ConfigMap or its key must be defined                                                                                                                                                                                                                                   |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.cert.secret { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_cert_secret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.cert.secret { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_cert_secret }
 
 Description
 :   secret defines the Secret containing data to use for the targets.
@@ -10051,7 +10051,7 @@ Required
 | `name`     | `string`  | Name of the referent. This field is effectively required, but due to backwards compatibility is allowed to be empty. Instances of this type with an empty value here are almost certainly wrong. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names |
 | `optional` | `boolean` | Specify whether the Secret or its key must be defined                                                                                                                                                                                                                                      |
 
-### .spec.receivers\[\].wechatConfigs\[\].httpConfig.tlsConfig.keySecret { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_keysecret }
+### .spec.receivers&#91;&#93;.wechatConfigs&#91;&#93;.httpConfig.tlsConfig.keySecret { #_spec_receivers_wechatconfigs_httpconfig_tlsconfig_keysecret }
 
 Description
 :   keySecret defines the Secret containing the client key file for the targets.
@@ -10104,7 +10104,7 @@ Type
     `array`
     ```
 
-### .spec.route.matchers\[\] { #_spec_route_matchers_2 }
+### .spec.route.matchers&#91;&#93; { #_spec_route_matchers_2 }
 
 Description
 :   Matcher defines how to match on alert’s labels.
@@ -10133,7 +10133,7 @@ Type
     `array`
     ```
 
-### .spec.timeIntervals\[\] { #_spec_timeintervals_2 }
+### .spec.timeIntervals&#91;&#93; { #_spec_timeintervals_2 }
 
 Description
 :   TimeInterval specifies the periods in time when notifications will be muted or active.
@@ -10152,7 +10152,7 @@ Required
 | `timeIntervals`   | `array`  | timeIntervals defines a list of TimePeriod. |
 | `timeIntervals[]` | `object` | TimePeriod describes periods of time.       |
 
-### .spec.timeIntervals\[\].timeIntervals { #_spec_timeintervals_timeintervals }
+### .spec.timeIntervals&#91;&#93;.timeIntervals { #_spec_timeintervals_timeintervals }
 
 Description
 :   timeIntervals defines a list of TimePeriod.
@@ -10162,7 +10162,7 @@ Type
     `array`
     ```
 
-### .spec.timeIntervals\[\].timeIntervals\[\] { #_spec_timeintervals_timeintervals_2 }
+### .spec.timeIntervals&#91;&#93;.timeIntervals&#91;&#93; { #_spec_timeintervals_timeintervals_2 }
 
 Description
 :   TimePeriod describes periods of time.
@@ -10182,7 +10182,7 @@ Type
 | `weekdays`      | `array (string)` | weekdays defines a list of WeekdayRange                                   |
 | `years`         | `array (string)` | years defines a list of YearRange                                         |
 
-### .spec.timeIntervals\[\].timeIntervals\[\].daysOfMonth { #_spec_timeintervals_timeintervals_daysofmonth }
+### .spec.timeIntervals&#91;&#93;.timeIntervals&#91;&#93;.daysOfMonth { #_spec_timeintervals_timeintervals_daysofmonth }
 
 Description
 :   daysOfMonth defines a list of DayOfMonthRange
@@ -10192,7 +10192,7 @@ Type
     `array`
     ```
 
-### .spec.timeIntervals\[\].timeIntervals\[\].daysOfMonth\[\] { #_spec_timeintervals_timeintervals_daysofmonth_2 }
+### .spec.timeIntervals&#91;&#93;.timeIntervals&#91;&#93;.daysOfMonth&#91;&#93; { #_spec_timeintervals_timeintervals_daysofmonth_2 }
 
 Description
 :   DayOfMonthRange is an inclusive range of days of the month beginning at 1
@@ -10207,7 +10207,7 @@ Type
 | `end`    | `integer` | end of the inclusive range   |
 | `start`  | `integer` | start of the inclusive range |
 
-### .spec.timeIntervals\[\].timeIntervals\[\].times { #_spec_timeintervals_timeintervals_times }
+### .spec.timeIntervals&#91;&#93;.timeIntervals&#91;&#93;.times { #_spec_timeintervals_timeintervals_times }
 
 Description
 :   times defines a list of TimeRange
@@ -10217,7 +10217,7 @@ Type
     `array`
     ```
 
-### .spec.timeIntervals\[\].timeIntervals\[\].times\[\] { #_spec_timeintervals_timeintervals_times_2 }
+### .spec.timeIntervals&#91;&#93;.timeIntervals&#91;&#93;.times&#91;&#93; { #_spec_timeintervals_timeintervals_times_2 }
 
 Description
 :   TimeRange defines a start and end time in 24hr format
@@ -10259,7 +10259,7 @@ Type
     `array`
     ```
 
-### .status.bindings\[\] { #_status_bindings_2 }
+### .status.bindings&#91;&#93; { #_status_bindings_2 }
 
 Description
 :   WorkloadBinding is a link between a configuration resource and a workload resource.
@@ -10284,7 +10284,7 @@ Required
 | `namespace`    | `string` | namespace defines the namespace of the referenced object.                                                                                   |
 | `resource`     | `string` | resource defines the type of resource being referenced (e.g. Prometheus, PrometheusAgent, ThanosRuler or Alertmanager).                     |
 
-### .status.bindings\[\].conditions { #_status_bindings_conditions }
+### .status.bindings&#91;&#93;.conditions { #_status_bindings_conditions }
 
 Description
 :   conditions defines the current state of the configuration resource when bound to the referenced Workload object.
@@ -10294,7 +10294,7 @@ Type
     `array`
     ```
 
-### .status.bindings\[\].conditions\[\] { #_status_bindings_conditions_2 }
+### .status.bindings&#91;&#93;.conditions&#91;&#93; { #_status_bindings_conditions_2 }
 
 Description
 :   ConfigResourceCondition describes the status of configuration resources linked to Prometheus, PrometheusAgent, Alertmanager or ThanosRuler.

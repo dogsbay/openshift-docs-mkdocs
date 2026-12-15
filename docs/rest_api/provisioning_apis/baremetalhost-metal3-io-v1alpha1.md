@@ -2,7 +2,7 @@
 title: "BareMetalHost [metal3.io/v1alpha1]"
 ---
 
-# BareMetalHost \[metal3.io/v1alpha1\] { #baremetalhost-metal3-io-v1alpha1 }
+# BareMetalHost &#91;metal3.io/v1alpha1&#93; { #baremetalhost-metal3-io-v1alpha1 }
 
 Description
 :   BareMetalHost is the Schema for the baremetalhosts API
@@ -91,15 +91,15 @@ Type
     `object`
     ```
 
-| Property          | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ----------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `apiVersion`      | `string` | API version of the referent.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| `fieldPath`       | `string` | If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers\[2\]. For example, if the object reference is to a container within a pod, this would take on a value like: "spec.containers{name}" (where "name" refers to the name of the container that triggered the event) or if no container name is specified "spec.containers\[2\]" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object. |
-| `kind`            | `string` | Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| `name`            | `string` | Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| `namespace`       | `string` | Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| `resourceVersion` | `string` | Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency                                                                                                                                                                                                                                                                                                                                                                                         |
-| `uid`             | `string` | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Property          | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ----------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `apiVersion`      | `string` | API version of the referent.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| `fieldPath`       | `string` | If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers&#91;2&#93;. For example, if the object reference is to a container within a pod, this would take on a value like: "spec.containers{name}" (where "name" refers to the name of the container that triggered the event) or if no container name is specified "spec.containers&#91;2&#93;" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object. |
+| `kind`            | `string` | Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `name`            | `string` | Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| `namespace`       | `string` | Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| `resourceVersion` | `string` | Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency                                                                                                                                                                                                                                                                                                                                                                                                     |
+| `uid`             | `string` | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
 ### .spec.customDeploy { #_spec_customdeploy }
 
@@ -234,7 +234,7 @@ Type
     `array`
     ```
 
-### .spec.taints\[\] { #_spec_taints_2 }
+### .spec.taints&#91;&#93; { #_spec_taints_2 }
 
 Description
 :   The node this Taint is attached to has the "effect" on any pod that does not tolerate the Taint.
@@ -314,7 +314,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -335,7 +335,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
@@ -450,7 +450,7 @@ Type
     `array`
     ```
 
-### .status.hardware.nics\[\] { #_status_hardware_nics_2 }
+### .status.hardware.nics&#91;&#93; { #_status_hardware_nics_2 }
 
 Description
 :   NIC describes one network interface on the host.
@@ -474,7 +474,7 @@ Type
 | `vlans`      | `array`   | The VLANs available                                                                                                                                                                                           |
 | `vlans[]`    | `object`  | VLAN represents the name and ID of a VLAN.                                                                                                                                                                    |
 
-### .status.hardware.nics\[\].lldp { #_status_hardware_nics_lldp }
+### .status.hardware.nics&#91;&#93;.lldp { #_status_hardware_nics_lldp }
 
 Description
 :   LLDP data for this interface
@@ -490,7 +490,7 @@ Type
 | `switchID`         | `string` | The switch chassis ID from LLDP  |
 | `switchSystemName` | `string` | The switch system name from LLDP |
 
-### .status.hardware.nics\[\].vlans { #_status_hardware_nics_vlans }
+### .status.hardware.nics&#91;&#93;.vlans { #_status_hardware_nics_vlans }
 
 Description
 :   The VLANs available
@@ -500,7 +500,7 @@ Type
     `array`
     ```
 
-### .status.hardware.nics\[\].vlans\[\] { #_status_hardware_nics_vlans_2 }
+### .status.hardware.nics&#91;&#93;.vlans&#91;&#93; { #_status_hardware_nics_vlans_2 }
 
 Description
 :   VLAN represents the name and ID of a VLAN.
@@ -525,7 +525,7 @@ Type
     `array`
     ```
 
-### .status.hardware.storage\[\] { #_status_hardware_storage_2 }
+### .status.hardware.storage&#91;&#93; { #_status_hardware_storage_2 }
 
 Description
 :   Storage describes one storage device (disk, SSD, etc.) on the host.

@@ -2,7 +2,7 @@
 title: "ImageStreamMapping [image.openshift.io/v1]"
 ---
 
-# ImageStreamMapping \[image.openshift.io/v1\] { #imagestreammapping-image-openshift-io-v1 }
+# ImageStreamMapping &#91;image.openshift.io/v1&#93; { #imagestreammapping-image-openshift-io-v1 }
 
 Description
 :   ImageStreamMapping represents a mapping from a single image stream tag to a container image as well as the reference to the container image stream the image came from. This resource is used by privileged integrators to create an image resource and to associate it with an image stream in the status tags field. Creating an ImageStreamMapping will allow any user who can view the image stream to tag or pull that image, so only create mappings where the user has proven they have access to the image contents directly. The only operation supported for this resource is create and the metadata name and namespace should be set to the image stream containing the tag that should be updated.
@@ -69,7 +69,7 @@ Type
     `array`
     ```
 
-### .image.dockerImageLayers\[\] { #_image_dockerimagelayers_2 }
+### .image.dockerImageLayers&#91;&#93; { #_image_dockerimagelayers_2 }
 
 Description
 :   ImageLayer represents a single layer of the image. Some images may have multiple layers. Some may have none.
@@ -100,7 +100,7 @@ Type
     `array`
     ```
 
-### .image.dockerImageManifests\[\] { #_image_dockerimagemanifests_2 }
+### .image.dockerImageManifests&#91;&#93; { #_image_dockerimagemanifests_2 }
 
 Description
 :   ImageManifest represents sub-manifests of a manifest list. The Digest field points to a regular Image object.
@@ -136,7 +136,7 @@ Type
     `array`
     ```
 
-### .image.signatures\[\] { #_image_signatures_2 }
+### .image.signatures&#91;&#93; { #_image_signatures_2 }
 
 Description
 :   ImageSignature holds a signature of an image. It allows to verify image identity and possibly other claims as long as the signature is trusted. Based on this information it is possible to restrict runnable images to those matching cluster-wide policy. Mandatory fields should be parsed by clients doing image verification. The others are parsed from signature’s content by the server. They serve just an informative purpose.
@@ -167,7 +167,7 @@ Required
 | `signedClaims`  | `object (string)`                                                             | Contains claims from the signature.                                                                                                                                                                                                                                                                |
 | `type`          | `string`                                                                      | Required: Describes a type of stored blob.                                                                                                                                                                                                                                                         |
 
-### .image.signatures\[\].conditions { #_image_signatures_conditions }
+### .image.signatures&#91;&#93;.conditions { #_image_signatures_conditions }
 
 Description
 :   conditions represent the latest available observations of a signature’s current state.
@@ -177,7 +177,7 @@ Type
     `array`
     ```
 
-### .image.signatures\[\].conditions\[\] { #_image_signatures_conditions_2 }
+### .image.signatures&#91;&#93;.conditions&#91;&#93; { #_image_signatures_conditions_2 }
 
 Description
 :   SignatureCondition describes an image signature condition of particular kind at particular probe time.
@@ -200,7 +200,7 @@ Required
 | `status`             | `string`                                                          | status of the condition, one of True, False, Unknown.            |
 | `type`               | `string`                                                          | type of signature condition, Complete or Failed.                 |
 
-### .image.signatures\[\].issuedBy { #_image_signatures_issuedby }
+### .image.signatures&#91;&#93;.issuedBy { #_image_signatures_issuedby }
 
 Description
 :   SignatureIssuer holds information about an issuer of signing certificate or key.
@@ -215,7 +215,7 @@ Type
 | `commonName`   | `string` | Common name (e.g. openshift-signing-service). |
 | `organization` | `string` | organization name.                            |
 
-### .image.signatures\[\].issuedTo { #_image_signatures_issuedto }
+### .image.signatures&#91;&#93;.issuedTo { #_image_signatures_issuedto }
 
 Description
 :   SignatureSubject holds information about a person or entity who created the signature.

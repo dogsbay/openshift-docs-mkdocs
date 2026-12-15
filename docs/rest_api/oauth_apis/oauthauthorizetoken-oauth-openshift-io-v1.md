@@ -2,7 +2,7 @@
 title: "OAuthAuthorizeToken [oauth.openshift.io/v1]"
 ---
 
-# OAuthAuthorizeToken \[oauth.openshift.io/v1\] { #oauthauthorizetoken-oauth-openshift-io-v1 }
+# OAuthAuthorizeToken &#91;oauth.openshift.io/v1&#93; { #oauthauthorizetoken-oauth-openshift-io-v1 }
 
 Description
 :   OAuthAuthorizeToken describes an OAuth authorization token

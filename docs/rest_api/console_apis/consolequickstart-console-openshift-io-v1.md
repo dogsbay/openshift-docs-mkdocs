@@ -2,7 +2,7 @@
 title: "ConsoleQuickStart [console.openshift.io/v1]"
 ---
 
-# ConsoleQuickStart \[console.openshift.io/v1\] { #consolequickstart-console-openshift-io-v1 }
+# ConsoleQuickStart &#91;console.openshift.io/v1&#93; { #consolequickstart-console-openshift-io-v1 }
 
 Description
 :   ConsoleQuickStart is an extension for guiding user through various workflows in the OpenShift web console.
@@ -69,7 +69,7 @@ Type
     `array`
     ```
 
-### .spec.accessReviewResources\[\] { #_spec_accessreviewresources_2 }
+### .spec.accessReviewResources&#91;&#93; { #_spec_accessreviewresources_2 }
 
 Description
 :   ResourceAttributes includes the authorization attributes available for resource requests to the Authorizer interface
@@ -91,7 +91,7 @@ Type
 | `verb`          | `string` | Verb is a kubernetes resource API verb, like: get, list, watch, create, update, delete, proxy.  "\*" means all.                                                                                                                                                                                                                                          |
 | `version`       | `string` | Version is the API Version of the Resource.  "\*" means all.                                                                                                                                                                                                                                                                                             |
 
-### .spec.accessReviewResources\[\].fieldSelector { #_spec_accessreviewresources_fieldselector }
+### .spec.accessReviewResources&#91;&#93;.fieldSelector { #_spec_accessreviewresources_fieldselector }
 
 Description
 :   fieldSelector describes the limitation on access based on field.  It can only limit access, not broaden it.
@@ -107,7 +107,7 @@ Type
 | `requirements`   | `array`  | requirements is the parsed interpretation of a field selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood. |
 | `requirements[]` | `object` | FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                                                                                                                                            |
 
-### .spec.accessReviewResources\[\].fieldSelector.requirements { #_spec_accessreviewresources_fieldselector_requirements }
+### .spec.accessReviewResources&#91;&#93;.fieldSelector.requirements { #_spec_accessreviewresources_fieldselector_requirements }
 
 Description
 :   requirements is the parsed interpretation of a field selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood.
@@ -117,7 +117,7 @@ Type
     `array`
     ```
 
-### .spec.accessReviewResources\[\].fieldSelector.requirements\[\] { #_spec_accessreviewresources_fieldselector_requirements_2 }
+### .spec.accessReviewResources&#91;&#93;.fieldSelector.requirements&#91;&#93; { #_spec_accessreviewresources_fieldselector_requirements_2 }
 
 Description
 :   FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -137,7 +137,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. The list of operators may grow in the future.                     |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. |
 
-### .spec.accessReviewResources\[\].labelSelector { #_spec_accessreviewresources_labelselector }
+### .spec.accessReviewResources&#91;&#93;.labelSelector { #_spec_accessreviewresources_labelselector }
 
 Description
 :   labelSelector describes the limitation on access based on labels.  It can only limit access, not broaden it.
@@ -153,7 +153,7 @@ Type
 | `requirements`   | `array`  | requirements is the parsed interpretation of a label selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood. |
 | `requirements[]` | `object` | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                                                                                                                                        |
 
-### .spec.accessReviewResources\[\].labelSelector.requirements { #_spec_accessreviewresources_labelselector_requirements }
+### .spec.accessReviewResources&#91;&#93;.labelSelector.requirements { #_spec_accessreviewresources_labelselector_requirements }
 
 Description
 :   requirements is the parsed interpretation of a label selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood.
@@ -163,7 +163,7 @@ Type
     `array`
     ```
 
-### .spec.accessReviewResources\[\].labelSelector.requirements\[\] { #_spec_accessreviewresources_labelselector_requirements_2 }
+### .spec.accessReviewResources&#91;&#93;.labelSelector.requirements&#91;&#93; { #_spec_accessreviewresources_labelselector_requirements_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -193,7 +193,7 @@ Type
     `array`
     ```
 
-### .spec.tasks\[\] { #_spec_tasks_2 }
+### .spec.tasks&#91;&#93; { #_spec_tasks_2 }
 
 Description
 :   ConsoleQuickStartTask is a single step in a Quick Start.
@@ -214,7 +214,7 @@ Required
 | `summary`     | `object` | summary contains information about the passed step.                                                                                                                                   |
 | `title`       | `string` | title describes the task and is displayed as a step heading.                                                                                                                          |
 
-### .spec.tasks\[\].review { #_spec_tasks_review }
+### .spec.tasks&#91;&#93;.review { #_spec_tasks_review }
 
 Description
 :   review contains instructions to validate the task is complete. The user will select 'Yes' or 'No'. using a radio button, which indicates whether the step was completed successfully.
@@ -233,7 +233,7 @@ Required
 | `failedTaskHelp` | `string` | failedTaskHelp contains suggestions for a failed task review and is shown at the end of task. (includes markdown)                 |
 | `instructions`   | `string` | instructions contains steps that user needs to take in order to validate his work after going through a task. (includes markdown) |
 
-### .spec.tasks\[\].summary { #_spec_tasks_summary }
+### .spec.tasks&#91;&#93;.summary { #_spec_tasks_summary }
 
 Description
 :   summary contains information about the passed step.

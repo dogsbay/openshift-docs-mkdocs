@@ -92,7 +92,7 @@ In the following table, features are marked with the following statuses:
 | Hosted control planes for OpenShift Container Platform on RHOSP                            | Technology Preview   | Technology Preview   | Technology Preview   |
 | Custom taints and tolerations                                                              | Technology Preview   | Technology Preview   | Technology Preview   |
 | NVIDIA GPU devices on hosted control planes for OpenShift Virtualization                   | Technology Preview   | Technology Preview   | Technology Preview   |
-| Hosted control planes for OpenShift Virtualization on IBM Z <sup>\[1\]</sup>               | Not Available        | Technology Preview   | General Availability |
+| Hosted control planes for OpenShift Virtualization on IBM Z <sup>&#91;1&#93;</sup>         | Not Available        | Technology Preview   | General Availability |
 | Hosted control planes on IBM Z in a disconnected environment                               | General Availability | General Availability | General Availability |
 | Hosted control planes for OpenShift Container Platform on Microsoft Azure                  | Not Available        | Not Available        | Technology Preview   |
 | Backup and restore with the etcd snapshot method                                           | Not Available        | Not Available        | Technology Preview   |

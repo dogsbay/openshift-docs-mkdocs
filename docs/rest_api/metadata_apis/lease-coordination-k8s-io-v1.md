@@ -2,7 +2,7 @@
 title: "Lease [coordination.k8s.io/v1]"
 ---
 
-# Lease \[coordination.k8s.io/v1\] { #lease-coordination-k8s-io-v1 }
+# Lease &#91;coordination.k8s.io/v1&#93; { #lease-coordination-k8s-io-v1 }
 
 Description
 :   Lease defines a lease concept.

@@ -2,7 +2,7 @@
 title: "Console [operator.openshift.io/v1]"
 ---
 
-# Console \[operator.openshift.io/v1\] { #console-operator-openshift-io-v1 }
+# Console &#91;operator.openshift.io/v1&#93; { #console-operator-openshift-io-v1 }
 
 Description
 :   Console provides a means to configure an operator to manage the console.
@@ -101,7 +101,7 @@ Type
     `array`
     ```
 
-### .spec.customization.capabilities\[\] { #_spec_customization_capabilities_2 }
+### .spec.customization.capabilities&#91;&#93; { #_spec_customization_capabilities_2 }
 
 Description
 :   Capabilities contains set of UI capabilities and their state in the console UI.
@@ -120,7 +120,7 @@ Required
 | `name`       | `string` | name is the unique name of a capability. Available capabilities are LightspeedButton, GettingStartedBanner, and GuidedTour. |
 | `visibility` | `object` | visibility defines the visibility state of the capability.                                                                  |
 
-### .spec.customization.capabilities\[\].visibility { #_spec_customization_capabilities_visibility }
+### .spec.customization.capabilities&#91;&#93;.visibility { #_spec_customization_capabilities_visibility }
 
 Description
 :   visibility defines the visibility state of the capability.
@@ -178,7 +178,7 @@ Type
     `array`
     ```
 
-### .spec.customization.developerCatalog.categories\[\] { #_spec_customization_developercatalog_categories_2 }
+### .spec.customization.developerCatalog.categories&#91;&#93; { #_spec_customization_developercatalog_categories_2 }
 
 Description
 :   DeveloperConsoleCatalogCategory for the developer console catalog.
@@ -200,7 +200,7 @@ Required
 | `subcategories[]` | `object`         | DeveloperConsoleCatalogCategoryMeta are the key identifiers of a developer catalog category.                                                                 |
 | `tags`            | `array (string)` | tags is a list of strings that will match the category. A selected category show all items which has at least one overlapping tag between category and item. |
 
-### .spec.customization.developerCatalog.categories\[\].subcategories { #_spec_customization_developercatalog_categories_subcategories }
+### .spec.customization.developerCatalog.categories&#91;&#93;.subcategories { #_spec_customization_developercatalog_categories_subcategories }
 
 Description
 :   subcategories defines a list of child categories.
@@ -210,7 +210,7 @@ Type
     `array`
     ```
 
-### .spec.customization.developerCatalog.categories\[\].subcategories\[\] { #_spec_customization_developercatalog_categories_subcategories_2 }
+### .spec.customization.developerCatalog.categories&#91;&#93;.subcategories&#91;&#93; { #_spec_customization_developercatalog_categories_subcategories_2 }
 
 Description
 :   DeveloperConsoleCatalogCategoryMeta are the key identifiers of a developer catalog category.
@@ -259,7 +259,7 @@ Type
     `array`
     ```
 
-### .spec.customization.logos\[\] { #_spec_customization_logos_2 }
+### .spec.customization.logos&#91;&#93; { #_spec_customization_logos_2 }
 
 Description
 :   Logo defines a configuration based on theme modes for the console UI logo.
@@ -279,7 +279,7 @@ Required
 | `themes[]` | `object` | Theme defines a theme mode for the console UI.                                                                                                                                                                                                                                                                                                                                                                                       |
 | `type`     | `string` | type specifies the type of the logo for the console UI. It determines whether the logo is for the masthead or favicon. type is a required field that allows values of Masthead and Favicon. When set to "Masthead", the logo will be used in the masthead and about modal of the console UI. When set to "Favicon", the logo will be used as the favicon of the console UI.                                                          |
 
-### .spec.customization.logos\[\].themes { #_spec_customization_logos_themes }
+### .spec.customization.logos&#91;&#93;.themes { #_spec_customization_logos_themes }
 
 Description
 :   themes specifies the themes for the console UI logo. themes is a required field that allows a list of themes. Each item in the themes list must have a unique mode and a source field. Each mode determines whether the logo is for the dark or light mode of the console UI. If a theme is not specified, the default OpenShift logo will be displayed for that theme. There must be at least one entry and no more than 2 entries.
@@ -289,7 +289,7 @@ Type
     `array`
     ```
 
-### .spec.customization.logos\[\].themes\[\] { #_spec_customization_logos_themes_2 }
+### .spec.customization.logos&#91;&#93;.themes&#91;&#93; { #_spec_customization_logos_themes_2 }
 
 Description
 :   Theme defines a theme mode for the console UI.
@@ -308,7 +308,7 @@ Required
 | `mode`   | `string` | mode is used to specify what theme mode a logo will apply to in the console UI. mode is a required field that allows values of Dark and Light. When set to Dark, the logo file referenced in the 'file' field will be used when an end-user of the console UI enables the Dark mode. When set to Light, the logo file referenced in the 'file' field will be used when an end-user of the console UI enables the Light mode.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | `source` | `object` | source is used by the console to locate the specified file containing a custom logo. source is a required field that references a ConfigMap name and key that contains the custom logo file in the openshift-config namespace. You can create it with a command like: - 'oc create configmap custom-logos-config --namespace=openshift-config --from-file=/path/to/file' The ConfigMap key must include the file extension so that the console serves the file with the correct MIME type. The recommended file format for the Masthead and Favicon logos is SVG, but other file formats are allowed if supported by the browser. The logo image size must be less than 1 MB due to constraints on the ConfigMap size. For more information, see the documentation: https://docs.redhat.com/en/documentation/openshift_container_platform/4.19/html/web_console/customizing-web-console#customizing-web-console |
 
-### .spec.customization.logos\[\].themes\[\].source { #_spec_customization_logos_themes_source }
+### .spec.customization.logos&#91;&#93;.themes&#91;&#93;.source { #_spec_customization_logos_themes_source }
 
 Description
 :   source is used by the console to locate the specified file containing a custom logo. source is a required field that references a ConfigMap name and key that contains the custom logo file in the openshift-config namespace. You can create it with a command like:
@@ -328,7 +328,7 @@ Required
 | `configMap` | `object` | configMap specifies the ConfigMap sourcing details such as the name of the ConfigMap and the key for the file. The ConfigMap must exist in the openshift-config namespace. Required when from is "ConfigMap", and forbidden otherwise.                                      |
 | `from`      | `string` | from is a required field to specify the source type of the file reference. Allowed values are ConfigMap. When set to ConfigMap, the file will be sourced from a ConfigMap in the openshift-config namespace. The configMap field must be set when from is set to ConfigMap. |
 
-### .spec.customization.logos\[\].themes\[\].source.configMap { #_spec_customization_logos_themes_source_configmap }
+### .spec.customization.logos&#91;&#93;.themes&#91;&#93;.source.configMap { #_spec_customization_logos_themes_source_configmap }
 
 Description
 :   configMap specifies the ConfigMap sourcing details such as the name of the ConfigMap and the key for the file. The ConfigMap must exist in the openshift-config namespace. Required when from is "ConfigMap", and forbidden otherwise.
@@ -357,7 +357,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\] { #_spec_customization_perspectives_2 }
+### .spec.customization.perspectives&#91;&#93; { #_spec_customization_perspectives_2 }
 
 Description
 :   Perspective defines a perspective that cluster admins want to show/hide in the perspective switcher dropdown
@@ -378,7 +378,7 @@ Required
 | `pinnedResources[]` | `object` | PinnedResourceReference includes the group, version and type of resource                                                                                                                                                                                                                                                                                                                                                                                             |
 | `visibility`        | `object` | visibility defines the state of perspective along with access review checks if needed for that perspective.                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.customization.perspectives\[\].pinnedResources { #_spec_customization_perspectives_pinnedresources }
+### .spec.customization.perspectives&#91;&#93;.pinnedResources { #_spec_customization_perspectives_pinnedresources }
 
 Description
 :   pinnedResources defines the list of default pinned resources that users will see on the perspective navigation if they have not customized these pinned resources themselves. The list of available Kubernetes resources could be read via `kubectl api-resources`. The console will also provide a configuration UI and a YAML snippet that will list the available resources that can be pinned to the navigation. Incorrect or unknown resources will be ignored.
@@ -388,7 +388,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].pinnedResources\[\] { #_spec_customization_perspectives_pinnedresources_2 }
+### .spec.customization.perspectives&#91;&#93;.pinnedResources&#91;&#93; { #_spec_customization_perspectives_pinnedresources_2 }
 
 Description
 :   PinnedResourceReference includes the group, version and type of resource
@@ -409,7 +409,7 @@ Required
 | `resource` | `string` | resource is the type that is being referenced. It is normally the plural form of the resource kind in lowercase. This value should consist of only lowercase alphanumeric characters and hyphens. Example: "deployments", "deploymentconfigs", "pods", etc. |
 | `version`  | `string` | version is the API Version of the Resource. This value should consist of only lowercase alphanumeric characters. Example: "v1", "v1beta1", etc.                                                                                                             |
 
-### .spec.customization.perspectives\[\].visibility { #_spec_customization_perspectives_visibility }
+### .spec.customization.perspectives&#91;&#93;.visibility { #_spec_customization_perspectives_visibility }
 
 Description
 :   visibility defines the state of perspective along with access review checks if needed for that perspective.
@@ -427,7 +427,7 @@ Required
 | `accessReview` | `object` | accessReview defines required and missing access review checks.                          |
 | `state`        | `string` | state defines the perspective is enabled or disabled or access review check is required. |
 
-### .spec.customization.perspectives\[\].visibility.accessReview { #_spec_customization_perspectives_visibility_accessreview }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview { #_spec_customization_perspectives_visibility_accessreview }
 
 Description
 :   accessReview defines required and missing access review checks.
@@ -444,7 +444,7 @@ Type
 | `required`   | `array`  | required defines a list of permission checks. The perspective will only be shown when all checks are successful. When omitted, the access review is skipped and the perspective will not be shown unless it is required to do so based on the configuration of the missing access review list. |
 | `required[]` | `object` | ResourceAttributes includes the authorization attributes available for resource requests to the Authorizer interface                                                                                                                                                                           |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing { #_spec_customization_perspectives_visibility_accessreview_missing }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing { #_spec_customization_perspectives_visibility_accessreview_missing }
 
 Description
 :   missing defines a list of permission checks. The perspective will only be shown when at least one check fails. When omitted, the access review is skipped and the perspective will not be shown unless it is required to do so based on the configuration of the required access review list.
@@ -454,7 +454,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\] { #_spec_customization_perspectives_visibility_accessreview_missing_2 }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93; { #_spec_customization_perspectives_visibility_accessreview_missing_2 }
 
 Description
 :   ResourceAttributes includes the authorization attributes available for resource requests to the Authorizer interface
@@ -476,7 +476,7 @@ Type
 | `verb`          | `string` | Verb is a kubernetes resource API verb, like: get, list, watch, create, update, delete, proxy.  "\*" means all.                                                                                                                                                                                                                                          |
 | `version`       | `string` | Version is the API Version of the Resource.  "\*" means all.                                                                                                                                                                                                                                                                                             |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\].fieldSelector { #_spec_customization_perspectives_visibility_accessreview_missing_fieldselector }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93;.fieldSelector { #_spec_customization_perspectives_visibility_accessreview_missing_fieldselector }
 
 Description
 :   fieldSelector describes the limitation on access based on field.  It can only limit access, not broaden it.
@@ -492,7 +492,7 @@ Type
 | `requirements`   | `array`  | requirements is the parsed interpretation of a field selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood. |
 | `requirements[]` | `object` | FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                                                                                                                                            |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\].fieldSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_missing_fieldselector_requirements }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93;.fieldSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_missing_fieldselector_requirements }
 
 Description
 :   requirements is the parsed interpretation of a field selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood.
@@ -502,7 +502,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\].fieldSelector.requirements\[\] { #_spec_customization_perspectives_visibility_accessreview_missing_fieldselector_requirements_2 }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93;.fieldSelector.requirements&#91;&#93; { #_spec_customization_perspectives_visibility_accessreview_missing_fieldselector_requirements_2 }
 
 Description
 :   FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -522,7 +522,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. The list of operators may grow in the future.                     |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\].labelSelector { #_spec_customization_perspectives_visibility_accessreview_missing_labelselector }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93;.labelSelector { #_spec_customization_perspectives_visibility_accessreview_missing_labelselector }
 
 Description
 :   labelSelector describes the limitation on access based on labels.  It can only limit access, not broaden it.
@@ -538,7 +538,7 @@ Type
 | `requirements`   | `array`  | requirements is the parsed interpretation of a label selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood. |
 | `requirements[]` | `object` | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                                                                                                                                        |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\].labelSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_missing_labelselector_requirements }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93;.labelSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_missing_labelselector_requirements }
 
 Description
 :   requirements is the parsed interpretation of a label selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood.
@@ -548,7 +548,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].visibility.accessReview.missing\[\].labelSelector.requirements\[\] { #_spec_customization_perspectives_visibility_accessreview_missing_labelselector_requirements_2 }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.missing&#91;&#93;.labelSelector.requirements&#91;&#93; { #_spec_customization_perspectives_visibility_accessreview_missing_labelselector_requirements_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -568,7 +568,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.                                                                                                                       |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch. |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required { #_spec_customization_perspectives_visibility_accessreview_required }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required { #_spec_customization_perspectives_visibility_accessreview_required }
 
 Description
 :   required defines a list of permission checks. The perspective will only be shown when all checks are successful. When omitted, the access review is skipped and the perspective will not be shown unless it is required to do so based on the configuration of the missing access review list.
@@ -578,7 +578,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\] { #_spec_customization_perspectives_visibility_accessreview_required_2 }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93; { #_spec_customization_perspectives_visibility_accessreview_required_2 }
 
 Description
 :   ResourceAttributes includes the authorization attributes available for resource requests to the Authorizer interface
@@ -600,7 +600,7 @@ Type
 | `verb`          | `string` | Verb is a kubernetes resource API verb, like: get, list, watch, create, update, delete, proxy.  "\*" means all.                                                                                                                                                                                                                                          |
 | `version`       | `string` | Version is the API Version of the Resource.  "\*" means all.                                                                                                                                                                                                                                                                                             |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\].fieldSelector { #_spec_customization_perspectives_visibility_accessreview_required_fieldselector }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93;.fieldSelector { #_spec_customization_perspectives_visibility_accessreview_required_fieldselector }
 
 Description
 :   fieldSelector describes the limitation on access based on field.  It can only limit access, not broaden it.
@@ -616,7 +616,7 @@ Type
 | `requirements`   | `array`  | requirements is the parsed interpretation of a field selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood. |
 | `requirements[]` | `object` | FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                                                                                                                                            |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\].fieldSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_required_fieldselector_requirements }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93;.fieldSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_required_fieldselector_requirements }
 
 Description
 :   requirements is the parsed interpretation of a field selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood.
@@ -626,7 +626,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\].fieldSelector.requirements\[\] { #_spec_customization_perspectives_visibility_accessreview_required_fieldselector_requirements_2 }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93;.fieldSelector.requirements&#91;&#93; { #_spec_customization_perspectives_visibility_accessreview_required_fieldselector_requirements_2 }
 
 Description
 :   FieldSelectorRequirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -646,7 +646,7 @@ Required
 | `operator` | `string`         | operator represents a key’s relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. The list of operators may grow in the future.                     |
 | `values`   | `array (string)` | values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\].labelSelector { #_spec_customization_perspectives_visibility_accessreview_required_labelselector }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93;.labelSelector { #_spec_customization_perspectives_visibility_accessreview_required_labelselector }
 
 Description
 :   labelSelector describes the limitation on access based on labels.  It can only limit access, not broaden it.
@@ -662,7 +662,7 @@ Type
 | `requirements`   | `array`  | requirements is the parsed interpretation of a label selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood. |
 | `requirements[]` | `object` | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                                                                                                                                        |
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\].labelSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_required_labelselector_requirements }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93;.labelSelector.requirements { #_spec_customization_perspectives_visibility_accessreview_required_labelselector_requirements }
 
 Description
 :   requirements is the parsed interpretation of a label selector. All requirements must be met for a resource instance to match the selector. Webhook implementations should handle requirements, but how to handle them is up to the webhook. Since requirements can only limit the request, it is safe to authorize as unlimited request if the requirements are not understood.
@@ -672,7 +672,7 @@ Type
     `array`
     ```
 
-### .spec.customization.perspectives\[\].visibility.accessReview.required\[\].labelSelector.requirements\[\] { #_spec_customization_perspectives_visibility_accessreview_required_labelselector_requirements_2 }
+### .spec.customization.perspectives&#91;&#93;.visibility.accessReview.required&#91;&#93;.labelSelector.requirements&#91;&#93; { #_spec_customization_perspectives_visibility_accessreview_required_labelselector_requirements_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -829,7 +829,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -862,7 +862,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

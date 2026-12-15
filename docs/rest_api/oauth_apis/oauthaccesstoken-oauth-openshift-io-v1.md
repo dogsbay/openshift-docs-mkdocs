@@ -2,7 +2,7 @@
 title: "OAuthAccessToken [oauth.openshift.io/v1]"
 ---
 
-# OAuthAccessToken \[oauth.openshift.io/v1\] { #oauthaccesstoken-oauth-openshift-io-v1 }
+# OAuthAccessToken &#91;oauth.openshift.io/v1&#93; { #oauthaccesstoken-oauth-openshift-io-v1 }
 
 Description
 :   OAuthAccessToken describes an OAuth access token. The name of a token must be prefixed with a `sha256~` string, must not contain "/" or "%" characters and must be at least 32 characters long.

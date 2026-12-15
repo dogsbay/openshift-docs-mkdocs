@@ -2,7 +2,7 @@
 title: "Metal3RemediationTemplate [infrastructure.cluster.x-k8s.io/v1beta1]"
 ---
 
-# Metal3RemediationTemplate \[infrastructure.cluster.x-k8s.io/v1beta1\] { #metal3remediationtemplate-infrastructure-cluster-x-k8s-io-v1beta1 }
+# Metal3RemediationTemplate &#91;infrastructure.cluster.x-k8s.io/v1beta1&#93; { #metal3remediationtemplate-infrastructure-cluster-x-k8s-io-v1beta1 }
 
 Description
 :   Metal3RemediationTemplate is the Schema for the metal3remediationtemplates API.

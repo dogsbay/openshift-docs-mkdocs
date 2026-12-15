@@ -2,7 +2,7 @@
 title: "ReferenceGrant [gateway.networking.k8s.io/v1beta1]"
 ---
 
-# ReferenceGrant \[gateway.networking.k8s.io/v1beta1\] { #referencegrant-gateway-networking-k8s-io-v1beta1 }
+# ReferenceGrant &#91;gateway.networking.k8s.io/v1beta1&#93; { #referencegrant-gateway-networking-k8s-io-v1beta1 }
 
 Description
 :   ReferenceGrant identifies kinds of resources in other namespaces that are trusted to reference the specified kinds of resources in the same namespace as the policy.
@@ -60,7 +60,7 @@ Type
     `array`
     ```
 
-### .spec.from\[\] { #_spec_from_2 }
+### .spec.from&#91;&#93; { #_spec_from_2 }
 
 Description
 :   ReferenceGrantFrom describes trusted namespaces and kinds.
@@ -93,7 +93,7 @@ Type
     `array`
     ```
 
-### .spec.to\[\] { #_spec_to_2 }
+### .spec.to&#91;&#93; { #_spec_to_2 }
 
 Description
 :   ReferenceGrantTo describes what Kinds are allowed as targets of the references.

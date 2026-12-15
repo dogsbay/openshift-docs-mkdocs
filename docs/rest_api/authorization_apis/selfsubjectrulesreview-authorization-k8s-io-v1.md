@@ -2,7 +2,7 @@
 title: "SelfSubjectRulesReview [authorization.k8s.io/v1]"
 ---
 
-# SelfSubjectRulesReview \[authorization.k8s.io/v1\] { #selfsubjectrulesreview-authorization-k8s-io-v1 }
+# SelfSubjectRulesReview &#91;authorization.k8s.io/v1&#93; { #selfsubjectrulesreview-authorization-k8s-io-v1 }
 
 Description
 :   SelfSubjectRulesReview enumerates the set of actions the current user can perform within a namespace. The returned list of actions may be incomplete depending on the server’s authorization mode, and any errors experienced during the evaluation. SelfSubjectRulesReview should be used by UIs to show/hide actions, or to quickly let an end user reason about their permissions. It should NOT Be used by external systems to drive authorization decisions as this raises confused deputy, cache lifetime/revocation, and correctness concerns. SubjectAccessReview, and LocalAccessReview are the correct way to defer authorization decisions to the API server.
@@ -73,7 +73,7 @@ Type
     `array`
     ```
 
-### .status.nonResourceRules\[\] { #_status_nonresourcerules_2 }
+### .status.nonResourceRules&#91;&#93; { #_status_nonresourcerules_2 }
 
 Description
 :   NonResourceRule holds information that describes a rule for the non-resource
@@ -101,7 +101,7 @@ Type
     `array`
     ```
 
-### .status.resourceRules\[\] { #_status_resourcerules_2 }
+### .status.resourceRules&#91;&#93; { #_status_resourcerules_2 }
 
 Description
 :   ResourceRule is the list of actions the subject is allowed to perform on resources. The list ordering isn’t significant, may contain duplicates, and possibly be incomplete.

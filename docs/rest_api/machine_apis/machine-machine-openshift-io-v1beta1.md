@@ -2,7 +2,7 @@
 title: "Machine [machine.openshift.io/v1beta1]"
 ---
 
-# Machine \[machine.openshift.io/v1beta1\] { #machine-machine-openshift-io-v1beta1 }
+# Machine &#91;machine.openshift.io/v1beta1&#93; { #machine-machine-openshift-io-v1beta1 }
 
 Description
 :   Machine is the Schema for the machines API Compatibility level 2: Stable within a major release for a minimum of 9 months or 3 minor releases (whichever is longer).
@@ -68,7 +68,7 @@ Type
     `array`
     ```
 
-### .spec.lifecycleHooks.preDrain\[\] { #_spec_lifecyclehooks_predrain_2 }
+### .spec.lifecycleHooks.preDrain&#91;&#93; { #_spec_lifecyclehooks_predrain_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -97,7 +97,7 @@ Type
     `array`
     ```
 
-### .spec.lifecycleHooks.preTerminate\[\] { #_spec_lifecyclehooks_preterminate_2 }
+### .spec.lifecycleHooks.preTerminate&#91;&#93; { #_spec_lifecyclehooks_preterminate_2 }
 
 Description
 :   LifecycleHook represents a single instance of a lifecycle hook
@@ -146,7 +146,7 @@ Type
     `array`
     ```
 
-### .spec.metadata.ownerReferences\[\] { #_spec_metadata_ownerreferences_2 }
+### .spec.metadata.ownerReferences&#91;&#93; { #_spec_metadata_ownerreferences_2 }
 
 Description
 :   OwnerReference contains enough information to let you identify an owning object. An owning object must be in the same namespace as the dependent, or be cluster-scoped, so there is no namespace field.
@@ -195,7 +195,7 @@ Type
     `array`
     ```
 
-### .spec.taints\[\] { #_spec_taints_2 }
+### .spec.taints&#91;&#93; { #_spec_taints_2 }
 
 Description
 :   The node this Taint is attached to has the "effect" on any pod that does not tolerate the Taint.
@@ -250,7 +250,7 @@ Type
     `array`
     ```
 
-### .status.addresses\[\] { #_status_addresses_2 }
+### .status.addresses&#91;&#93; { #_status_addresses_2 }
 
 Description
 :   NodeAddress contains information for the node’s address.
@@ -279,7 +279,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition defines an observation of a Machine API resource operational state.
@@ -330,15 +330,15 @@ Type
     `object`
     ```
 
-| Property          | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ----------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `apiVersion`      | `string` | API version of the referent.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| `fieldPath`       | `string` | If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers\[2\]. For example, if the object reference is to a container within a pod, this would take on a value like: "spec.containers{name}" (where "name" refers to the name of the container that triggered the event) or if no container name is specified "spec.containers\[2\]" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object. |
-| `kind`            | `string` | Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| `name`            | `string` | Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| `namespace`       | `string` | Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| `resourceVersion` | `string` | Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency                                                                                                                                                                                                                                                                                                                                                                                         |
-| `uid`             | `string` | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Property          | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ----------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `apiVersion`      | `string` | API version of the referent.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| `fieldPath`       | `string` | If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers&#91;2&#93;. For example, if the object reference is to a container within a pod, this would take on a value like: "spec.containers{name}" (where "name" refers to the name of the container that triggered the event) or if no container name is specified "spec.containers&#91;2&#93;" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object. |
+| `kind`            | `string` | Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `name`            | `string` | Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| `namespace`       | `string` | Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| `resourceVersion` | `string` | Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency                                                                                                                                                                                                                                                                                                                                                                                                     |
+| `uid`             | `string` | UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
 ## API endpoints { #_api_endpoints }
 

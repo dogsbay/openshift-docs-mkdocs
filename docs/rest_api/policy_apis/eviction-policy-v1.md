@@ -2,7 +2,7 @@
 title: "Eviction [policy/v1]"
 ---
 
-# Eviction \[policy/v1\] { #eviction-policy-v1 }
+# Eviction &#91;policy/v1&#93; { #eviction-policy-v1 }
 
 Description
 :   Eviction evicts a pod from its node subject to certain policies and safety constraints. This is a subresource of Pod.  A request to cause such an eviction is created by POSTing to …​/pods/&lt;pod name>/evictions.

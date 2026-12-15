@@ -2,7 +2,7 @@
 title: "IngressController [operator.openshift.io/v1]"
 ---
 
-# IngressController \[operator.openshift.io/v1\] { #ingresscontroller-operator-openshift-io-v1 }
+# IngressController &#91;operator.openshift.io/v1&#93; { #ingresscontroller-operator-openshift-io-v1 }
 
 Description
 :   IngressController describes a managed ingress controller for the cluster. The controller can service OpenShift Route and Kubernetes Ingress resources.
@@ -448,24 +448,24 @@ Type
     `object`
     ```
 
-| Property     | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| ------------ | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `request`    | `array`  | request is a list of HTTP request headers to modify. Actions defined here will modify the request headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for request headers will be executed before Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 request header actions may be configured. Sample fetchers allowed are "req.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%\[req.hdr(X-target),lower\]", "%{+Q}\[ssl_c_der,base64\]".     |
-| `request[]`  | `object` | IngressControllerHTTPHeader specifies configuration for setting or deleting an HTTP header.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| `response`   | `array`  | response is a list of HTTP response headers to modify. Actions defined here will modify the response headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for response headers will be executed after Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 response header actions may be configured. Sample fetchers allowed are "res.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%\[res.hdr(X-target),lower\]", "%{+Q}\[ssl_c_der,base64\]". |
-| `response[]` | `object` | IngressControllerHTTPHeader specifies configuration for setting or deleting an HTTP header.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Property     | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| ------------ | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `request`    | `array`  | request is a list of HTTP request headers to modify. Actions defined here will modify the request headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for request headers will be executed before Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 request header actions may be configured. Sample fetchers allowed are "req.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%&#91;req.hdr(X-target),lower&#93;", "%{+Q}&#91;ssl_c_der,base64&#93;".     |
+| `request[]`  | `object` | IngressControllerHTTPHeader specifies configuration for setting or deleting an HTTP header.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| `response`   | `array`  | response is a list of HTTP response headers to modify. Actions defined here will modify the response headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for response headers will be executed after Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 response header actions may be configured. Sample fetchers allowed are "res.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%&#91;res.hdr(X-target),lower&#93;", "%{+Q}&#91;ssl_c_der,base64&#93;". |
+| `response[]` | `object` | IngressControllerHTTPHeader specifies configuration for setting or deleting an HTTP header.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 ### .spec.httpHeaders.actions.request { #_spec_httpheaders_actions_request }
 
 Description
-:   request is a list of HTTP request headers to modify. Actions defined here will modify the request headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for request headers will be executed before Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 request header actions may be configured. Sample fetchers allowed are "req.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%\[req.hdr(X-target),lower\]", "%{+Q}\[ssl_c_der,base64\]".
+:   request is a list of HTTP request headers to modify. Actions defined here will modify the request headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for request headers will be executed before Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 request header actions may be configured. Sample fetchers allowed are "req.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%&#91;req.hdr(X-target),lower&#93;", "%{+Q}&#91;ssl_c_der,base64&#93;".
 
 Type
 :   ```
     `array`
     ```
 
-### .spec.httpHeaders.actions.request\[\] { #_spec_httpheaders_actions_request_2 }
+### .spec.httpHeaders.actions.request&#91;&#93; { #_spec_httpheaders_actions_request_2 }
 
 Description
 :   IngressControllerHTTPHeader specifies configuration for setting or deleting an HTTP header.
@@ -479,12 +479,12 @@ Required
 :   - `action`
     - `name`
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| -------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `action` | `object` | action specifies actions to perform on headers, such as setting or deleting headers.                                                                                                                                                                                                                                                                                                                                                                                               |
-| `name`   | `string` | name specifies the name of a header on which to perform an action. Its value must be a valid HTTP header name as defined in RFC 2616 section 4.2. The name must consist only of alphanumeric and the following special characters, "-!#$%&amp;'\*+.^\_\`". The following header names are reserved and may not be modified via this API: Strict-Transport-Security, Proxy, Host, Cookie, Set-Cookie. It must be no more than 255 characters in length. Header name must be unique. |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `action` | `object` | action specifies actions to perform on headers, such as setting or deleting headers.                                                                                                                                                                                                                                                                                                                                                                                                   |
+| `name`   | `string` | name specifies the name of a header on which to perform an action. Its value must be a valid HTTP header name as defined in RFC 2616 section 4.2. The name must consist only of alphanumeric and the following special characters, "-!#&#36;%&amp;'\*+.^\_\`". The following header names are reserved and may not be modified via this API: Strict-Transport-Security, Proxy, Host, Cookie, Set-Cookie. It must be no more than 255 characters in length. Header name must be unique. |
 
-### .spec.httpHeaders.actions.request\[\].action { #_spec_httpheaders_actions_request_action }
+### .spec.httpHeaders.actions.request&#91;&#93;.action { #_spec_httpheaders_actions_request_action }
 
 Description
 :   action specifies actions to perform on headers, such as setting or deleting headers.
@@ -502,7 +502,7 @@ Required
 | `set`    | `object` | set specifies how the HTTP header should be set. This field is required when type is Set and forbidden otherwise.                                                                                                           |
 | `type`   | `string` | type defines the type of the action to be applied on the header. Possible values are Set or Delete. Set allows you to set HTTP request and response headers. Delete allows you to delete HTTP request and response headers. |
 
-### .spec.httpHeaders.actions.request\[\].action.set { #_spec_httpheaders_actions_request_action_set }
+### .spec.httpHeaders.actions.request&#91;&#93;.action.set { #_spec_httpheaders_actions_request_action_set }
 
 Description
 :   set specifies how the HTTP header should be set. This field is required when type is Set and forbidden otherwise.
@@ -515,21 +515,21 @@ Type
 Required
 :   - `value`
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `value`  | `string` | value specifies a header value. Dynamic values can be added. The value will be interpreted as an HAProxy format string as defined in http://cbonte.github.io/haproxy-dconv/2.6/configuration.html#8.2.6  and may use HAProxy’s %\[\] syntax and otherwise must be a valid HTTP header value as defined in https://datatracker.ietf.org/doc/html/rfc7230#section-3.2. The value of this field must be no more than 16384 characters in length. Note that the total size of all net added headers **after** interpolating dynamic values must not exceed the value of spec.tuningOptions.headerBufferMaxRewriteBytes on the IngressController. |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `value`  | `string` | value specifies a header value. Dynamic values can be added. The value will be interpreted as an HAProxy format string as defined in http://cbonte.github.io/haproxy-dconv/2.6/configuration.html#8.2.6  and may use HAProxy’s %&#91;&#93; syntax and otherwise must be a valid HTTP header value as defined in https://datatracker.ietf.org/doc/html/rfc7230#section-3.2. The value of this field must be no more than 16384 characters in length. Note that the total size of all net added headers **after** interpolating dynamic values must not exceed the value of spec.tuningOptions.headerBufferMaxRewriteBytes on the IngressController. |
 
 ### .spec.httpHeaders.actions.response { #_spec_httpheaders_actions_response }
 
 Description
-:   response is a list of HTTP response headers to modify. Actions defined here will modify the response headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for response headers will be executed after Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 response header actions may be configured. Sample fetchers allowed are "res.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%\[res.hdr(X-target),lower\]", "%{+Q}\[ssl_c_der,base64\]".
+:   response is a list of HTTP response headers to modify. Actions defined here will modify the response headers of all requests passing through an ingress controller. These actions are applied to all Routes i.e. for all connections handled by the ingress controller defined within a cluster. IngressController actions for response headers will be executed after Route actions. Currently, actions may define to either `Set` or `Delete` headers values. Actions are applied in sequence as defined in this list. A maximum of 20 response header actions may be configured. Sample fetchers allowed are "res.hdr" and "ssl_c_der". Converters allowed are "lower" and "base64". Example header values: "%&#91;res.hdr(X-target),lower&#93;", "%{+Q}&#91;ssl_c_der,base64&#93;".
 
 Type
 :   ```
     `array`
     ```
 
-### .spec.httpHeaders.actions.response\[\] { #_spec_httpheaders_actions_response_2 }
+### .spec.httpHeaders.actions.response&#91;&#93; { #_spec_httpheaders_actions_response_2 }
 
 Description
 :   IngressControllerHTTPHeader specifies configuration for setting or deleting an HTTP header.
@@ -543,12 +543,12 @@ Required
 :   - `action`
     - `name`
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| -------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `action` | `object` | action specifies actions to perform on headers, such as setting or deleting headers.                                                                                                                                                                                                                                                                                                                                                                                               |
-| `name`   | `string` | name specifies the name of a header on which to perform an action. Its value must be a valid HTTP header name as defined in RFC 2616 section 4.2. The name must consist only of alphanumeric and the following special characters, "-!#$%&amp;'\*+.^\_\`". The following header names are reserved and may not be modified via this API: Strict-Transport-Security, Proxy, Host, Cookie, Set-Cookie. It must be no more than 255 characters in length. Header name must be unique. |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `action` | `object` | action specifies actions to perform on headers, such as setting or deleting headers.                                                                                                                                                                                                                                                                                                                                                                                                   |
+| `name`   | `string` | name specifies the name of a header on which to perform an action. Its value must be a valid HTTP header name as defined in RFC 2616 section 4.2. The name must consist only of alphanumeric and the following special characters, "-!#&#36;%&amp;'\*+.^\_\`". The following header names are reserved and may not be modified via this API: Strict-Transport-Security, Proxy, Host, Cookie, Set-Cookie. It must be no more than 255 characters in length. Header name must be unique. |
 
-### .spec.httpHeaders.actions.response\[\].action { #_spec_httpheaders_actions_response_action }
+### .spec.httpHeaders.actions.response&#91;&#93;.action { #_spec_httpheaders_actions_response_action }
 
 Description
 :   action specifies actions to perform on headers, such as setting or deleting headers.
@@ -566,7 +566,7 @@ Required
 | `set`    | `object` | set specifies how the HTTP header should be set. This field is required when type is Set and forbidden otherwise.                                                                                                           |
 | `type`   | `string` | type defines the type of the action to be applied on the header. Possible values are Set or Delete. Set allows you to set HTTP request and response headers. Delete allows you to delete HTTP request and response headers. |
 
-### .spec.httpHeaders.actions.response\[\].action.set { #_spec_httpheaders_actions_response_action_set }
+### .spec.httpHeaders.actions.response&#91;&#93;.action.set { #_spec_httpheaders_actions_response_action_set }
 
 Description
 :   set specifies how the HTTP header should be set. This field is required when type is Set and forbidden otherwise.
@@ -579,9 +579,9 @@ Type
 Required
 :   - `value`
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `value`  | `string` | value specifies a header value. Dynamic values can be added. The value will be interpreted as an HAProxy format string as defined in http://cbonte.github.io/haproxy-dconv/2.6/configuration.html#8.2.6  and may use HAProxy’s %\[\] syntax and otherwise must be a valid HTTP header value as defined in https://datatracker.ietf.org/doc/html/rfc7230#section-3.2. The value of this field must be no more than 16384 characters in length. Note that the total size of all net added headers **after** interpolating dynamic values must not exceed the value of spec.tuningOptions.headerBufferMaxRewriteBytes on the IngressController. |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| -------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `value`  | `string` | value specifies a header value. Dynamic values can be added. The value will be interpreted as an HAProxy format string as defined in http://cbonte.github.io/haproxy-dconv/2.6/configuration.html#8.2.6  and may use HAProxy’s %&#91;&#93; syntax and otherwise must be a valid HTTP header value as defined in https://datatracker.ietf.org/doc/html/rfc7230#section-3.2. The value of this field must be no more than 16384 characters in length. Note that the total size of all net added headers **after** interpolating dynamic values must not exceed the value of spec.tuningOptions.headerBufferMaxRewriteBytes on the IngressController. |
 
 ### .spec.httpHeaders.uniqueId { #_spec_httpheaders_uniqueid }
 
@@ -595,10 +595,10 @@ Type
     `object`
     ```
 
-| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| -------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `format` | `string` | format specifies the format for the injected HTTP header’s value. This field has no effect unless name is specified.  For the HAProxy-based ingress controller implementation, this format uses the same syntax as the HTTP log format.  If the field is empty, the default value is "%{+X}o\ %ci:%cp\_%fi:%fp\_%Ts\_%rt:%pid"; see the corresponding HAProxy documentation: http://cbonte.github.io/haproxy-dconv/2.0/configuration.html#8.2.3 |
-| `name`   | `string` | name specifies the name of the HTTP header (for example, "unique-id") that the ingress controller should inject into HTTP requests.  The field’s value must be a valid HTTP header name as defined in RFC 2616 section 4.2.  If the field is empty, no header is injected.                                                                                                                                                                      |
+| Property | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| -------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `format` | `string` | format specifies the format for the injected HTTP header’s value. This field has no effect unless name is specified.  For the HAProxy-based ingress controller implementation, this format uses the same syntax as the HTTP log format.  If the field is empty, the default value is "%{+X}o&#92; %ci:%cp\_%fi:%fp\_%Ts\_%rt:%pid"; see the corresponding HAProxy documentation: http://cbonte.github.io/haproxy-dconv/2.0/configuration.html#8.2.3 |
+| `name`   | `string` | name specifies the name of the HTTP header (for example, "unique-id") that the ingress controller should inject into HTTP requests.  The field’s value must be a valid HTTP header name as defined in RFC 2616 section 4.2.  If the field is empty, no header is injected.                                                                                                                                                                          |
 
 ### .spec.logging { #_spec_logging }
 
@@ -736,7 +736,7 @@ Type
     `array`
     ```
 
-### .spec.namespaceSelector.matchExpressions\[\] { #_spec_namespaceselector_matchexpressions_2 }
+### .spec.namespaceSelector.matchExpressions&#91;&#93; { #_spec_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -822,7 +822,7 @@ Type
     `array`
     ```
 
-### .spec.nodePlacement.nodeSelector.matchExpressions\[\] { #_spec_nodeplacement_nodeselector_matchexpressions_2 }
+### .spec.nodePlacement.nodeSelector.matchExpressions&#91;&#93; { #_spec_nodeplacement_nodeselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -856,7 +856,7 @@ Type
     `array`
     ```
 
-### .spec.nodePlacement.tolerations\[\] { #_spec_nodeplacement_tolerations_2 }
+### .spec.nodePlacement.tolerations&#91;&#93; { #_spec_nodeplacement_tolerations_2 }
 
 Description
 :   The pod this Toleration is attached to tolerates any taint that matches the triple &lt;key,value,effect> using the matching operator &lt;operator>.
@@ -886,10 +886,10 @@ Type
     `object`
     ```
 
-| Property             | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| -------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `namespaceOwnership` | `string` | namespaceOwnership describes how host name claims across namespaces should be handled.<br>Value must be one of:<br>- Strict: Do not allow routes in different namespaces to claim the same host.<br>- InterNamespaceAllowed: Allow routes to claim different paths of the same   host name across namespaces.<br>If empty, the default is Strict.                                                                                                                                                                                                                                                                                                                                                    |
-| `wildcardPolicy`     | `string` | wildcardPolicy describes how routes with wildcard policies should be handled for the ingress controller. WildcardPolicy controls use of routes \[1\] exposed by the ingress controller based on the route’s wildcard policy.<br>\[1\] https://github.com/openshift/api/blob/master/route/v1/types.go<br>Note: Updating WildcardPolicy from WildcardsAllowed to WildcardsDisallowed will cause admitted routes with a wildcard policy of Subdomain to stop working. These routes must be updated to a wildcard policy of None to be readmitted by the ingress controller.<br>WildcardPolicy supports WildcardsAllowed and WildcardsDisallowed values.<br>If empty, defaults to "WildcardsDisallowed". |
+| Property             | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| -------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `namespaceOwnership` | `string` | namespaceOwnership describes how host name claims across namespaces should be handled.<br>Value must be one of:<br>- Strict: Do not allow routes in different namespaces to claim the same host.<br>- InterNamespaceAllowed: Allow routes to claim different paths of the same   host name across namespaces.<br>If empty, the default is Strict.                                                                                                                                                                                                                                                                                                                                                                |
+| `wildcardPolicy`     | `string` | wildcardPolicy describes how routes with wildcard policies should be handled for the ingress controller. WildcardPolicy controls use of routes &#91;1&#93; exposed by the ingress controller based on the route’s wildcard policy.<br>&#91;1&#93; https://github.com/openshift/api/blob/master/route/v1/types.go<br>Note: Updating WildcardPolicy from WildcardsAllowed to WildcardsDisallowed will cause admitted routes with a wildcard policy of Subdomain to stop working. These routes must be updated to a wildcard policy of None to be readmitted by the ingress controller.<br>WildcardPolicy supports WildcardsAllowed and WildcardsDisallowed values.<br>If empty, defaults to "WildcardsDisallowed". |
 
 ### .spec.routeSelector { #_spec_routeselector }
 
@@ -919,7 +919,7 @@ Type
     `array`
     ```
 
-### .spec.routeSelector.matchExpressions\[\] { #_spec_routeselector_matchexpressions_2 }
+### .spec.routeSelector.matchExpressions&#91;&#93; { #_spec_routeselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -1067,7 +1067,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -1363,7 +1363,7 @@ Type
     `array`
     ```
 
-### .status.namespaceSelector.matchExpressions\[\] { #_status_namespaceselector_matchexpressions_2 }
+### .status.namespaceSelector.matchExpressions&#91;&#93; { #_status_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -1409,7 +1409,7 @@ Type
     `array`
     ```
 
-### .status.routeSelector.matchExpressions\[\] { #_status_routeselector_matchexpressions_2 }
+### .status.routeSelector.matchExpressions&#91;&#93; { #_status_routeselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.

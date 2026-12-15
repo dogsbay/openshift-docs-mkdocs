@@ -2,7 +2,7 @@
 title: "SelfSubjectRulesReview [authorization.openshift.io/v1]"
 ---
 
-# SelfSubjectRulesReview \[authorization.openshift.io/v1\] { #selfsubjectrulesreview-authorization-openshift-io-v1 }
+# SelfSubjectRulesReview &#91;authorization.openshift.io/v1&#93; { #selfsubjectrulesreview-authorization-openshift-io-v1 }
 
 Description
 :   SelfSubjectRulesReview is a resource you can create to determine which actions you can perform in a namespace
@@ -70,7 +70,7 @@ Type
     `array`
     ```
 
-### .status.rules\[\] { #_status_rules_2 }
+### .status.rules&#91;&#93; { #_status_rules_2 }
 
 Description
 :   PolicyRule holds information that describes a policy rule, but does not contain information about who the rule applies to or which namespace the rule applies to.

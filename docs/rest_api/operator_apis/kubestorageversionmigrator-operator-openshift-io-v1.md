@@ -2,7 +2,7 @@
 title: "KubeStorageVersionMigrator [operator.openshift.io/v1]"
 ---
 
-# KubeStorageVersionMigrator \[operator.openshift.io/v1\] { #kubestorageversionmigrator-operator-openshift-io-v1 }
+# KubeStorageVersionMigrator &#91;operator.openshift.io/v1&#93; { #kubestorageversionmigrator-operator-openshift-io-v1 }
 
 Description
 :   KubeStorageVersionMigrator provides information to configure an operator to manage kube-storage-version-migrator.
@@ -74,7 +74,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -107,7 +107,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

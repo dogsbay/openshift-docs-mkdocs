@@ -2,7 +2,7 @@
 title: "ClusterCSIDriver [operator.openshift.io/v1]"
 ---
 
-# ClusterCSIDriver \[operator.openshift.io/v1\] { #clustercsidriver-operator-openshift-io-v1 }
+# ClusterCSIDriver &#91;operator.openshift.io/v1&#93; { #clustercsidriver-operator-openshift-io-v1 }
 
 Description
 :   ClusterCSIDriver object allows management and configuration of a CSI driver operator installed by default in OpenShift. Name of the object must be name of the CSI driver it operates. See CSIDriverName type for list of allowed values.
@@ -253,7 +253,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -286,7 +286,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

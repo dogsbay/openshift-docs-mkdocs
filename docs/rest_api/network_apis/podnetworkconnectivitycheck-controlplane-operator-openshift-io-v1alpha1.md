@@ -2,7 +2,7 @@
 title: "PodNetworkConnectivityCheck [controlplane.operator.openshift.io/v1alpha1]"
 ---
 
-# PodNetworkConnectivityCheck \[controlplane.operator.openshift.io/v1alpha1\] { #podnetworkconnectivitycheck-controlplane-operator-openshift-io-v1alpha1 }
+# PodNetworkConnectivityCheck &#91;controlplane.operator.openshift.io/v1alpha1&#93; { #podnetworkconnectivitycheck-controlplane-operator-openshift-io-v1alpha1 }
 
 Description
 :   PodNetworkConnectivityCheck
@@ -95,7 +95,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   PodNetworkConnectivityCheckCondition represents the overall status of the pod network connectivity.
@@ -127,7 +127,7 @@ Type
     `array`
     ```
 
-### .status.failures\[\] { #_status_failures_2 }
+### .status.failures&#91;&#93; { #_status_failures_2 }
 
 Description
 :   LogEntry records events
@@ -158,7 +158,7 @@ Type
     `array`
     ```
 
-### .status.outages\[\] { #_status_outages_2 }
+### .status.outages&#91;&#93; { #_status_outages_2 }
 
 Description
 :   OutageEntry records time period of an outage
@@ -178,7 +178,7 @@ Type
 | `startLogs`   | `array`  | startLogs contains log entries related to the start of this outage. Should contain the original failure, any entries where the failure mode changed.                                      |
 | `startLogs[]` | `object` | LogEntry records events                                                                                                                                                                   |
 
-### .status.outages\[\].endLogs { #_status_outages_endlogs }
+### .status.outages&#91;&#93;.endLogs { #_status_outages_endlogs }
 
 Description
 :   endLogs contains log entries related to the end of this outage. Should contain the success entry that resolved the outage and possibly a few of the failure log entries that preceded it.
@@ -188,7 +188,7 @@ Type
     `array`
     ```
 
-### .status.outages\[\].endLogs\[\] { #_status_outages_endlogs_2 }
+### .status.outages&#91;&#93;.endLogs&#91;&#93; { #_status_outages_endlogs_2 }
 
 Description
 :   LogEntry records events
@@ -209,7 +209,7 @@ Required
 | `success` | `boolean` | success indicates if the log entry indicates a success or failure. |
 | `time`    | \`\`      | Start time of check action.                                        |
 
-### .status.outages\[\].startLogs { #_status_outages_startlogs }
+### .status.outages&#91;&#93;.startLogs { #_status_outages_startlogs }
 
 Description
 :   startLogs contains log entries related to the start of this outage. Should contain the original failure, any entries where the failure mode changed.
@@ -219,7 +219,7 @@ Type
     `array`
     ```
 
-### .status.outages\[\].startLogs\[\] { #_status_outages_startlogs_2 }
+### .status.outages&#91;&#93;.startLogs&#91;&#93; { #_status_outages_startlogs_2 }
 
 Description
 :   LogEntry records events
@@ -250,7 +250,7 @@ Type
     `array`
     ```
 
-### .status.successes\[\] { #_status_successes_2 }
+### .status.successes&#91;&#93; { #_status_successes_2 }
 
 Description
 :   LogEntry records events

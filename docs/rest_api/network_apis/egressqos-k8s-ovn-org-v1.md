@@ -2,7 +2,7 @@
 title: "EgressQoS [k8s.ovn.org/v1]"
 ---
 
-# EgressQoS \[k8s.ovn.org/v1\] { #egressqos-k8s-ovn-org-v1 }
+# EgressQoS &#91;k8s.ovn.org/v1&#93; { #egressqos-k8s-ovn-org-v1 }
 
 Description
 :   EgressQoS is a CRD that allows the user to define a DSCP value for pods egress traffic on its namespace to specified CIDRs. Traffic from these pods will be checked against each EgressQoSRule in the namespace’s EgressQoS, and if there is a match the traffic is marked with the relevant DSCP value.
@@ -50,7 +50,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\] { #_spec_egress_2 }
+### .spec.egress&#91;&#93; { #_spec_egress_2 }
 
 Description
 
@@ -68,7 +68,7 @@ Required
 | `dstCIDR`     | `string`  | DstCIDR specifies the destination’s CIDR. Only traffic heading to this CIDR will be marked with the DSCP value. This field is optional, and in case it is not set the rule is applied to all egress traffic regardless of the destination. |
 | `podSelector` | `object`  | PodSelector applies the QoS rule only to the pods in the namespace whose label matches this definition. This field is optional, and in case it is not set results in the rule being applied to all pods in the namespace.                  |
 
-### .spec.egress\[\].podSelector { #_spec_egress_podselector }
+### .spec.egress&#91;&#93;.podSelector { #_spec_egress_podselector }
 
 Description
 :   PodSelector applies the QoS rule only to the pods in the namespace whose label matches this definition. This field is optional, and in case it is not set results in the rule being applied to all pods in the namespace.
@@ -84,7 +84,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.egress\[\].podSelector.matchExpressions { #_spec_egress_podselector_matchexpressions }
+### .spec.egress&#91;&#93;.podSelector.matchExpressions { #_spec_egress_podselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -94,7 +94,7 @@ Type
     `array`
     ```
 
-### .spec.egress\[\].podSelector.matchExpressions\[\] { #_spec_egress_podselector_matchexpressions_2 }
+### .spec.egress&#91;&#93;.podSelector.matchExpressions&#91;&#93; { #_spec_egress_podselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -124,11 +124,11 @@ Type
     `object`
     ```
 
-| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| -------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `conditions`   | `array`  | An array of condition objects indicating details about status of EgressQoS object.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example,<br>	type FooStatus struct{ 	    // Represents the observations of a foo’s current state. 	    // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" 	    // +patchMergeKey=type 	    // +patchStrategy=merge 	    // +listType=map 	    // +listMapKey=type 	    Conditions \[\]metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`<br>	    // other fields 	} |
-| `status`       | `string` | A concise indication of whether the EgressQoS resource is applied with success.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| -------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `conditions`   | `array`  | An array of condition objects indicating details about status of EgressQoS object.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| `conditions[]` | `object` | Condition contains details for one aspect of the current state of this API Resource. --- This struct is intended for direct use as an array at the field path .status.conditions.  For example,<br>	type FooStatus struct{ 	    // Represents the observations of a foo’s current state. 	    // Known .status.conditions.type are: "Available", "Progressing", and "Degraded" 	    // +patchMergeKey=type 	    // +patchStrategy=merge 	    // +listType=map 	    // +listMapKey=type 	    Conditions &#91;&#93;metav1.Condition `json:"conditions,omitempty" patchStrategy:"merge" patchMergeKey:"type" protobuf:"bytes,1,rep,name=conditions"`<br>	    // other fields 	} |
+| `status`       | `string` | A concise indication of whether the EgressQoS resource is applied with success.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
 ### .status.conditions { #_status_conditions }
 
@@ -140,7 +140,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   ## Condition contains details for one aspect of the current state of this API Resource. { #condition-contains-details-for-one-aspect-of-the-current-state-of-this-api-resource }
@@ -178,7 +178,7 @@ Required
 | -------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                                   |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                               |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                           |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                     |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty.         |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                                   |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase. --- Many .condition.type values are consistent across resources like Available, but because arbitrary conditions can be useful (see .node.status.conditions), the ability to deconflict is important. The regex it matches is (dns1123SubdomainFmt/)?(qualifiedNameFmt) |

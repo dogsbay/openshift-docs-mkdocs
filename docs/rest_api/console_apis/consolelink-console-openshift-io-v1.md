@@ -2,7 +2,7 @@
 title: "ConsoleLink [console.openshift.io/v1]"
 ---
 
-# ConsoleLink \[console.openshift.io/v1\] { #consolelink-console-openshift-io-v1 }
+# ConsoleLink &#91;console.openshift.io/v1&#93; { #consolelink-console-openshift-io-v1 }
 
 Description
 :   ConsoleLink is an extension for customizing OpenShift web console links.
@@ -108,7 +108,7 @@ Type
     `array`
     ```
 
-### .spec.namespaceDashboard.namespaceSelector.matchExpressions\[\] { #_spec_namespacedashboard_namespaceselector_matchexpressions_2 }
+### .spec.namespaceDashboard.namespaceSelector.matchExpressions&#91;&#93; { #_spec_namespacedashboard_namespaceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.

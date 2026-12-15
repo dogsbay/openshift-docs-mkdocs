@@ -2,7 +2,7 @@
 title: "Secret [v1]"
 ---
 
-# Secret \[v1\] { #secret-v1 }
+# Secret &#91;v1&#93; { #secret-v1 }
 
 Description
 :   Secret holds secret data of a certain type. The total bytes of the values in the Data field must be less than MaxSecretSize bytes.

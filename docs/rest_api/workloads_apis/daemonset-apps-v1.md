@@ -2,7 +2,7 @@
 title: "DaemonSet [apps/v1]"
 ---
 
-# DaemonSet \[apps/v1\] { #daemonset-apps-v1 }
+# DaemonSet &#91;apps/v1&#93; { #daemonset-apps-v1 }
 
 Description
 :   DaemonSet represents the configuration of a daemon set.
@@ -114,7 +114,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   DaemonSetCondition describes the state of a DaemonSet at a certain point.

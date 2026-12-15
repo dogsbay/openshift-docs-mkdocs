@@ -2,7 +2,7 @@
 title: "Namespace [v1]"
 ---
 
-# Namespace \[v1\] { #namespace-v1 }
+# Namespace &#91;v1&#93; { #namespace-v1 }
 
 Description
 :   Namespace provides a scope for Names. Use of multiple namespaces is optional.
@@ -62,7 +62,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   NamespaceCondition contains details about state of namespace.

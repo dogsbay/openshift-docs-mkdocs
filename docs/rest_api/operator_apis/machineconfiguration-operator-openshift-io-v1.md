@@ -2,7 +2,7 @@
 title: "MachineConfiguration [operator.openshift.io/v1]"
 ---
 
-# MachineConfiguration \[operator.openshift.io/v1\] { #machineconfiguration-operator-openshift-io-v1 }
+# MachineConfiguration &#91;operator.openshift.io/v1&#93; { #machineconfiguration-operator-openshift-io-v1 }
 
 Description
 :   MachineConfiguration provides information to configure an operator to manage Machine Configuration.
@@ -82,11 +82,11 @@ Type
 Required
 :   - `mode`
 
-| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| -------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `mode`         | `string` | mode is used to configure which boot image field is defined in Manual mode. Valid values are OCPVersion and RHCOSVersion. OCPVersion means that the cluster admin is expected to set the OCP version associated with the last boot image update in the OCPVersion field. RHCOSVersion means that the cluster admin is expected to set the RHCOS version associated with the last boot image update in the RHCOSVersion field. This field is required. |
-| `ocpVersion`   | `string` | ocpVersion provides a string which represents the OCP version of the boot image. This field must match the OCP semver compatible format of x.y.z. This field must be between 5 and 10 characters long. Required when mode is set to "OCPVersion" and forbidden otherwise.                                                                                                                                                                             |
-| `rhcosVersion` | `string` | rhcosVersion provides a string which represents the RHCOS version of the boot image This field must match rhcosVersion formatting of \[major\].\[minor\].\[datestamp(YYYYMMDD)\]-\[buildnumber\] or the legacy format of \[major\].\[minor\].\[timestamp(YYYYMMDDHHmm)\]-\[buildnumber\]. This field must be between 14 and 21 characters long. Required when mode is set to "RHCOSVersion" and forbidden otherwise.                                  |
+| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| -------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `mode`         | `string` | mode is used to configure which boot image field is defined in Manual mode. Valid values are OCPVersion and RHCOSVersion. OCPVersion means that the cluster admin is expected to set the OCP version associated with the last boot image update in the OCPVersion field. RHCOSVersion means that the cluster admin is expected to set the RHCOS version associated with the last boot image update in the RHCOSVersion field. This field is required.                |
+| `ocpVersion`   | `string` | ocpVersion provides a string which represents the OCP version of the boot image. This field must match the OCP semver compatible format of x.y.z. This field must be between 5 and 10 characters long. Required when mode is set to "OCPVersion" and forbidden otherwise.                                                                                                                                                                                            |
+| `rhcosVersion` | `string` | rhcosVersion provides a string which represents the RHCOS version of the boot image This field must match rhcosVersion formatting of &#91;major&#93;.&#91;minor&#93;.&#91;datestamp(YYYYMMDD)&#93;-&#91;buildnumber&#93; or the legacy format of &#91;major&#93;.&#91;minor&#93;.&#91;timestamp(YYYYMMDDHHmm)&#93;-&#91;buildnumber&#93;. This field must be between 14 and 21 characters long. Required when mode is set to "RHCOSVersion" and forbidden otherwise. |
 
 ### .spec.managedBootImages { #_spec_managedbootimages }
 
@@ -113,7 +113,7 @@ Type
     `array`
     ```
 
-### .spec.managedBootImages.machineManagers\[\] { #_spec_managedbootimages_machinemanagers_2 }
+### .spec.managedBootImages.machineManagers&#91;&#93; { #_spec_managedbootimages_machinemanagers_2 }
 
 Description
 :   MachineManager describes a target machine resource that is registered for boot image updates. It stores identifying information such as the resource type and the API Group of the resource. It also provides granular control via the selection field.
@@ -134,7 +134,7 @@ Required
 | `resource`  | `string` | resource is the machine management resource’s type. Valid values are machinesets and controlplanemachinesets. machinesets means that the machine manager will only register resources of the kind MachineSet. controlplanemachinesets means that the machine manager will only register resources of the kind ControlPlaneMachineSet. |
 | `selection` | `object` | selection allows granular control of the machine management resources that will be registered for boot image updates.                                                                                                                                                                                                                 |
 
-### .spec.managedBootImages.machineManagers\[\].selection { #_spec_managedbootimages_machinemanagers_selection }
+### .spec.managedBootImages.machineManagers&#91;&#93;.selection { #_spec_managedbootimages_machinemanagers_selection }
 
 Description
 :   selection allows granular control of the machine management resources that will be registered for boot image updates.
@@ -152,7 +152,7 @@ Required
 | `mode`    | `string` | mode determines how machine managers will be selected for updates. Valid values are All, Partial and None. All means that every resource matched by the machine manager will be updated. Partial requires specified selector(s) and allows customisation of which resources matched by the machine manager will be updated. Partial is not permitted for the controlplanemachinesets resource type as they are a singleton within the cluster. None means that every resource matched by the machine manager will not be updated. |
 | `partial` | `object` | partial provides label selector(s) that can be used to match machine management resources. Only permitted when mode is set to "Partial".                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .spec.managedBootImages.machineManagers\[\].selection.partial { #_spec_managedbootimages_machinemanagers_selection_partial }
+### .spec.managedBootImages.machineManagers&#91;&#93;.selection.partial { #_spec_managedbootimages_machinemanagers_selection_partial }
 
 Description
 :   partial provides label selector(s) that can be used to match machine management resources. Only permitted when mode is set to "Partial".
@@ -169,7 +169,7 @@ Required
 | ------------------------- | -------- | ---------------------------------------------------------------------------------------------------------- |
 | `machineResourceSelector` | `object` | machineResourceSelector is a label selector that can be used to select machine resources like MachineSets. |
 
-### .spec.managedBootImages.machineManagers\[\].selection.partial.machineResourceSelector { #_spec_managedbootimages_machinemanagers_selection_partial_machineresourceselector }
+### .spec.managedBootImages.machineManagers&#91;&#93;.selection.partial.machineResourceSelector { #_spec_managedbootimages_machinemanagers_selection_partial_machineresourceselector }
 
 Description
 :   machineResourceSelector is a label selector that can be used to select machine resources like MachineSets.
@@ -185,7 +185,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .spec.managedBootImages.machineManagers\[\].selection.partial.machineResourceSelector.matchExpressions { #_spec_managedbootimages_machinemanagers_selection_partial_machineresourceselector_matchexpressions }
+### .spec.managedBootImages.machineManagers&#91;&#93;.selection.partial.machineResourceSelector.matchExpressions { #_spec_managedbootimages_machinemanagers_selection_partial_machineresourceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -195,7 +195,7 @@ Type
     `array`
     ```
 
-### .spec.managedBootImages.machineManagers\[\].selection.partial.machineResourceSelector.matchExpressions\[\] { #_spec_managedbootimages_machinemanagers_selection_partial_machineresourceselector_matchexpressions_2 }
+### .spec.managedBootImages.machineManagers&#91;&#93;.selection.partial.machineResourceSelector.matchExpressions&#91;&#93; { #_spec_managedbootimages_machinemanagers_selection_partial_machineresourceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -243,7 +243,7 @@ Type
     `array`
     ```
 
-### .spec.nodeDisruptionPolicy.files\[\] { #_spec_nodedisruptionpolicy_files_2 }
+### .spec.nodeDisruptionPolicy.files&#91;&#93; { #_spec_nodedisruptionpolicy_files_2 }
 
 Description
 :   NodeDisruptionPolicySpecFile is a file entry and corresponding actions to take and is used in the NodeDisruptionPolicyConfig object
@@ -263,7 +263,7 @@ Required
 | `actions[]` | `object` |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | `path`      | `string` | path is the location of a file being managed through a MachineConfig. The Actions in the policy will apply to changes to the file at this path.                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-### .spec.nodeDisruptionPolicy.files\[\].actions { #_spec_nodedisruptionpolicy_files_actions }
+### .spec.nodeDisruptionPolicy.files&#91;&#93;.actions { #_spec_nodedisruptionpolicy_files_actions }
 
 Description
 :   actions represents the series of commands to be executed on changes to the file at the corresponding file path. Actions will be applied in the order that they are set in this list. If there are other incoming changes to other MachineConfig entries in the same update that require a reboot, the reboot will supercede these actions. Valid actions are Reboot, Drain, Reload, DaemonReload and None. The Reboot action and the None action cannot be used in conjunction with any of the other actions. This list supports a maximum of 10 entries.
@@ -273,7 +273,7 @@ Type
     `array`
     ```
 
-### .spec.nodeDisruptionPolicy.files\[\].actions\[\] { #_spec_nodedisruptionpolicy_files_actions_2 }
+### .spec.nodeDisruptionPolicy.files&#91;&#93;.actions&#91;&#93; { #_spec_nodedisruptionpolicy_files_actions_2 }
 
 Description
 
@@ -291,7 +291,7 @@ Required
 | `restart` | `object` | restart specifies the service to restart, only valid if type is restart                                                                                                                                                                                                                                                          |
 | `type`    | `string` | type represents the commands that will be carried out if this NodeDisruptionPolicySpecActionType is executed Valid values are Reboot, Drain, Reload, Restart, DaemonReload and None. reload/restart requires a corresponding service target specified in the reload/restart field. Other values require no further configuration |
 
-### .spec.nodeDisruptionPolicy.files\[\].actions\[\].reload { #_spec_nodedisruptionpolicy_files_actions_reload }
+### .spec.nodeDisruptionPolicy.files&#91;&#93;.actions&#91;&#93;.reload { #_spec_nodedisruptionpolicy_files_actions_reload }
 
 Description
 :   reload specifies the service to reload, only valid if type is reload
@@ -304,11 +304,11 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
-### .spec.nodeDisruptionPolicy.files\[\].actions\[\].restart { #_spec_nodedisruptionpolicy_files_actions_restart }
+### .spec.nodeDisruptionPolicy.files&#91;&#93;.actions&#91;&#93;.restart { #_spec_nodedisruptionpolicy_files_actions_restart }
 
 Description
 :   restart specifies the service to restart, only valid if type is restart
@@ -321,9 +321,9 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
 ### .spec.nodeDisruptionPolicy.sshkey { #_spec_nodedisruptionpolicy_sshkey }
 
@@ -353,7 +353,7 @@ Type
     `array`
     ```
 
-### .spec.nodeDisruptionPolicy.sshkey.actions\[\] { #_spec_nodedisruptionpolicy_sshkey_actions_2 }
+### .spec.nodeDisruptionPolicy.sshkey.actions&#91;&#93; { #_spec_nodedisruptionpolicy_sshkey_actions_2 }
 
 Description
 
@@ -371,7 +371,7 @@ Required
 | `restart` | `object` | restart specifies the service to restart, only valid if type is restart                                                                                                                                                                                                                                                          |
 | `type`    | `string` | type represents the commands that will be carried out if this NodeDisruptionPolicySpecActionType is executed Valid values are Reboot, Drain, Reload, Restart, DaemonReload and None. reload/restart requires a corresponding service target specified in the reload/restart field. Other values require no further configuration |
 
-### .spec.nodeDisruptionPolicy.sshkey.actions\[\].reload { #_spec_nodedisruptionpolicy_sshkey_actions_reload }
+### .spec.nodeDisruptionPolicy.sshkey.actions&#91;&#93;.reload { #_spec_nodedisruptionpolicy_sshkey_actions_reload }
 
 Description
 :   reload specifies the service to reload, only valid if type is reload
@@ -384,11 +384,11 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
-### .spec.nodeDisruptionPolicy.sshkey.actions\[\].restart { #_spec_nodedisruptionpolicy_sshkey_actions_restart }
+### .spec.nodeDisruptionPolicy.sshkey.actions&#91;&#93;.restart { #_spec_nodedisruptionpolicy_sshkey_actions_restart }
 
 Description
 :   restart specifies the service to restart, only valid if type is restart
@@ -401,9 +401,9 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
 ### .spec.nodeDisruptionPolicy.units { #_spec_nodedisruptionpolicy_units }
 
@@ -415,7 +415,7 @@ Type
     `array`
     ```
 
-### .spec.nodeDisruptionPolicy.units\[\] { #_spec_nodedisruptionpolicy_units_2 }
+### .spec.nodeDisruptionPolicy.units&#91;&#93; { #_spec_nodedisruptionpolicy_units_2 }
 
 Description
 :   NodeDisruptionPolicySpecUnit is a systemd unit name and corresponding actions to take and is used in the NodeDisruptionPolicyConfig object
@@ -433,9 +433,9 @@ Required
 | ----------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `actions`   | `array`  | actions represents the series of commands to be executed on changes to the file at the corresponding file path. Actions will be applied in the order that they are set in this list. If there are other incoming changes to other MachineConfig entries in the same update that require a reboot, the reboot will supercede these actions. Valid actions are Reboot, Drain, Reload, DaemonReload and None. The Reboot action and the None action cannot be used in conjunction with any of the other actions. This list supports a maximum of 10 entries. |
 | `actions[]` | `object` |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| `name`      | `string` | name represents the service name of a systemd service managed through a MachineConfig Actions specified will be applied for changes to the named service. Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope".               |
+| `name`      | `string` | name represents the service name of a systemd service managed through a MachineConfig Actions specified will be applied for changes to the named service. Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope".       |
 
-### .spec.nodeDisruptionPolicy.units\[\].actions { #_spec_nodedisruptionpolicy_units_actions }
+### .spec.nodeDisruptionPolicy.units&#91;&#93;.actions { #_spec_nodedisruptionpolicy_units_actions }
 
 Description
 :   actions represents the series of commands to be executed on changes to the file at the corresponding file path. Actions will be applied in the order that they are set in this list. If there are other incoming changes to other MachineConfig entries in the same update that require a reboot, the reboot will supercede these actions. Valid actions are Reboot, Drain, Reload, DaemonReload and None. The Reboot action and the None action cannot be used in conjunction with any of the other actions. This list supports a maximum of 10 entries.
@@ -445,7 +445,7 @@ Type
     `array`
     ```
 
-### .spec.nodeDisruptionPolicy.units\[\].actions\[\] { #_spec_nodedisruptionpolicy_units_actions_2 }
+### .spec.nodeDisruptionPolicy.units&#91;&#93;.actions&#91;&#93; { #_spec_nodedisruptionpolicy_units_actions_2 }
 
 Description
 
@@ -463,7 +463,7 @@ Required
 | `restart` | `object` | restart specifies the service to restart, only valid if type is restart                                                                                                                                                                                                                                                          |
 | `type`    | `string` | type represents the commands that will be carried out if this NodeDisruptionPolicySpecActionType is executed Valid values are Reboot, Drain, Reload, Restart, DaemonReload and None. reload/restart requires a corresponding service target specified in the reload/restart field. Other values require no further configuration |
 
-### .spec.nodeDisruptionPolicy.units\[\].actions\[\].reload { #_spec_nodedisruptionpolicy_units_actions_reload }
+### .spec.nodeDisruptionPolicy.units&#91;&#93;.actions&#91;&#93;.reload { #_spec_nodedisruptionpolicy_units_actions_reload }
 
 Description
 :   reload specifies the service to reload, only valid if type is reload
@@ -476,11 +476,11 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
-### .spec.nodeDisruptionPolicy.units\[\].actions\[\].restart { #_spec_nodedisruptionpolicy_units_actions_restart }
+### .spec.nodeDisruptionPolicy.units&#91;&#93;.actions&#91;&#93;.restart { #_spec_nodedisruptionpolicy_units_actions_restart }
 
 Description
 :   restart specifies the service to restart, only valid if type is restart
@@ -493,9 +493,9 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
 ### .status { #_status }
 
@@ -545,10 +545,10 @@ Type
     `object`
     ```
 
-| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                     |
-| -------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ocpVersion`   | `string` | ocpVersion provides a string which represents the OCP version of the boot image. This field must match the OCP semver compatible format of x.y.z. This field must be between 5 and 10 characters long.                                                                                                                                          |
-| `rhcosVersion` | `string` | rhcosVersion provides a string which represents the RHCOS version of the boot image This field must match rhcosVersion formatting of \[major\].\[minor\].\[datestamp(YYYYMMDD)\]-\[buildnumber\] or the legacy format of \[major\].\[minor\].\[timestamp(YYYYMMDDHHmm)\]-\[buildnumber\]. This field must be between 14 and 21 characters long. |
+| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                     |
+| -------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ocpVersion`   | `string` | ocpVersion provides a string which represents the OCP version of the boot image. This field must match the OCP semver compatible format of x.y.z. This field must be between 5 and 10 characters long.                                                                                                                                                                                          |
+| `rhcosVersion` | `string` | rhcosVersion provides a string which represents the RHCOS version of the boot image This field must match rhcosVersion formatting of &#91;major&#93;.&#91;minor&#93;.&#91;datestamp(YYYYMMDD)&#93;-&#91;buildnumber&#93; or the legacy format of &#91;major&#93;.&#91;minor&#93;.&#91;timestamp(YYYYMMDDHHmm)&#93;-&#91;buildnumber&#93;. This field must be between 14 and 21 characters long. |
 
 ### .status.bootImageSkewEnforcementStatus.manual { #_status_bootimageskewenforcementstatus_manual }
 
@@ -563,11 +563,11 @@ Type
 Required
 :   - `mode`
 
-| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| -------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `mode`         | `string` | mode is used to configure which boot image field is defined in Manual mode. Valid values are OCPVersion and RHCOSVersion. OCPVersion means that the cluster admin is expected to set the OCP version associated with the last boot image update in the OCPVersion field. RHCOSVersion means that the cluster admin is expected to set the RHCOS version associated with the last boot image update in the RHCOSVersion field. This field is required. |
-| `ocpVersion`   | `string` | ocpVersion provides a string which represents the OCP version of the boot image. This field must match the OCP semver compatible format of x.y.z. This field must be between 5 and 10 characters long. Required when mode is set to "OCPVersion" and forbidden otherwise.                                                                                                                                                                             |
-| `rhcosVersion` | `string` | rhcosVersion provides a string which represents the RHCOS version of the boot image This field must match rhcosVersion formatting of \[major\].\[minor\].\[datestamp(YYYYMMDD)\]-\[buildnumber\] or the legacy format of \[major\].\[minor\].\[timestamp(YYYYMMDDHHmm)\]-\[buildnumber\]. This field must be between 14 and 21 characters long. Required when mode is set to "RHCOSVersion" and forbidden otherwise.                                  |
+| Property       | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| -------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `mode`         | `string` | mode is used to configure which boot image field is defined in Manual mode. Valid values are OCPVersion and RHCOSVersion. OCPVersion means that the cluster admin is expected to set the OCP version associated with the last boot image update in the OCPVersion field. RHCOSVersion means that the cluster admin is expected to set the RHCOS version associated with the last boot image update in the RHCOSVersion field. This field is required.                |
+| `ocpVersion`   | `string` | ocpVersion provides a string which represents the OCP version of the boot image. This field must match the OCP semver compatible format of x.y.z. This field must be between 5 and 10 characters long. Required when mode is set to "OCPVersion" and forbidden otherwise.                                                                                                                                                                                            |
+| `rhcosVersion` | `string` | rhcosVersion provides a string which represents the RHCOS version of the boot image This field must match rhcosVersion formatting of &#91;major&#93;.&#91;minor&#93;.&#91;datestamp(YYYYMMDD)&#93;-&#91;buildnumber&#93; or the legacy format of &#91;major&#93;.&#91;minor&#93;.&#91;timestamp(YYYYMMDDHHmm)&#93;-&#91;buildnumber&#93;. This field must be between 14 and 21 characters long. Required when mode is set to "RHCOSVersion" and forbidden otherwise. |
 
 ### .status.conditions { #_status_conditions }
 
@@ -579,7 +579,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -600,7 +600,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |
@@ -630,7 +630,7 @@ Type
     `array`
     ```
 
-### .status.managedBootImagesStatus.machineManagers\[\] { #_status_managedbootimagesstatus_machinemanagers_2 }
+### .status.managedBootImagesStatus.machineManagers&#91;&#93; { #_status_managedbootimagesstatus_machinemanagers_2 }
 
 Description
 :   MachineManager describes a target machine resource that is registered for boot image updates. It stores identifying information such as the resource type and the API Group of the resource. It also provides granular control via the selection field.
@@ -651,7 +651,7 @@ Required
 | `resource`  | `string` | resource is the machine management resource’s type. Valid values are machinesets and controlplanemachinesets. machinesets means that the machine manager will only register resources of the kind MachineSet. controlplanemachinesets means that the machine manager will only register resources of the kind ControlPlaneMachineSet. |
 | `selection` | `object` | selection allows granular control of the machine management resources that will be registered for boot image updates.                                                                                                                                                                                                                 |
 
-### .status.managedBootImagesStatus.machineManagers\[\].selection { #_status_managedbootimagesstatus_machinemanagers_selection }
+### .status.managedBootImagesStatus.machineManagers&#91;&#93;.selection { #_status_managedbootimagesstatus_machinemanagers_selection }
 
 Description
 :   selection allows granular control of the machine management resources that will be registered for boot image updates.
@@ -669,7 +669,7 @@ Required
 | `mode`    | `string` | mode determines how machine managers will be selected for updates. Valid values are All, Partial and None. All means that every resource matched by the machine manager will be updated. Partial requires specified selector(s) and allows customisation of which resources matched by the machine manager will be updated. Partial is not permitted for the controlplanemachinesets resource type as they are a singleton within the cluster. None means that every resource matched by the machine manager will not be updated. |
 | `partial` | `object` | partial provides label selector(s) that can be used to match machine management resources. Only permitted when mode is set to "Partial".                                                                                                                                                                                                                                                                                                                                                                                          |
 
-### .status.managedBootImagesStatus.machineManagers\[\].selection.partial { #_status_managedbootimagesstatus_machinemanagers_selection_partial }
+### .status.managedBootImagesStatus.machineManagers&#91;&#93;.selection.partial { #_status_managedbootimagesstatus_machinemanagers_selection_partial }
 
 Description
 :   partial provides label selector(s) that can be used to match machine management resources. Only permitted when mode is set to "Partial".
@@ -686,7 +686,7 @@ Required
 | ------------------------- | -------- | ---------------------------------------------------------------------------------------------------------- |
 | `machineResourceSelector` | `object` | machineResourceSelector is a label selector that can be used to select machine resources like MachineSets. |
 
-### .status.managedBootImagesStatus.machineManagers\[\].selection.partial.machineResourceSelector { #_status_managedbootimagesstatus_machinemanagers_selection_partial_machineresourceselector }
+### .status.managedBootImagesStatus.machineManagers&#91;&#93;.selection.partial.machineResourceSelector { #_status_managedbootimagesstatus_machinemanagers_selection_partial_machineresourceselector }
 
 Description
 :   machineResourceSelector is a label selector that can be used to select machine resources like MachineSets.
@@ -702,7 +702,7 @@ Type
 | `matchExpressions[]` | `object`          | A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.                                                                                                                                        |
 | `matchLabels`        | `object (string)` | matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed. |
 
-### .status.managedBootImagesStatus.machineManagers\[\].selection.partial.machineResourceSelector.matchExpressions { #_status_managedbootimagesstatus_machinemanagers_selection_partial_machineresourceselector_matchexpressions }
+### .status.managedBootImagesStatus.machineManagers&#91;&#93;.selection.partial.machineResourceSelector.matchExpressions { #_status_managedbootimagesstatus_machinemanagers_selection_partial_machineresourceselector_matchexpressions }
 
 Description
 :   matchExpressions is a list of label selector requirements. The requirements are ANDed.
@@ -712,7 +712,7 @@ Type
     `array`
     ```
 
-### .status.managedBootImagesStatus.machineManagers\[\].selection.partial.machineResourceSelector.matchExpressions\[\] { #_status_managedbootimagesstatus_machinemanagers_selection_partial_machineresourceselector_matchexpressions_2 }
+### .status.managedBootImagesStatus.machineManagers&#91;&#93;.selection.partial.machineResourceSelector.matchExpressions&#91;&#93; { #_status_managedbootimagesstatus_machinemanagers_selection_partial_machineresourceselector_matchexpressions_2 }
 
 Description
 :   A label selector requirement is a selector that contains values, a key, and an operator that relates the key and values.
@@ -774,7 +774,7 @@ Type
     `array`
     ```
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.files\[\] { #_status_nodedisruptionpolicystatus_clusterpolicies_files_2 }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.files&#91;&#93; { #_status_nodedisruptionpolicystatus_clusterpolicies_files_2 }
 
 Description
 :   NodeDisruptionPolicyStatusFile is a file entry and corresponding actions to take and is used in the NodeDisruptionPolicyClusterStatus object
@@ -794,7 +794,7 @@ Required
 | `actions[]` | `object` |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | `path`      | `string` | path is the location of a file being managed through a MachineConfig. The Actions in the policy will apply to changes to the file at this path.                                                                                                                                                                                                                                                                                                                                                                                                           |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.files\[\].actions { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.files&#91;&#93;.actions { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions }
 
 Description
 :   actions represents the series of commands to be executed on changes to the file at the corresponding file path. Actions will be applied in the order that they are set in this list. If there are other incoming changes to other MachineConfig entries in the same update that require a reboot, the reboot will supercede these actions. Valid actions are Reboot, Drain, Reload, DaemonReload and None. The Reboot action and the None action cannot be used in conjunction with any of the other actions. This list supports a maximum of 10 entries.
@@ -804,7 +804,7 @@ Type
     `array`
     ```
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.files\[\].actions\[\] { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions_2 }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.files&#91;&#93;.actions&#91;&#93; { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions_2 }
 
 Description
 
@@ -822,7 +822,7 @@ Required
 | `restart` | `object` | restart specifies the service to restart, only valid if type is restart                                                                                                                                                                                                                                                                     |
 | `type`    | `string` | type represents the commands that will be carried out if this NodeDisruptionPolicyStatusActionType is executed Valid values are Reboot, Drain, Reload, Restart, DaemonReload, None and Special. reload/restart requires a corresponding service target specified in the reload/restart field. Other values require no further configuration |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.files\[\].actions\[\].reload { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions_reload }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.files&#91;&#93;.actions&#91;&#93;.reload { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions_reload }
 
 Description
 :   reload specifies the service to reload, only valid if type is reload
@@ -835,11 +835,11 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.files\[\].actions\[\].restart { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions_restart }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.files&#91;&#93;.actions&#91;&#93;.restart { #_status_nodedisruptionpolicystatus_clusterpolicies_files_actions_restart }
 
 Description
 :   restart specifies the service to restart, only valid if type is restart
@@ -852,9 +852,9 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
 ### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey }
 
@@ -884,7 +884,7 @@ Type
     `array`
     ```
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey.actions\[\] { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey_actions_2 }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey.actions&#91;&#93; { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey_actions_2 }
 
 Description
 
@@ -902,7 +902,7 @@ Required
 | `restart` | `object` | restart specifies the service to restart, only valid if type is restart                                                                                                                                                                                                                                                                     |
 | `type`    | `string` | type represents the commands that will be carried out if this NodeDisruptionPolicyStatusActionType is executed Valid values are Reboot, Drain, Reload, Restart, DaemonReload, None and Special. reload/restart requires a corresponding service target specified in the reload/restart field. Other values require no further configuration |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey.actions\[\].reload { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey_actions_reload }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey.actions&#91;&#93;.reload { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey_actions_reload }
 
 Description
 :   reload specifies the service to reload, only valid if type is reload
@@ -915,11 +915,11 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey.actions\[\].restart { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey_actions_restart }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.sshkey.actions&#91;&#93;.restart { #_status_nodedisruptionpolicystatus_clusterpolicies_sshkey_actions_restart }
 
 Description
 :   restart specifies the service to restart, only valid if type is restart
@@ -932,9 +932,9 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
 ### .status.nodeDisruptionPolicyStatus.clusterPolicies.units { #_status_nodedisruptionpolicystatus_clusterpolicies_units }
 
@@ -946,7 +946,7 @@ Type
     `array`
     ```
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.units\[\] { #_status_nodedisruptionpolicystatus_clusterpolicies_units_2 }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.units&#91;&#93; { #_status_nodedisruptionpolicystatus_clusterpolicies_units_2 }
 
 Description
 :   NodeDisruptionPolicyStatusUnit is a systemd unit name and corresponding actions to take and is used in the NodeDisruptionPolicyClusterStatus object
@@ -964,9 +964,9 @@ Required
 | ----------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `actions`   | `array`  | actions represents the series of commands to be executed on changes to the file at the corresponding file path. Actions will be applied in the order that they are set in this list. If there are other incoming changes to other MachineConfig entries in the same update that require a reboot, the reboot will supercede these actions. Valid actions are Reboot, Drain, Reload, DaemonReload and None. The Reboot action and the None action cannot be used in conjunction with any of the other actions. This list supports a maximum of 10 entries. |
 | `actions[]` | `object` |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| `name`      | `string` | name represents the service name of a systemd service managed through a MachineConfig Actions specified will be applied for changes to the named service. Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope".               |
+| `name`      | `string` | name represents the service name of a systemd service managed through a MachineConfig Actions specified will be applied for changes to the named service. Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope".       |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.units\[\].actions { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.units&#91;&#93;.actions { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions }
 
 Description
 :   actions represents the series of commands to be executed on changes to the file at the corresponding file path. Actions will be applied in the order that they are set in this list. If there are other incoming changes to other MachineConfig entries in the same update that require a reboot, the reboot will supercede these actions. Valid actions are Reboot, Drain, Reload, DaemonReload and None. The Reboot action and the None action cannot be used in conjunction with any of the other actions. This list supports a maximum of 10 entries.
@@ -976,7 +976,7 @@ Type
     `array`
     ```
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.units\[\].actions\[\] { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions_2 }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.units&#91;&#93;.actions&#91;&#93; { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions_2 }
 
 Description
 
@@ -994,7 +994,7 @@ Required
 | `restart` | `object` | restart specifies the service to restart, only valid if type is restart                                                                                                                                                                                                                                                                     |
 | `type`    | `string` | type represents the commands that will be carried out if this NodeDisruptionPolicyStatusActionType is executed Valid values are Reboot, Drain, Reload, Restart, DaemonReload, None and Special. reload/restart requires a corresponding service target specified in the reload/restart field. Other values require no further configuration |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.units\[\].actions\[\].reload { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions_reload }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.units&#91;&#93;.actions&#91;&#93;.reload { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions_reload }
 
 Description
 :   reload specifies the service to reload, only valid if type is reload
@@ -1007,11 +1007,11 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be reloaded Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
-### .status.nodeDisruptionPolicyStatus.clusterPolicies.units\[\].actions\[\].restart { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions_restart }
+### .status.nodeDisruptionPolicyStatus.clusterPolicies.units&#91;&#93;.actions&#91;&#93;.restart { #_status_nodedisruptionpolicystatus_clusterpolicies_units_actions_restart }
 
 Description
 :   restart specifies the service to restart, only valid if type is restart
@@ -1024,9 +1024,9 @@ Type
 Required
 :   - `serviceName`
 
-| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. ${NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". ${SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
+| Property      | Type     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `serviceName` | `string` | serviceName is the full name (e.g. crio.service) of the service to be restarted Service names should be of the format ${NAME}${SERVICETYPE} and can up to 255 characters long. &#36;{NAME} must be atleast 1 character long and can only consist of alphabets, digits, ":", "-", "\_", ".", and "". &#36;{SERVICETYPE} must be one of ".service", ".socket", ".device", ".mount", ".automount", ".swap", ".target", ".path", ".timer", ".snapshot", ".slice" or ".scope". |
 
 ## API endpoints { #_api_endpoints }
 

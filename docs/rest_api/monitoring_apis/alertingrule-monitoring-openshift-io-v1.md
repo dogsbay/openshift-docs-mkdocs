@@ -2,7 +2,7 @@
 title: "AlertingRule [monitoring.openshift.io/v1]"
 ---
 
-# AlertingRule \[monitoring.openshift.io/v1\] { #alertingrule-monitoring-openshift-io-v1 }
+# AlertingRule &#91;monitoring.openshift.io/v1&#93; { #alertingrule-monitoring-openshift-io-v1 }
 
 Description
 :   AlertingRule represents a set of user-defined Prometheus rule groups containing alerting rules.  This resource is the supported method for cluster admins to create alerts based on metrics recorded by the platform monitoring stack in OpenShift, i.e. the Prometheus instance deployed to the openshift-monitoring namespace.  You might use this to create custom alerting rules not shipped with OpenShift based on metrics from components such as the node_exporter, which provides machine-level metrics such as CPU usage, or kube-state-metrics, which provides metrics on Kubernetes usage.
@@ -63,7 +63,7 @@ Type
     `array`
     ```
 
-### .spec.groups\[\] { #_spec_groups_2 }
+### .spec.groups&#91;&#93; { #_spec_groups_2 }
 
 Description
 :   RuleGroup is a list of sequentially evaluated alerting rules.
@@ -84,7 +84,7 @@ Required
 | `rules`    | `array`  | rules is a list of sequentially evaluated alerting rules.  Prometheus may process rule groups in parallel, but rules within a single group are always processed sequentially, and all rules are processed.                                                                                                                                                                                   |
 | `rules[]`  | `object` | Rule describes an alerting rule. See Prometheus documentation: - https://www.prometheus.io/docs/prometheus/latest/configuration/alerting_rules                                                                                                                                                                                                                                               |
 
-### .spec.groups\[\].rules { #_spec_groups_rules }
+### .spec.groups&#91;&#93;.rules { #_spec_groups_rules }
 
 Description
 :   rules is a list of sequentially evaluated alerting rules.  Prometheus may process rule groups in parallel, but rules within a single group are always processed sequentially, and all rules are processed.
@@ -94,7 +94,7 @@ Type
     `array`
     ```
 
-### .spec.groups\[\].rules\[\] { #_spec_groups_rules_2 }
+### .spec.groups&#91;&#93;.rules&#91;&#93; { #_spec_groups_rules_2 }
 
 Description
 :   Rule describes an alerting rule. See Prometheus documentation:

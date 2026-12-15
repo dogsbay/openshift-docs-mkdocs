@@ -2,7 +2,7 @@
 title: "PackageManifest [packages.operators.coreos.com/v1]"
 ---
 
-# PackageManifest \[packages.operators.coreos.com/v1\] { #packagemanifest-packages-operators-coreos-com-v1 }
+# PackageManifest &#91;packages.operators.coreos.com/v1&#93; { #packagemanifest-packages-operators-coreos-com-v1 }
 
 Description
 :   PackageManifest holds information about a package, which is a reference to one (or more) channels under a single package.
@@ -74,7 +74,7 @@ Type
     `array`
     ```
 
-### .status.channels\[\] { #_status_channels_2 }
+### .status.channels&#91;&#93; { #_status_channels_2 }
 
 Description
 :   PackageChannel defines a single channel under a package, pointing to a version of that package.
@@ -98,7 +98,7 @@ Required
 | `entries[]`      | `object` | ChannelEntry defines a member of a package channel.                                                      |
 | `name`           | `string` | Name is the name of the channel, e.g. `alpha` or `stable`                                                |
 
-### .status.channels\[\].currentCSVDesc { #_status_channels_currentcsvdesc }
+### .status.channels&#91;&#93;.currentCSVDesc { #_status_channels_currentcsvdesc }
 
 Description
 :   CSVDescription defines a description of a CSV
@@ -130,7 +130,7 @@ Type
 | `relatedImages`             | `array (string)`                                                                                                                | List of related images                               |
 | `version`                   | [`OperatorVersion`](../objects.md#com-github-operator-framework-api-pkg-operators-lib-version-OperatorVersion)                  | Version is the CSV’s semantic version                |
 
-### .status.channels\[\].currentCSVDesc.icon { #_status_channels_currentcsvdesc_icon }
+### .status.channels&#91;&#93;.currentCSVDesc.icon { #_status_channels_currentcsvdesc_icon }
 
 Description
 :   Icon is the CSV’s base64 encoded icon
@@ -140,7 +140,7 @@ Type
     `array`
     ```
 
-### .status.channels\[\].currentCSVDesc.icon\[\] { #_status_channels_currentcsvdesc_icon_2 }
+### .status.channels&#91;&#93;.currentCSVDesc.icon&#91;&#93; { #_status_channels_currentcsvdesc_icon_2 }
 
 Description
 :   Icon defines a base64 encoded icon and media type
@@ -155,7 +155,7 @@ Type
 | `base64data` | `string` |             |
 | `mediatype`  | `string` |             |
 
-### .status.channels\[\].currentCSVDesc.links { #_status_channels_currentcsvdesc_links }
+### .status.channels&#91;&#93;.currentCSVDesc.links { #_status_channels_currentcsvdesc_links }
 
 Description
 
@@ -164,7 +164,7 @@ Type
     `array`
     ```
 
-### .status.channels\[\].currentCSVDesc.links\[\] { #_status_channels_currentcsvdesc_links_2 }
+### .status.channels&#91;&#93;.currentCSVDesc.links&#91;&#93; { #_status_channels_currentcsvdesc_links_2 }
 
 Description
 :   AppLink defines a link to an application
@@ -179,7 +179,7 @@ Type
 | `name`   | `string` |             |
 | `url`    | `string` |             |
 
-### .status.channels\[\].currentCSVDesc.maintainers { #_status_channels_currentcsvdesc_maintainers }
+### .status.channels&#91;&#93;.currentCSVDesc.maintainers { #_status_channels_currentcsvdesc_maintainers }
 
 Description
 
@@ -188,7 +188,7 @@ Type
     `array`
     ```
 
-### .status.channels\[\].currentCSVDesc.maintainers\[\] { #_status_channels_currentcsvdesc_maintainers_2 }
+### .status.channels&#91;&#93;.currentCSVDesc.maintainers&#91;&#93; { #_status_channels_currentcsvdesc_maintainers_2 }
 
 Description
 :   Maintainer defines a project maintainer
@@ -203,7 +203,7 @@ Type
 | `email`  | `string` |             |
 | `name`   | `string` |             |
 
-### .status.channels\[\].currentCSVDesc.provider { #_status_channels_currentcsvdesc_provider }
+### .status.channels&#91;&#93;.currentCSVDesc.provider { #_status_channels_currentcsvdesc_provider }
 
 Description
 :   AppLink defines a link to an application
@@ -218,7 +218,7 @@ Type
 | `name`   | `string` |             |
 | `url`    | `string` |             |
 
-### .status.channels\[\].deprecation { #_status_channels_deprecation }
+### .status.channels&#91;&#93;.deprecation { #_status_channels_deprecation }
 
 Description
 :   Deprecation conveys information regarding a deprecated resource.
@@ -235,7 +235,7 @@ Required
 | --------- | -------- | --------------------------------------------------------------- |
 | `message` | `string` | Message is a human readable message describing the deprecation. |
 
-### .status.channels\[\].entries { #_status_channels_entries }
+### .status.channels&#91;&#93;.entries { #_status_channels_entries }
 
 Description
 :   Entries lists all CSVs in the channel, with their upgrade edges.
@@ -245,7 +245,7 @@ Type
     `array`
     ```
 
-### .status.channels\[\].entries\[\] { #_status_channels_entries_2 }
+### .status.channels&#91;&#93;.entries&#91;&#93; { #_status_channels_entries_2 }
 
 Description
 :   ChannelEntry defines a member of a package channel.
@@ -264,7 +264,7 @@ Required
 | `name`        | `string` | Name is the name of the bundle for this entry.                   |
 | `version`     | `string` | Version is the version of the bundle for this entry.             |
 
-### .status.channels\[\].entries\[\].deprecation { #_status_channels_entries_deprecation }
+### .status.channels&#91;&#93;.entries&#91;&#93;.deprecation { #_status_channels_entries_deprecation }
 
 Description
 :   Deprecation conveys information regarding a deprecated resource.

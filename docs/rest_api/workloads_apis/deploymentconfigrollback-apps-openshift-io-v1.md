@@ -2,7 +2,7 @@
 title: "DeploymentConfigRollback [apps.openshift.io/v1]"
 ---
 
-# DeploymentConfigRollback \[apps.openshift.io/v1\] { #deploymentconfigrollback-apps-openshift-io-v1 }
+# DeploymentConfigRollback &#91;apps.openshift.io/v1&#93; { #deploymentconfigrollback-apps-openshift-io-v1 }
 
 Description
 :   DeploymentConfigRollback provides the input to rollback generation.

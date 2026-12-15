@@ -588,4 +588,4 @@ To disable IPsec encryption in OpenShift Container Platform, you can patch the c
 - [Installing Butane](../../installing/install_config/installing-customizing.md#installation-special-config-butane-install_installing-customizing)
 - [About the OVN-Kubernetes Container Network Interface (CNI) network plugin](../ovn_kubernetes_network_provider/about-ovn-kubernetes.md#about-ovn-kubernetes)
 - [Changing the MTU for the cluster network](../advanced_networking/changing-cluster-network-mtu.md#changing-cluster-network-mtu)
-- \[Network [operator.openshift.io/v1\] API](../../rest_api/operator_apis/network-operator-openshift-io-v1.md#network-operator-openshift-io-v1)
+- &#91;Network [operator.openshift.io/v1&#93; API](../../rest_api/operator_apis/network-operator-openshift-io-v1.md#network-operator-openshift-io-v1)

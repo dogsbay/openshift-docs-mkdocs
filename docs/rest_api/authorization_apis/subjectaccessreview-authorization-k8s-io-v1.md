@@ -2,7 +2,7 @@
 title: "SubjectAccessReview [authorization.k8s.io/v1]"
 ---
 
-# SubjectAccessReview \[authorization.k8s.io/v1\] { #subjectaccessreview-authorization-k8s-io-v1 }
+# SubjectAccessReview &#91;authorization.k8s.io/v1&#93; { #subjectaccessreview-authorization-k8s-io-v1 }
 
 Description
 :   SubjectAccessReview checks whether or not a user or group can perform an action.

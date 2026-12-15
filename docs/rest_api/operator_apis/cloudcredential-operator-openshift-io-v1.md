@@ -2,7 +2,7 @@
 title: "CloudCredential [operator.openshift.io/v1]"
 ---
 
-# CloudCredential \[operator.openshift.io/v1\] { #cloudcredential-operator-openshift-io-v1 }
+# CloudCredential &#91;operator.openshift.io/v1&#93; { #cloudcredential-operator-openshift-io-v1 }
 
 Description
 :   CloudCredential provides a means to configure an operator to manage CredentialsRequests.
@@ -77,7 +77,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   OperatorCondition is just the standard condition fields.
@@ -110,7 +110,7 @@ Type
     `array`
     ```
 
-### .status.generations\[\] { #_status_generations_2 }
+### .status.generations&#91;&#93; { #_status_generations_2 }
 
 Description
 :   GenerationStatus keeps track of the generation for a given resource so that decisions about forced updates can be made.

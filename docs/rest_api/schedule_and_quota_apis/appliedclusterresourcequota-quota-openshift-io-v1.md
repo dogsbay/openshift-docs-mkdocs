@@ -2,7 +2,7 @@
 title: "AppliedClusterResourceQuota [quota.openshift.io/v1]"
 ---
 
-# AppliedClusterResourceQuota \[quota.openshift.io/v1\] { #appliedclusterresourcequota-quota-openshift-io-v1 }
+# AppliedClusterResourceQuota &#91;quota.openshift.io/v1&#93; { #appliedclusterresourcequota-quota-openshift-io-v1 }
 
 Description
 :   AppliedClusterResourceQuota mirrors ClusterResourceQuota at a project scope, for projection into a project.  It allows a project-admin to know which ClusterResourceQuotas are applied to his project and their associated usage.
@@ -91,7 +91,7 @@ Type
     `array`
     ```
 
-### .status.namespaces\[\] { #_status_namespaces_2 }
+### .status.namespaces&#91;&#93; { #_status_namespaces_2 }
 
 Description
 :   ResourceQuotaStatusByNamespace gives status for a particular project

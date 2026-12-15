@@ -2,7 +2,7 @@
 title: "Console [config.openshift.io/v1]"
 ---
 
-# Console \[config.openshift.io/v1\] { #console-config-openshift-io-v1 }
+# Console &#91;config.openshift.io/v1&#93; { #console-config-openshift-io-v1 }
 
 Description
 :   Console holds cluster-wide configuration for the web console, including the logout URL, and reports the public URL of the console. The canonical name is `cluster`.

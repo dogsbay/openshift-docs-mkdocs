@@ -2,7 +2,7 @@
 title: "PodDisruptionBudget [policy/v1]"
 ---
 
-# PodDisruptionBudget \[policy/v1\] { #poddisruptionbudget-policy-v1 }
+# PodDisruptionBudget &#91;policy/v1&#93; { #poddisruptionbudget-policy-v1 }
 
 Description
 :   PodDisruptionBudget is an object to define the max disruption that can be caused to a collection of pods

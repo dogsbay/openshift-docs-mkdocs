@@ -2,7 +2,7 @@
 title: "Network [config.openshift.io/v1]"
 ---
 
-# Network \[config.openshift.io/v1\] { #network-config-openshift-io-v1 }
+# Network &#91;config.openshift.io/v1&#93; { #network-config-openshift-io-v1 }
 
 Description
 :   Network holds cluster-wide information about Network. The canonical name is `cluster`. It is used to configure the desired network configuration, such as: IP address pools for services/pod IPs, network plugin, etc. Please view network.spec for an explanation on what applies when configuring this resource.
@@ -57,7 +57,7 @@ Type
     `array`
     ```
 
-### .spec.clusterNetwork\[\] { #_spec_clusternetwork_2 }
+### .spec.clusterNetwork&#91;&#93; { #_spec_clusternetwork_2 }
 
 Description
 :   ClusterNetworkEntry is a contiguous block of IP addresses from which pod IPs are allocated.
@@ -150,7 +150,7 @@ Type
     `array`
     ```
 
-### .spec.networkDiagnostics.sourcePlacement.tolerations\[\] { #_spec_networkdiagnostics_sourceplacement_tolerations_2 }
+### .spec.networkDiagnostics.sourcePlacement.tolerations&#91;&#93; { #_spec_networkdiagnostics_sourceplacement_tolerations_2 }
 
 Description
 :   The pod this Toleration is attached to tolerates any taint that matches the triple &lt;key,value,effect> using the matching operator &lt;operator>.
@@ -198,7 +198,7 @@ Type
     `array`
     ```
 
-### .spec.networkDiagnostics.targetPlacement.tolerations\[\] { #_spec_networkdiagnostics_targetplacement_tolerations_2 }
+### .spec.networkDiagnostics.targetPlacement.tolerations&#91;&#93; { #_spec_networkdiagnostics_targetplacement_tolerations_2 }
 
 Description
 :   The pod this Toleration is attached to tolerates any taint that matches the triple &lt;key,value,effect> using the matching operator &lt;operator>.
@@ -247,7 +247,7 @@ Type
     `array`
     ```
 
-### .status.clusterNetwork\[\] { #_status_clusternetwork_2 }
+### .status.clusterNetwork&#91;&#93; { #_status_clusternetwork_2 }
 
 Description
 :   ClusterNetworkEntry is a contiguous block of IP addresses from which pod IPs are allocated.
@@ -272,7 +272,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   Condition contains details for one aspect of the current state of this API Resource.
@@ -293,7 +293,7 @@ Required
 | -------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `lastTransitionTime` | `string`  | lastTransitionTime is the last time the condition transitioned from one status to another. This should be when the underlying condition changed.  If that is not known, then using the time when the API field changed is acceptable.                                                                                           |
 | `message`            | `string`  | message is a human readable message indicating details about the transition. This may be an empty string.                                                                                                                                                                                                                       |
-| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions\[x\].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                                   |
+| `observedGeneration` | `integer` | observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions&#91;x&#93;.observedGeneration is 9, the condition is out of date with respect to the current state of the instance.                             |
 | `reason`             | `string`  | reason contains a programmatic identifier indicating the reason for the condition’s last transition. Producers of specific condition types may define expected values and meanings for this field, and whether the values are considered a guaranteed API. The value should be a CamelCase string. This field may not be empty. |
 | `status`             | `string`  | status of the condition, one of True, False, Unknown.                                                                                                                                                                                                                                                                           |
 | `type`               | `string`  | type of condition in CamelCase or in foo.example.com/CamelCase.                                                                                                                                                                                                                                                                 |

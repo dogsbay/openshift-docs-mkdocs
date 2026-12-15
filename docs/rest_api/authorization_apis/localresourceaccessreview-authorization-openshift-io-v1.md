@@ -2,7 +2,7 @@
 title: "LocalResourceAccessReview [authorization.openshift.io/v1]"
 ---
 
-# LocalResourceAccessReview \[authorization.openshift.io/v1\] { #localresourceaccessreview-authorization-openshift-io-v1 }
+# LocalResourceAccessReview &#91;authorization.openshift.io/v1&#93; { #localresourceaccessreview-authorization-openshift-io-v1 }
 
 Description
 :   LocalResourceAccessReview is a means to request a list of which users and groups are authorized to perform the action specified by spec in a particular namespace

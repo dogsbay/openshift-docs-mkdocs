@@ -2,7 +2,7 @@
 title: "MachineAutoscaler [autoscaling.openshift.io/v1beta1]"
 ---
 
-# MachineAutoscaler \[autoscaling.openshift.io/v1beta1\] { #machineautoscaler-autoscaling-openshift-io-v1beta1 }
+# MachineAutoscaler &#91;autoscaling.openshift.io/v1beta1&#93; { #machineautoscaler-autoscaling-openshift-io-v1beta1 }
 
 Description
 :   MachineAutoscaler is the Schema for the machineautoscalers API

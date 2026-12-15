@@ -2,7 +2,7 @@
 title: "StatefulSet [apps/v1]"
 ---
 
-# StatefulSet \[apps/v1\] { #statefulset-apps-v1 }
+# StatefulSet &#91;apps/v1&#93; { #statefulset-apps-v1 }
 
 Description
 :   StatefulSet represents a set of pods with consistent identities. Identities are defined as:
@@ -65,9 +65,9 @@ Type
     `object`
     ```
 
-| Property | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| -------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `start`  | `integer` | start is the number representing the first replica’s index. It may be used to number replicas from an alternate index (eg: 1-indexed) over the default 0-indexed names, or to orchestrate progressive movement of replicas from one StatefulSet to another. If set, replica indices will be in the range:   \[.spec.ordinals.start, .spec.ordinals.start + .spec.replicas). If unset, defaults to 0. Replica indices will be in the range:   \[0, .spec.replicas). |
+| Property | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| -------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `start`  | `integer` | start is the number representing the first replica’s index. It may be used to number replicas from an alternate index (eg: 1-indexed) over the default 0-indexed names, or to orchestrate progressive movement of replicas from one StatefulSet to another. If set, replica indices will be in the range:   &#91;.spec.ordinals.start, .spec.ordinals.start + .spec.replicas). If unset, defaults to 0. Replica indices will be in the range:   &#91;0, .spec.replicas). |
 
 ### .spec.persistentVolumeClaimRetentionPolicy { #_spec_persistentvolumeclaimretentionpolicy }
 
@@ -134,11 +134,11 @@ Required
 | `conditions`         | `array`   | Represents the latest available observations of a statefulset’s current state.                                                                                                                                        |
 | `conditions[]`       | `object`  | StatefulSetCondition describes the state of a statefulset at a certain point.                                                                                                                                         |
 | `currentReplicas`    | `integer` | currentReplicas is the number of Pods created by the StatefulSet controller from the StatefulSet version indicated by currentRevision.                                                                                |
-| `currentRevision`    | `string`  | currentRevision, if not empty, indicates the version of the StatefulSet used to generate Pods in the sequence \[0,currentReplicas).                                                                                   |
+| `currentRevision`    | `string`  | currentRevision, if not empty, indicates the version of the StatefulSet used to generate Pods in the sequence &#91;0,currentReplicas).                                                                                |
 | `observedGeneration` | `integer` | observedGeneration is the most recent generation observed for this StatefulSet. It corresponds to the StatefulSet’s generation, which is updated on mutation by the API Server.                                       |
 | `readyReplicas`      | `integer` | readyReplicas is the number of pods created for this StatefulSet with a Ready Condition.                                                                                                                              |
 | `replicas`           | `integer` | replicas is the number of Pods created by the StatefulSet controller.                                                                                                                                                 |
-| `updateRevision`     | `string`  | updateRevision, if not empty, indicates the version of the StatefulSet used to generate Pods in the sequence \[replicas-updatedReplicas,replicas)                                                                     |
+| `updateRevision`     | `string`  | updateRevision, if not empty, indicates the version of the StatefulSet used to generate Pods in the sequence &#91;replicas-updatedReplicas,replicas)                                                                  |
 | `updatedReplicas`    | `integer` | updatedReplicas is the number of Pods created by the StatefulSet controller from the StatefulSet version indicated by updateRevision.                                                                                 |
 
 ### .status.conditions { #_status_conditions }
@@ -151,7 +151,7 @@ Type
     `array`
     ```
 
-### .status.conditions\[\] { #_status_conditions_2 }
+### .status.conditions&#91;&#93; { #_status_conditions_2 }
 
 Description
 :   StatefulSetCondition describes the state of a statefulset at a certain point.
